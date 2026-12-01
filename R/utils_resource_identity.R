@@ -27,7 +27,7 @@ resource_date_label <- function(value) {
   paste(as.integer(format(date, "%d")), months[as.integer(format(date, "%m"))], format(date, "%Y"))
 }
 
-resource_type_badge <- function(type) {
+resource_type_badge <- function(type, label = NULL) {
   labels <- c(donnees = "Données", activite = "Activité", document = "Document", application = "Outil ou tutoriel")
   icons <- c(
     donnees = '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/>',
@@ -37,7 +37,7 @@ resource_type_badge <- function(type) {
   if (length(type) != 1L || !type %in% names(labels)) stop("Type de ressource inconnu.", call. = FALSE)
   paste0('<span class="resource-badge resource-badge--', type, '">',
     '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">',
-    icons[[type]], '</svg><span>', labels[[type]], '</span></span>')
+    icons[[type]], '</svg><span>', resource_identity_escape(if (is.null(label)) labels[[type]] else label), '</span></span>')
 }
 
 resource_dates_html <- function(metadata, compact = FALSE) {

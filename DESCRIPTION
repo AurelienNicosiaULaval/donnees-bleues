@@ -8,8 +8,10 @@ Encoding: UTF-8
 Depends: R (>= 4.5.0)
 Imports:
     cansim,
+    commonmark,
     curl,
     digest,
+    DT,
     dplyr,
     ggplot2,
     httr2,

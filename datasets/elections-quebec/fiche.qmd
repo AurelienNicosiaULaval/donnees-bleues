@@ -1,6 +1,9 @@
 ---
 title: "Élections provinciales au Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,16 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Lecture des variables
+
+{{< include _variables.md >}}
 
 ## Choisir une table
 
@@ -41,18 +52,6 @@ La [capture de référence](https://raw.githubusercontent.com/AurelienNicosiaULa
 Le bouton en haut de la fiche donne accès au CSV actualisé du dépôt. Il conserve les consultations successives de la source; le nombre de lignes augmente à chaque capture. Sélectionner la dernière capture avant tout comptage ou total.
 
 La [version de référence fixe du 6 octobre 2026](https://raw.githubusercontent.com/AurelienNicosiaULaval/donnees-bleues-elections-qc/81ffa49eafd7de70c0abc4341d25c3d91e4535b9/data/processed/results_candidate_2026.csv) contient 21 colonnes et 2 724 lignes : trois captures de 908 candidatures, dont celle de la nuit et deux publications finales successives. La dernière a été collectée à 10 h 10. Les contrôles et l’exemple R ci-dessous utilisent cette version fixe. La [liste des candidatures](https://raw.githubusercontent.com/AurelienNicosiaULaval/donnees-bleues-elections-qc/81ffa49eafd7de70c0abc4341d25c3d91e4535b9/data/processed/candidates.csv) reste accessible séparément.
-
-| Variables | Définition | Point à vérifier |
-|---|---|---|
-| `election_id`, `district_id` | Identifiants du scrutin et de la circonscription contextualisée par carte électorale | Les noms seuls ne suffisent pas pour joindre deux éditions. |
-| `candidate_id`, `candidate_code`, `first_name`, `last_name` | Identifiant contextualisé, code, prénom et nom publiés | Une candidature ne constitue pas un identifiant de personne valable entre scrutins. |
-| `party_id`, `party_code`, `party_abbreviation` | Identifiant contextualisé, code et abréviation du groupe politique | Les codes ne sont pas présumés permanents entre élections. |
-| `votes` | Votes valides attribués à la candidature | Les bulletins rejetés sont documentés dans `turnout`. |
-| `vote_share_source_pct`, `vote_share_pct` | Pourcentage publié et pourcentage calculé à partir des votes valides de la circonscription | Le premier peut être arrondi; le second est une valeur dérivée. |
-| `lead_votes_source`, `rank_descriptive` | Avance publiée et rang calculé selon le nombre de votes | Le rang est descriptif et ne remplace pas une déclaration officielle d’élection. |
-| `elected_source` | Indicateur nominatif d’élection lorsqu’il est publié | Absent de la version de référence, ce champ reste `NA`, même dans la capture finale. |
-| `source_id`, `snapshot_id`, `observed_at`, `retrieved_at` | Source, capture et horodatages de consultation et de récupération en UTC | Sélectionner la dernière capture de chaque source avant d’additionner les votes. |
-| `source_updated_at`, `data_status` | Mise à jour annoncée par le producteur et statut de la donnée | La dernière capture de référence porte `final`; la première peut différer selon la circonscription. |
 
 Les valeurs manquantes sont écrites `NA`. Elles ne doivent pas être remplacées par zéro. Le dictionnaire précise leur interprétation; le fichier ne permet pas toujours de distinguer absence de publication et non-applicabilité. Les sièges par parti figurent dans `results_party_2026`, avec une distinction entre circonscriptions en avance et sièges issus d’une source explicitement finale.
 
@@ -131,13 +130,11 @@ Les candidatures, les résultats ouverts, les électeurs inscrits, les partis au
 
 Les documents hors de ce régime, notamment certaines sources financières et démographiques, conservent leurs conditions propres. Le dépôt publie leurs scripts et métadonnées, tandis que leurs adaptations restent locales. La licence MIT du code ne s’applique pas aux données. Consulter les [droits par source](https://github.com/AurelienNicosiaULaval/donnees-bleues-elections-qc/blob/81ffa49eafd7de70c0abc4341d25c3d91e4535b9/DATA_LICENSES.md) avant toute réutilisation.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+
+
 
 Mention requise par la [licence des données ouvertes du directeur général des élections](https://www.dgeq.org/licence.html) :
 
 > Comprend des données ouvertes octroyées sous la licence d’utilisation des données ouvertes du directeur général des élections disponible à l’adresse Web dgeq.org. L’octroi de la licence n’implique aucune approbation par le directeur général des élections de l’utilisation des données ouvertes qui en est faite.
+
+</details>

@@ -11,7 +11,7 @@ local({
                'vols-montreal-trudeau')) {
     assign('dataset_current_context', function() list(root = '.',
       dataset_dir = file.path('datasets', id), relative_root = '../..'), envir = .GlobalEnv)
-    html <- paste(capture.output({render_dataset_detail_header(); render_dataset_detail_footer()}), collapse = '\n')
+    html <- paste(capture.output({render_dataset_detail_header(); render_dataset_after_variables(); render_dataset_detail_footer()}), collapse = '\n')
     doc <- read_html(html)
     meta <- yaml::read_yaml(file.path('datasets', id, 'metadata.yml'))
     receipt <- jsonlite::read_json(paste0('assets/classroom/', id, '.zip.json'))
@@ -20,17 +20,16 @@ local({
               !grepl('Pour travailler', html, fixed = TRUE))
     # Download and restrictions must be outside the collapsed documentation.
     download <- xml_find_all(doc, '//header//a[@download]')
-    stopifnot(length(download) == 1L,
-              xml_attr(download, 'href') == paste0('../../assets/classroom/', id, '.zip'))
+    stopifnot(paste0('../../assets/classroom/', id, '.zip') %in% xml_attr(download, 'href'))
     if (receipt$mode != 'frozen') stopifnot(length(xml_find_all(doc,
       '//p[@class="dataset-access-condition" and not(ancestor::details)]')) == 1L)
     dates <- xml_attr(xml_find_all(doc, '//dl[contains(@class,"resource-dates")]//time'), 'datetime')
     stopifnot(identical(dates, c(meta$date_added, meta$date_updated)))
-    if (id == 'bixi') stopifnot(grepl('1 113 lignes, 10 variables', xml_text(doc), fixed = TRUE))
+    if (id == 'bixi') stopifnot(identical(xml_text(xml_find_all(doc, '//dl[@class="dataset-key-numbers"]/div[position() < 3]/dd')), c("1 113", "10")))
     if (id == 'arbres-quebec') stopifnot(grepl('Version fixe 1.0.0', xml_text(doc), fixed = TRUE))
     if (id == 'vols-montreal-trudeau') {
       activity <- xml_find_first(doc, '//article[contains(@class,"dataset-activity-card")]')
-      stopifnot(grepl('Aperçu de 120 jours du calendrier quotidien', xml_text(doc), fixed = TRUE),
+      stopifnot(grepl('Aperçu de 1 000 trajectoires sur 491 786', xml_text(doc), fixed = TRUE),
                 grepl('Fichiers inclus', xml_text(activity), fixed = TRUE),
                 !grepl('Acquisition préalable', xml_text(activity), fixed = TRUE))
     }
@@ -66,7 +65,8 @@ local({
     assign('dataset_current_context', function() list(root = '.',
       dataset_dir = file.path('datasets', id), relative_root = '../..'), envir = .GlobalEnv)
     doc <- read_html(paste(capture.output(render_dataset_detail_header()), collapse = '\n'))
-    version <- xml_text(xml_find_first(doc, '//p[@class="dataset-version"]'))
+    numbers <- xml_text(xml_find_all(doc, '//dl[@class="dataset-key-numbers"]/div[position() < 3]/dd'))
+    version <- paste(numbers[1], "lignes,", numbers[2], "variables", xml_text(xml_find_first(doc, '//p[@class="dataset-size-scope"]')))
     stopifnot(grepl(expected[[id]], version, fixed = TRUE),
               grepl(meta$publication$classroom$primary_label, version, fixed = TRUE))
     if (id == 'qualite-air-horaire') {

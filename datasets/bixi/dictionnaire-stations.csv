@@ -1,0 +1,11 @@
+variable,label_fr,type,unit,source_field,transformation
+station_id,Identifiant de la station dans les deux flux GBFS,Texte,,station_id,Clé de jointure entre les informations et l’état de la station.
+name,Nom de la station,Texte,,name,
+capacity,Nombre de bornes de la station,Nombre entier,bornes,capacity,
+groupe_capacite,Classe de taille de la station,Catégorie,,capacity,"Jusqu’à 15 bornes, de 16 à 25, de 26 à 35 ou plus de 35. Une capacité inconnue forme une catégorie distincte."
+num_bikes_available,Nombre de vélos disponibles à la location,Nombre entier,vélos,num_bikes_available,
+num_docks_available,Nombre de bornes disponibles pour un retour,Nombre entier,bornes,num_docks_available,
+taux_occupation,Nombre de vélos disponibles divisé par la capacité de la station,Nombre décimal,proportion,num_bikes_available et capacity,Calculé lorsque la capacité est positive et que les deux valeurs sont connues.
+etat_operationnel,Possibilité de louer ou de rendre un vélo,Catégorie,,"is_installed, is_renting et is_returning",Classe établie à partir des trois indicateurs du flux.
+last_reported_datetime,Date et heure du dernier signalement de la station,Date et heure,UTC,last_reported,Conversion de l’horodatage du flux.
+snapshot_downloaded_at,Date et heure de la collecte de cet instantané,Date et heure,UTC,,Horodatage de la collecte commun à toutes les stations.

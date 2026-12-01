@@ -1,6 +1,9 @@
 id: bibliotheques-quebec
 title: "Statistiques des bibliothèques publiques du Québec"
 short_title: "Bibliothèques publiques"
+catalogue_feature_types:
+  Numériques: visites_total
+  Catégorielles: region_administrative
 theme: "Culture et services publics"
 source_name: "Bibliothèque et Archives nationales du Québec / Données Québec"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/statistiques_des_bibliotheques_publiques_du_quebec"

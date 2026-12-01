@@ -1,6 +1,9 @@
 ---
 title: "Établissements scolaires du Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,13 +17,17 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header(related_resource = list(
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet(related_resource = list(
   prefix = "Pour un autre regard sur le réseau scolaire, consulter la ",
   href = "../defavorisation-ecoles-primaires/fiche.html",
   label = "fiche sur les indices de défavorisation des écoles primaires",
   suffix = ". Les deux jeux ont des unités et des périmètres différents; leur rapprochement demande de vérifier les identifiants et les périodes."
 ))
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -66,29 +73,6 @@ Cette distinction est l'intérêt statistique principal de la fiche. Selon le re
 - les 17 régions administratives.
 
 Ces nombres ne répondent pas à la même question. Une carte de points construite à partir de toutes les lignes montre des liens école-immeuble, pas directement une carte des écoles uniques.
-
-## Variables principales
-
-| Variable | Type | Description | Exemple | Point de vigilance |
-|---|---|---|---|---|
-| `CD_ORGNS` | numérique | Code unique de l'organisme scolaire | `689007` | Identifie l'école ou l'organisme |
-| `NOM_OFFCL_ORGNS` | caractère | Nom officiel de l'organisme | `École exemple` | Nom public, à utiliser avec retenue |
-| `CD_IMM` | numérique | Code unique de l'immeuble | `689024` | Identifie le bâtiment |
-| `NOM_IMM` | caractère | Nom de l'immeuble | `Immeuble exemple` | Peut différer du nom de l'école |
-| `ORDRE_ENS` | caractère | Ordre d'enseignement affiché | `Préscolaire - Primaire` | Une ligne peut combiner plusieurs ordres |
-| `PRESC` | numérique | Droit de donner la formation préscolaire | `1` | Indicateur 0/1 |
-| `PRIM` | numérique | Droit de donner la formation primaire | `1` | Indicateur 0/1 |
-| `SEC` | numérique | Droit de donner la formation secondaire | `0` | Indicateur 0/1 |
-| `FORM_PRO` | numérique | Droit de donner la formation professionnelle | `0` | Indicateur 0/1 |
-| `ADULTE` | numérique | Droit de donner la formation aux adultes | `0` | Indicateur 0/1 |
-| `COORD_X_LL84_IMM` | numérique | Longitude WGS84 de l'immeuble | `-71.21` | Coordonnée du bâtiment, pas du domicile des élèves |
-| `COORD_Y_LL84_IMM` | numérique | Latitude WGS84 de l'immeuble | `46.81` | Coordonnée du bâtiment |
-| `TYPE_CS` | caractère | Type de réseau public | `Franco` | Francophone, anglophone ou statut particulier |
-| `NOM_CS` | caractère | Centre de services scolaire ou commission scolaire | `Centre de services scolaire exemple` | Variable administrative |
-| `NOM_REG_ADM` | caractère | Région administrative | `Capitale-Nationale` | Sert au regroupement territorial |
-| `lien_ecole_immeuble_id` | caractère | Identifiant local créé par préparation | `689007-689024` | Recréé à partir de `CD_ORGNS` et `CD_IMM` |
-| `longitude` | numérique | Nom pédagogique de `COORD_X_LL84_IMM` | `-71.21` | Variable dérivée |
-| `latitude` | numérique | Nom pédagogique de `COORD_Y_LL84_IMM` | `46.81` | Variable dérivée |
 
 ## Taille et structure
 
@@ -205,12 +189,6 @@ ecoles |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -221,9 +199,4 @@ render_dataset_minimal_result()
 - Une carte de points peut donner une impression de densité qui dépend surtout de la population et de l'urbanisation.
 - Aucune conclusion causale ou normative ne doit être tirée sans données complémentaires.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

@@ -1,6 +1,9 @@
 ---
 title: "Cohortes de diplomation"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,17 +17,21 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
 | Élément vérifié | Résultat |
 |---|---|
-| Page officielle | Page ISQ "Écart de diplomation selon le milieu socio-économique", consultée le 2026-06-20 |
-| Export de données | Export XLSX du graphique ISQ, consulté le 2026-06-20 |
-| Période couverte | 2011-2012 à 2023-2024 |
-| Valeur récente publiée | 24,9 points de pourcentage en 2023-2024 |
+| Page officielle | Page ISQ "Écart de diplomation selon le milieu socio-économique", consultée le 2026-12-01 |
+| Export de données | Export XLSX du graphique ISQ, consulté le 2026-12-01 |
+| Période couverte | 2011-2012 à 2024-2025 |
+| Valeur récente publiée | 24,6 points de pourcentage en 2024-2025 |
 | Cohérence interne | L'écart publié correspond au taux du décile IMSE 1 moins le taux du décile IMSE 10, à l'arrondissement près |
 | Notes méthodologiques | L'IMSE est attribué selon le lieu de résidence au moment de la première inscription au secondaire |
 | Conditions de reproduction | La reproduction de l'information du site de l'ISQ est interdite sauf permission écrite |
@@ -38,11 +45,10 @@ render_dataset_detail_header()
 | Export de données | <https://statistique.quebec.ca/api/fr/produit/graphique/ecart-diplomation-selon-milieu-socio-economique/export> |
 | Source statistique indiquée dans l'export | Ministère de l'Éducation du Québec |
 | Territoire | Québec |
-| Dernière mise à jour indiquée par l'ISQ | 21 août 2025 |
 | Fréquence de mise à jour | Annuelle |
 | Conditions de reproduction | <https://statistique.quebec.ca/fr/institut/nous-joindre/droits-auteur-permission-reproduction> |
 | Redistribution locale | Le CSV préparé sert aux vérifications et aux activités locales; il n'est pas intégré au rendu public de la fiche. |
-| Date d'accès de cette fiche | 2026-06-20 |
+| Date d'accès de cette fiche | 2026-12-01 |
 
 ## Définition de l'indicateur
 
@@ -55,25 +61,15 @@ Le décile 1 correspond au milieu le plus favorisé dans la définition utilisé
 
 ## Ce que représente une ligne
 
-Une ligne de la table préparée représente une année scolaire de fin de suivi d'une cohorte. Par exemple, la cohorte formée en 2005-2006 est suivie jusqu'en 2011-2012, et la cohorte formée en 2017-2018 est suivie jusqu'en 2023-2024.
+Une ligne de la table préparée représente une année scolaire de fin de suivi d'une cohorte. Par exemple, la cohorte formée en 2005-2006 est suivie jusqu'en 2011-2012, et la cohorte formée en 2018-2019 est suivie jusqu'en 2024-2025.
 
-La table préparée n'est pas une base de microdonnées. Elle contient 13 observations agrégées. Elle sert donc à lire une tendance et à apprendre à formuler une conclusion descriptive limitée.
-
-## Variables principales
-
-| Variable | Type | Description | Exemple | Point de vigilance |
-|---|---|---|---|---|
-| `cohorte_entree_secondaire` | caractère | Cohorte d'entrée au secondaire, déduite de l'année de fin de suivi | `2017-2018` | Variable reconstruite dans le script de préparation |
-| `annee_scolaire_fin_suivi` | caractère | Année scolaire à la fin du suivi de sept ans | `2023-2024` | Sert d'axe temporel |
-| `taux_diplomation_decile_imse_1` | numérique | Taux de diplomation et qualification du décile IMSE 1 | `88.8` | Décile le plus favorisé |
-| `taux_diplomation_decile_imse_10` | numérique | Taux de diplomation et qualification du décile IMSE 10 | `63.9` | Décile le plus défavorisé |
-| `ecart_points_pourcentage` | numérique | Écart entre les deux taux | `24.9` | À interpréter en points de pourcentage, pas en pourcentage relatif |
+La table préparée n'est pas une base de microdonnées. Elle contient 14 observations agrégées. Elle sert donc à lire une tendance et à apprendre à formuler une conclusion descriptive limitée.
 
 ## Taille et structure
 
 | Élément | Information |
 |---|---|
-| Table préparée | 13 lignes et 5 colonnes |
+| Table préparée | 14 lignes et 5 colonnes |
 | Export XLSX brut | 30 lignes, incluant titres, notes méthodologiques et source |
 | Structure | Série temporelle agrégée |
 | Format brut | XLSX téléchargé depuis l'export du graphique ISQ |
@@ -88,7 +84,7 @@ Une bonne interprétation doit respecter trois contraintes :
 
 - ne pas confondre point de pourcentage et pourcentage relatif;
 - ne pas transformer un indicateur agrégé en diagnostic individuel;
-- ne pas tirer de conclusion causale à partir d'une série de 13 observations agrégées.
+- ne pas tirer de conclusion causale à partir d'une série de 14 observations agrégées.
 
 ## Code R minimal
 
@@ -179,12 +175,6 @@ ggplot(
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -192,12 +182,7 @@ render_dataset_minimal_result()
 - Les taux agrégés ne permettent pas de conclure au niveau individuel.
 - L'IMSE est fondé sur le lieu de résidence, pas sur la situation familiale réelle.
 - Les écarts observés ne suffisent pas à établir une cause.
-- La série préparée contient 13 observations, ce qui limite fortement toute modélisation.
+- La série préparée contient 14 observations, ce qui limite fortement toute modélisation.
 - La réutilisation du contenu ISQ doit respecter les conditions de reproduction applicables.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

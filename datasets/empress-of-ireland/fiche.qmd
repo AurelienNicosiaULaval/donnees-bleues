@@ -1,6 +1,9 @@
 ---
 title: "Empress of Ireland : classe, âge et survie"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 embed-resources: true
 execute:
@@ -14,8 +17,28 @@ body-classes: hub-page resource-page dataset-resource
 #| echo: false
 #| results: asis
 source(if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R")
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Variables et zéros
+
+| Variable principale | Sens | Précaution |
+|:--|:--|:--|
+| `class` | Première, deuxième ou troisième classe | Catégorie du rapport historique |
+| `sex` | Catégories masculine et féminine inscrites dans le rapport | Ne pas inventer d’autre information individuelle |
+| `age_group` | Catégorie adulte ou enfant | Le seuil numérique n’est pas établi par les pages retenues |
+| `survived` | 1 : survivants; 0 : décès du groupe | Les décès sont calculés comme total moins survivants dans le tableau |
+| `frequency` | Effectif de la cellule | Une fréquence n’est pas une observation individuelle |
+| `source_page`, `derivation` | Page et origine du compte | Les transcriptions et vérifications sont documentées |
+
+Quatre cellules ont un effectif nul. Les deux cellules des garçons de première classe correspondent à un groupe vide : sa proportion de survie est indéfinie. Les garçons de deuxième classe sont 11, sans survivant indiqué dans ces tableaux complets : leur proportion vaut zéro. Ces deux situations doivent rester distinctes.
+
+
+
 
 ## Dictionnaires et documents de contrôle
 
@@ -36,25 +59,6 @@ La trousse Données bleues contient les quatre CSV complets, le script, le dicti
 
 Les deux premières tables représentent les mêmes passagers : les additionner compterait ces personnes deux fois. Pour compter dans le format long, additionner `frequency`. L’équipage reste séparé parce que les pages examinées ne donnent pas son croisement complet sexe × âge.
 
-## Variables et zéros
-
-| Variable principale | Sens | Précaution |
-|:--|:--|:--|
-| `class` | Première, deuxième ou troisième classe | Catégorie du rapport historique |
-| `sex` | Catégories masculine et féminine inscrites dans le rapport | Ne pas inventer d’autre information individuelle |
-| `age_group` | Catégorie adulte ou enfant | Le seuil numérique n’est pas établi par les pages retenues |
-| `survived` | 1 : survivants; 0 : décès du groupe | Les décès sont calculés comme total moins survivants dans le tableau |
-| `frequency` | Effectif de la cellule | Une fréquence n’est pas une observation individuelle |
-| `source_page`, `derivation` | Page et origine du compte | Les transcriptions et vérifications sont documentées |
-
-Quatre cellules ont un effectif nul. Les deux cellules des garçons de première classe correspondent à un groupe vide : sa proportion de survie est indéfinie. Les garçons de deuxième classe sont 11, sans survivant indiqué dans ces tableaux complets : leur proportion vaut zéro. Ces deux situations doivent rester distinctes.
-
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
-
 ## Portée statistique
 
 Le prolongement de l’activité ajuste une régression binomiale sur les 11 groupes non vides. Le modèle résume les associations de ce tableau historique. Il ne démontre pas un effet causal ni une performance prédictive sur d’autres traversées. Le jeu décrit un seul événement, sans échantillonnage aléatoire de naufrages.
@@ -67,8 +71,4 @@ Les listes nominatives du National Museums Liverpool, compilées par Geoffrey E.
 
 Aurélien Nicosia (2026), [Empress of Ireland, version 1.0.0](https://github.com/AurelienNicosiaULaval/empress-of-ireland-data/releases/tag/v1.0.0). Tableaux dérivés sous CC0; code et activité source sous MIT. Les [conditions de réutilisation](https://github.com/AurelienNicosiaULaval/empress-of-ireland-data/blob/v1.0.0/DATA_LICENSE.md) distinguent les tableaux pédagogiques des listes nominatives exclues de la trousse. Voir aussi R Core Team, [documentation de `Titanic`](https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/Titanic.html).
 
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

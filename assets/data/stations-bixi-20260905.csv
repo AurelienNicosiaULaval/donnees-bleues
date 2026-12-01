@@ -1,0 +1,1114 @@
+station_id,name,capacity,groupe_capacite,num_bikes_available,num_docks_available,taux_occupation,etat_operationnel,last_reported_datetime,snapshot_downloaded_at
+319,10e avenue / Masson,23,"Station moyenne, 16 à 25 bornes",19,2,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:55:36Z,2026-09-05T11:04:24Z
+1095,10e avenue Nord / King Est,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T11:00:45Z,2026-09-05T11:04:24Z
+288,12e avenue / St-Zotique,23,"Station moyenne, 16 à 25 bornes",12,10,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:25:57Z,2026-09-05T11:04:24Z
+453,14e avenue / Jean-Talon,15,"Petite station, 15 bornes ou moins",6,6,0.4,Disponible pour location et retour,2026-09-05T09:52:20Z,2026-09-05T11:04:24Z
+686,15e Rue / Robin,27,"Grande station, 26 à 35 bornes",8,18,0.2962962962962963,Disponible pour location et retour,2026-09-05T10:24:06Z,2026-09-05T11:04:24Z
+365,15e avenue / Dandurand,23,"Station moyenne, 16 à 25 bornes",8,9,0.34782608695652173,Disponible pour location et retour,2026-09-05T11:00:07Z,2026-09-05T11:04:24Z
+380,16e avenue / St-Joseph,23,"Station moyenne, 16 à 25 bornes",14,9,0.6086956521739131,Disponible pour location et retour,2026-09-05T11:03:41Z,2026-09-05T11:04:24Z
+458,19e avenue / St-Zotique,23,"Station moyenne, 16 à 25 bornes",8,14,0.34782608695652173,Disponible pour location et retour,2026-09-05T10:16:51Z,2026-09-05T11:04:24Z
+268,1ère avenue / Jean-Talon,23,"Station moyenne, 16 à 25 bornes",8,14,0.34782608695652173,Disponible pour location et retour,2026-09-05T10:38:51Z,2026-09-05T11:04:24Z
+366,1ère avenue / Rosemont,23,"Station moyenne, 16 à 25 bornes",16,4,0.6956521739130435,Disponible pour location et retour,2026-09-05T10:42:00Z,2026-09-05T11:04:24Z
+362,1ère avenue / St-Zotique,19,"Station moyenne, 16 à 25 bornes",16,0,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:51:24Z,2026-09-05T11:04:24Z
+159,20e avenue / de Bellechasse,19,"Station moyenne, 16 à 25 bornes",6,12,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:38:22Z,2026-09-05T11:04:24Z
+738,22e avenue / Everett,19,"Station moyenne, 16 à 25 bornes",14,4,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:56:34Z,2026-09-05T11:04:24Z
+477,26e avenue / Beaubien,15,"Petite station, 15 bornes ou moins",10,2,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:08:10Z,2026-09-05T11:04:24Z
+484,26e avenue / Bélanger,19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T09:59:38Z,2026-09-05T11:04:24Z
+467,29e avenue / St-Zotique,19,"Station moyenne, 16 à 25 bornes",14,4,0.7368421052631579,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+487,29e avenue / de Bellechasse,19,"Station moyenne, 16 à 25 bornes",4,14,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:36:34Z,2026-09-05T11:04:24Z
+293,2e avenue / Beaubien,23,"Station moyenne, 16 à 25 bornes",9,13,0.391304347826087,Disponible pour location et retour,2026-09-05T10:29:25Z,2026-09-05T11:04:24Z
+1128,2e avenue / Centrale,15,"Petite station, 15 bornes ou moins",11,1,0.7333333333333333,Disponible pour location et retour,2026-09-05T10:57:37Z,2026-09-05T11:04:24Z
+129,2e avenue / St-Joseph,19,"Station moyenne, 16 à 25 bornes",13,3,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:27:51Z,2026-09-05T11:04:24Z
+961,35e avenue / Beaubien,23,"Station moyenne, 16 à 25 bornes",11,12,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:43:00Z,2026-09-05T11:04:24Z
+459,3e avenue / Bannantyne,15,"Petite station, 15 bornes ou moins",9,5,0.6,Disponible pour location et retour,2026-09-05T10:48:53Z,2026-09-05T11:04:24Z
+570,3e avenue / Wellington,19,"Station moyenne, 16 à 25 bornes",19,0,1,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+1091,3e avenue / du Conseil,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:48:48Z,2026-09-05T11:04:24Z
+595,4000,3,"Petite station, 15 bornes ou moins",0,3,0,Non installée,2026-07-14T16:31:13Z,2026-09-05T11:04:24Z
+605,4001,3,"Petite station, 15 bornes ou moins",0,2,0,Non installée,2026-07-13T20:50:43Z,2026-09-05T11:04:24Z
+606,4002,0,"Petite station, 15 bornes ou moins",0,0,NA,Non installée,1970-01-02T00:00:00Z,2026-09-05T11:04:24Z
+653,41e avenue / Rosemont,19,"Station moyenne, 16 à 25 bornes",7,10,0.3684210526315789,Disponible pour location et retour,2026-09-05T08:03:30Z,2026-09-05T11:04:24Z
+311,4e avenue / de Verdun,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:26:08Z,2026-09-05T11:04:24Z
+375,5e avenue / Masson,27,"Grande station, 26 à 35 bornes",11,7,0.4074074074074074,Disponible pour location et retour,2026-09-05T10:39:56Z,2026-09-05T11:04:24Z
+74,5e avenue / Rosemont,19,"Station moyenne, 16 à 25 bornes",7,10,0.3684210526315789,Disponible pour location et retour,2026-09-05T09:44:51Z,2026-09-05T11:04:24Z
+36,6037_SWAP,0,"Petite station, 15 bornes ou moins",0,0,NA,Non installée,1970-01-02T00:00:00Z,2026-09-05T11:04:24Z
+304,6404,0,"Petite station, 15 bornes ou moins",0,0,NA,Non installée,1970-01-02T00:00:00Z,2026-09-05T11:04:24Z
+755,6e avenue / Bélanger,23,"Station moyenne, 16 à 25 bornes",9,14,0.391304347826087,Disponible pour location et retour,2026-09-05T10:49:18Z,2026-09-05T11:04:24Z
+492,6e avenue / Villeray,11,"Petite station, 15 bornes ou moins",8,0,0.7272727272727273,Disponible pour location et retour,2026-09-05T07:18:48Z,2026-09-05T11:04:24Z
+303,6e avenue / Wellington,19,"Station moyenne, 16 à 25 bornes",19,0,1,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+1099,7e Avenue Nord / Mercier,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:55:14Z,2026-09-05T11:04:24Z
+11,7e avenue / Masson,19,"Station moyenne, 16 à 25 bornes",8,10,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:39:32Z,2026-09-05T11:04:24Z
+377,7e avenue / St-Joseph,27,"Grande station, 26 à 35 bornes",18,9,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:51:15Z,2026-09-05T11:04:24Z
+747,8039_SWAP,4,"Petite station, 15 bornes ou moins",0,4,0,Non installée,2026-07-07T17:50:06Z,2026-09-05T11:04:24Z
+1240,8341,0,"Petite station, 15 bornes ou moins",0,0,NA,Non installée,1970-01-02T00:00:00Z,2026-09-05T11:04:24Z
+538,8e avenue / Dandurand,23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:31:17Z,2026-09-05T11:04:24Z
+1226,9030,3,"Petite station, 15 bornes ou moins",0,3,0,Non installée,2026-06-19T11:35:31Z,2026-09-05T11:04:24Z
+372,9e avenue / Masson,15,"Petite station, 15 bornes ou moins",8,6,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:52:04Z,2026-09-05T11:04:24Z
+973,9e avenue / Rosemont,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:48:05Z,2026-09-05T11:04:24Z
+932,Alexandre-DeSève / Gareau,23,"Station moyenne, 16 à 25 bornes",15,5,0.6521739130434783,Disponible pour location et retour,2026-09-05T11:03:51Z,2026-09-05T11:04:24Z
+108,Alexandre-DeSève / Ontario,35,"Grande station, 26 à 35 bornes",16,16,0.45714285714285713,Disponible pour location et retour,2026-09-05T10:18:43Z,2026-09-05T11:04:24Z
+94,Alexandre-DeSève / René-Lévesque,19,"Station moyenne, 16 à 25 bornes",4,14,0.21052631578947367,Disponible pour location et retour,2026-09-05T09:51:29Z,2026-09-05T11:04:24Z
+818,Alton-Goldbloom / Notre-Dame,23,"Station moyenne, 16 à 25 bornes",7,14,0.30434782608695654,Disponible pour location et retour,2026-09-05T10:43:53Z,2026-09-05T11:04:24Z
+1026,André / de Rotterdam,31,"Grande station, 26 à 35 bornes",12,19,0.3870967741935484,Disponible pour location et retour,2026-09-05T10:59:58Z,2026-09-05T11:04:24Z
+125,André-Laurendeau / Rachel,23,"Station moyenne, 16 à 25 bornes",0,20,0,Disponible pour location et retour,2026-09-05T09:23:48Z,2026-09-05T11:04:24Z
+6,Ann / Wellington,15,"Petite station, 15 bornes ou moins",1,14,0.06666666666666667,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+672,Argyle / Bannantyne,23,"Station moyenne, 16 à 25 bornes",13,5,0.5652173913043478,Disponible pour location et retour,2026-09-05T07:45:48Z,2026-09-05T11:04:24Z
+983,Armand-Frappier / Louis-R.-Renaud,23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T10:50:11Z,2026-09-05T11:04:24Z
+1017,Aréna Martin-St-Louis (Sylvie / Lauzon),21,"Station moyenne, 16 à 25 bornes",9,12,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:56:40Z,2026-09-05T11:04:24Z
+760,Ateliers municipaux de St-Laurent (Cavendish / Poirier),19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:50:49Z,2026-09-05T11:04:24Z
+126,Atwater / Sherbrooke,31,"Grande station, 26 à 35 bornes",13,18,0.41935483870967744,Disponible pour location et retour,2026-09-05T09:06:36Z,2026-09-05T11:04:24Z
+280,Augustin-Cantin / Shearer,31,"Grande station, 26 à 35 bornes",3,28,0.0967741935483871,Disponible pour location et retour,2026-09-05T10:56:15Z,2026-09-05T11:04:24Z
+255,Aylmer / Milton,23,"Station moyenne, 16 à 25 bornes",3,17,0.13043478260869565,Disponible pour location et retour,2026-09-05T11:02:04Z,2026-09-05T11:04:24Z
+202,Aylmer / Sherbrooke,27,"Grande station, 26 à 35 bornes",4,22,0.14814814814814814,Disponible pour location et retour,2026-09-05T10:51:35Z,2026-09-05T11:04:24Z
+75,Aylmer / Ste-Catherine,35,"Grande station, 26 à 35 bornes",3,32,0.08571428571428572,Disponible pour location et retour,2026-09-05T10:37:24Z,2026-09-05T11:04:24Z
+698,Aylwin / Ontario,27,"Grande station, 26 à 35 bornes",12,14,0.4444444444444444,Disponible pour location et retour,2026-09-05T10:55:18Z,2026-09-05T11:04:24Z
+734,BIXI K5,14,"Petite station, 15 bornes ou moins",9,4,0.6428571428571429,Disponible pour location et retour,2026-09-05T10:55:14Z,2026-09-05T11:04:24Z
+105,Baldwin / Notre-Dame,19,"Station moyenne, 16 à 25 bornes",18,0,0.9473684210526315,Disponible pour location et retour,2026-09-05T09:56:55Z,2026-09-05T11:04:24Z
+514,Ball / Bloomfield,11,"Petite station, 15 bornes ou moins",9,0,0.8181818181818182,Disponible pour location et retour,2026-09-05T10:19:52Z,2026-09-05T11:04:24Z
+517,Basile-Routhier / Émile-Jounault,19,"Station moyenne, 16 à 25 bornes",2,17,0.10526315789473684,Disponible pour location et retour,2026-09-05T07:56:36Z,2026-09-05T11:04:24Z
+77,Bassin Peel (Smith / de la Commune),27,"Grande station, 26 à 35 bornes",8,19,0.2962962962962963,Disponible pour location et retour,2026-09-05T10:56:07Z,2026-09-05T11:04:24Z
+784,Bassin olympique (Chemin du Chenal le Moyne),19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T11:03:29Z,2026-09-05T11:04:24Z
+1012,Beaucourt / St-Elzéar,23,"Station moyenne, 16 à 25 bornes",9,14,0.391304347826087,Disponible pour location et retour,2026-09-05T10:49:50Z,2026-09-05T11:04:24Z
+585,Beaudry / Sherbrooke,27,"Grande station, 26 à 35 bornes",13,13,0.48148148148148145,Disponible pour location et retour,2026-09-05T10:49:29Z,2026-09-05T11:04:24Z
+898,Beauregard / La Salle,19,"Station moyenne, 16 à 25 bornes",6,13,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:44:59Z,2026-09-05T11:04:24Z
+1005,Beauregard / Normandin,23,"Station moyenne, 16 à 25 bornes",6,16,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:36:19Z,2026-09-05T11:04:24Z
+313,Bel-Air / St-Antoine,15,"Petite station, 15 bornes ou moins",14,0,0.9333333333333333,Disponible pour location et retour,2026-09-05T09:32:19Z,2026-09-05T11:04:24Z
+493,Belmont / Robert-Bourassa,27,"Grande station, 26 à 35 bornes",3,24,0.1111111111111111,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+1121,Bennett / Ontario,21,"Station moyenne, 16 à 25 bornes",6,15,0.2857142857142857,Disponible pour location et retour,2026-09-05T11:02:31Z,2026-09-05T11:04:24Z
+1118,Bennett / Pierre-de-Coubertin,21,"Station moyenne, 16 à 25 bornes",4,17,0.19047619047619047,Disponible pour location et retour,2026-09-05T10:50:05Z,2026-09-05T11:04:24Z
+530,Bennett / Ste-Catherine,21,"Station moyenne, 16 à 25 bornes",19,2,0.9047619047619048,Disponible pour location et retour,2026-09-05T10:24:11Z,2026-09-05T11:04:24Z
+1140,Benny / Sherbrooke,23,"Station moyenne, 16 à 25 bornes",19,2,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:56:32Z,2026-09-05T11:04:24Z
+135,Bercy / Rachel,19,"Station moyenne, 16 à 25 bornes",15,0,0.7894736842105263,Disponible pour location et retour,2026-09-05T11:01:24Z,2026-09-05T11:04:24Z
+433,Berlioz / de l'Île des Soeurs,23,"Station moyenne, 16 à 25 bornes",10,12,0.43478260869565216,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+286,Bernard / Jeanne-Mance,23,"Station moyenne, 16 à 25 bornes",11,7,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:24:37Z,2026-09-05T11:04:24Z
+393,Bernard/Davaar,11,"Petite station, 15 bornes ou moins",2,7,0.18181818181818182,Non installée,2026-09-05T04:12:12Z,2026-09-05T11:04:24Z
+173,Berri / Cherrier,39,"Très grande station, 36 bornes ou plus",28,11,0.717948717948718,Disponible pour location et retour,2026-09-05T10:11:26Z,2026-09-05T11:04:24Z
+190,Berri / Gilford,23,"Station moyenne, 16 à 25 bornes",2,20,0.08695652173913043,Disponible pour location et retour,2026-09-05T08:35:35Z,2026-09-05T11:04:24Z
+993,Berri / Jarry,27,"Grande station, 26 à 35 bornes",8,19,0.2962962962962963,Disponible pour location et retour,2026-09-05T10:42:42Z,2026-09-05T11:04:24Z
+137,Berri / Laurier,19,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T10:50:30Z,2026-09-05T11:04:24Z
+545,Berri / Rachel,19,"Station moyenne, 16 à 25 bornes",6,11,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:52:55Z,2026-09-05T11:04:24Z
+710,Beurling / Godin,19,"Station moyenne, 16 à 25 bornes",16,1,0.8421052631578947,Disponible pour location et retour,2026-09-05T11:03:32Z,2026-09-05T11:04:24Z
+1106,Bibliothèque Guy-Bélisle (Arthur-Sauvé / de la Grande-Côte),21,"Station moyenne, 16 à 25 bornes",10,10,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:48:07Z,2026-09-05T11:04:24Z
+797,Bibliothèque Hélène-Charbonneau (Lajeunesse),15,"Petite station, 15 bornes ou moins",0,14,0,Disponible pour location et retour,2026-09-05T10:41:42Z,2026-09-05T11:04:24Z
+781,Bibliothèque Jean-Corbeil (Goncourt / Place Montrichard),11,"Petite station, 15 bornes ou moins",6,1,0.5454545454545454,Disponible pour location et retour,2026-09-05T11:03:40Z,2026-09-05T11:04:24Z
+1051,Bibliothèque Raymond-Lévesque (Cousineau),21,"Station moyenne, 16 à 25 bornes",4,16,0.19047619047619047,Disponible pour location et retour,2026-09-05T10:57:28Z,2026-09-05T11:04:24Z
+1208,Bibliothèque de Ste-Thérèse (du Séminaire / Duquet),19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:48:09Z,2026-09-05T11:04:24Z
+569,Bibliothèque de Verdun (Brown / Bannantyne),19,"Station moyenne, 16 à 25 bornes",15,3,0.7894736842105263,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+832,Bibliothèque du Vieux-St-Laurent (de l'Église / Filiatrault),18,"Station moyenne, 16 à 25 bornes",6,11,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:38:26Z,2026-09-05T11:04:24Z
+586,Bishop / de Maisonneuve,35,"Grande station, 26 à 35 bornes",2,31,0.05714285714285714,Disponible pour location et retour,2026-09-05T11:00:10Z,2026-09-05T11:04:24Z
+239,Bloomfield / Bernard,27,"Grande station, 26 à 35 bornes",8,18,0.2962962962962963,Disponible pour location et retour,2026-09-05T10:42:42Z,2026-09-05T11:04:24Z
+241,Bloomfield / Van Horne,23,"Station moyenne, 16 à 25 bornes",10,6,0.43478260869565216,Disponible pour location et retour,2026-09-05T11:01:28Z,2026-09-05T11:04:24Z
+1153,Boileau / Lacordaire,23,"Station moyenne, 16 à 25 bornes",21,0,0.9130434782608695,Disponible pour location et retour,2026-09-05T10:54:12Z,2026-09-05T11:04:24Z
+323,Bourbonnière / Hochelaga,19,"Station moyenne, 16 à 25 bornes",2,16,0.10526315789473684,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+676,Bourbonnière / Ontario,18,"Station moyenne, 16 à 25 bornes",14,3,0.7777777777777778,Disponible pour location et retour,2026-09-05T08:35:54Z,2026-09-05T11:04:24Z
+1073,Bourbonnière / du Mont-Royal,31,"Grande station, 26 à 35 bornes",25,5,0.8064516129032258,Disponible pour location et retour,2026-09-05T10:41:37Z,2026-09-05T11:04:24Z
+548,Bourget / Notre-Dame,23,"Station moyenne, 16 à 25 bornes",10,12,0.43478260869565216,Disponible pour location et retour,2026-09-05T11:03:01Z,2026-09-05T11:04:24Z
+28,Bourget / St-Jacques,15,"Petite station, 15 bornes ou moins",13,0,0.8666666666666667,Disponible pour location et retour,2026-09-05T08:00:40Z,2026-09-05T11:04:24Z
+1197,Bourgogne / Langevin,17,"Station moyenne, 16 à 25 bornes",9,8,0.5294117647058824,Disponible pour location et retour,2026-09-05T10:35:32Z,2026-09-05T11:04:24Z
+1125,Bourret / Victoria,23,"Station moyenne, 16 à 25 bornes",11,11,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:49:28Z,2026-09-05T11:04:24Z
+250,Boyer / Bélanger,27,"Grande station, 26 à 35 bornes",16,8,0.5925925925925926,Disponible pour location et retour,2026-09-05T09:56:58Z,2026-09-05T11:04:24Z
+341,Boyer / Everett,19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+206,Boyer / Jean-Talon,15,"Petite station, 15 bornes ou moins",1,14,0.06666666666666667,Disponible pour location et retour,2026-09-05T09:02:46Z,2026-09-05T11:04:24Z
+278,Boyer / Rosemont,31,"Grande station, 26 à 35 bornes",13,16,0.41935483870967744,Disponible pour location et retour,2026-09-05T08:50:47Z,2026-09-05T11:04:24Z
+251,Boyer / St-Zotique,27,"Grande station, 26 à 35 bornes",6,17,0.2222222222222222,Disponible pour location et retour,2026-09-05T11:00:44Z,2026-09-05T11:04:24Z
+289,Boyer / de Bellechasse,27,"Grande station, 26 à 35 bornes",16,9,0.5925925925925926,Disponible pour location et retour,2026-09-05T10:53:29Z,2026-09-05T11:04:24Z
+169,Boyer / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",18,5,0.782608695652174,Disponible pour location et retour,2026-09-05T06:36:23Z,2026-09-05T11:04:24Z
+5,Brittany / Ainsley,23,"Station moyenne, 16 à 25 bornes",13,8,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:59:15Z,2026-09-05T11:04:24Z
+748,Bégin / du Parc,23,"Station moyenne, 16 à 25 bornes",10,12,0.43478260869565216,Disponible pour location et retour,2026-09-05T11:03:32Z,2026-09-05T11:04:24Z
+245,Bélanger / St-Denis,23,"Station moyenne, 16 à 25 bornes",2,21,0.08695652173913043,Disponible pour location et retour,2026-09-05T09:12:55Z,2026-09-05T11:04:24Z
+828,CHSLD Joseph-François-Perrault (St-Michel / Everett),18,"Station moyenne, 16 à 25 bornes",3,14,0.16666666666666666,Disponible pour location et retour,2026-09-05T10:57:24Z,2026-09-05T11:04:24Z
+838,CHSLD Robert Cliche (de Bellechasse / 16e avenue),15,"Petite station, 15 bornes ou moins",11,4,0.7333333333333333,Disponible pour location et retour,2026-09-05T10:39:41Z,2026-09-05T11:04:24Z
+772,CHSLD St-Michel (8e avenue / Jarry),15,"Petite station, 15 bornes ou moins",10,4,0.6666666666666666,Disponible pour location et retour,2026-09-05T09:37:01Z,2026-09-05T11:04:24Z
+756,CHU Ste-Justine (de la Côte Ste-Catherine / Hudson),37,"Très grande station, 36 bornes ou plus",11,26,0.2972972972972973,Disponible pour location et retour,2026-09-05T10:59:22Z,2026-09-05T11:04:24Z
+957,Calixa-Lavallée / Rachel,29,"Grande station, 26 à 35 bornes",8,20,0.27586206896551724,Disponible pour location et retour,2026-09-05T10:57:53Z,2026-09-05T11:04:24Z
+138,Calixa-Lavallée / Rachel (ouest),37,"Très grande station, 36 bornes ou plus",22,15,0.5945945945945946,Disponible pour location et retour,2026-09-05T09:58:15Z,2026-09-05T11:04:24Z
+403,Campus MIL (Outremont / Thérèse-Lavoie Roux),31,"Grande station, 26 à 35 bornes",15,14,0.4838709677419355,Disponible pour location et retour,2026-09-05T10:13:03Z,2026-09-05T11:04:24Z
+496,Canning / Notre-Dame,27,"Grande station, 26 à 35 bornes",8,19,0.2962962962962963,Disponible pour location et retour,2026-09-05T10:55:07Z,2026-09-05T11:04:24Z
+644,Carignan / Beaubien,15,"Petite station, 15 bornes ou moins",10,1,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:40:27Z,2026-09-05T11:04:24Z
+887,Carrefour Angrignon (Angrignon / Newman),17,"Station moyenne, 16 à 25 bornes",0,16,0,Disponible pour location et retour,2026-09-05T10:43:44Z,2026-09-05T11:04:24Z
+1218,Carson / Dorval,21,"Station moyenne, 16 à 25 bornes",4,16,0.19047619047619047,Disponible pour location et retour,2026-09-05T10:37:02Z,2026-09-05T11:04:24Z
+739,Cartier / 64e avenue,27,"Grande station, 26 à 35 bornes",10,16,0.37037037037037035,Disponible pour location et retour,2026-09-05T10:34:28Z,2026-09-05T11:04:24Z
+269,Cartier / Bélanger,23,"Station moyenne, 16 à 25 bornes",18,3,0.782608695652174,Disponible pour location et retour,2026-09-05T11:02:13Z,2026-09-05T11:04:24Z
+256,Cartier / Dandurand,23,"Station moyenne, 16 à 25 bornes",15,6,0.6521739130434783,Disponible pour location et retour,2026-09-05T11:02:39Z,2026-09-05T11:04:24Z
+544,Cartier / Marie-Anne,21,"Station moyenne, 16 à 25 bornes",5,13,0.23809523809523808,Disponible pour location et retour,2026-09-05T09:00:40Z,2026-09-05T11:04:24Z
+543,Cartier / Masson,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T09:41:16Z,2026-09-05T11:04:24Z
+417,Cartier / Rosemont,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T09:46:01Z,2026-09-05T11:04:24Z
+903,Cartier / du Coteau-Rouge,18,"Station moyenne, 16 à 25 bornes",7,11,0.3888888888888889,Disponible pour location et retour,2026-09-05T11:00:48Z,2026-09-05T11:04:24Z
+640,Casgrain / Maguire,23,"Station moyenne, 16 à 25 bornes",6,15,0.2608695652173913,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+116,Casgrain / de Castelnau,27,"Grande station, 26 à 35 bornes",6,19,0.2222222222222222,Disponible pour location et retour,2026-09-05T08:41:30Z,2026-09-05T11:04:24Z
+407,Casino de Montréal,34,"Grande station, 26 à 35 bornes",10,24,0.29411764705882354,Disponible pour location et retour,2026-09-05T10:38:44Z,2026-09-05T11:04:24Z
+59,Cathcart / McGill College,27,"Grande station, 26 à 35 bornes",2,23,0.07407407407407407,Disponible pour location et retour,2026-09-05T11:04:11Z,2026-09-05T11:04:24Z
+1059,Cavendish / Dr.-Frederick-Philips,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T11:03:04Z,2026-09-05T11:04:24Z
+762,Centre des loisirs (Tassé / Grenet),15,"Petite station, 15 bornes ou moins",9,2,0.6,Disponible pour location et retour,2026-09-05T10:39:00Z,2026-09-05T11:04:24Z
+867,Centre récréatif Édouard-Rivet (Notre-Dame / Lesage),15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:58:22Z,2026-09-05T11:04:24Z
+511,Centre ÉPIC (St-Zotique / 40e avenue),23,"Station moyenne, 16 à 25 bornes",7,16,0.30434782608695654,Disponible pour location et retour,2026-09-05T10:57:49Z,2026-09-05T11:04:24Z
+622,Chabanel / de l'Esplanade,23,"Station moyenne, 16 à 25 bornes",5,14,0.21739130434782608,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+623,Chabanel / du Parc,30,"Grande station, 26 à 35 bornes",18,11,0.6,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+263,Chabot / Beaubien,15,"Petite station, 15 bornes ou moins",13,0,0.8666666666666667,Disponible pour location et retour,2026-09-05T09:48:33Z,2026-09-05T11:04:24Z
+918,Chabot / Laurier,19,"Station moyenne, 16 à 25 bornes",18,0,0.9473684210526315,Disponible pour location et retour,2026-09-05T11:02:39Z,2026-09-05T11:04:24Z
+264,Chabot / St-Zotique,19,"Station moyenne, 16 à 25 bornes",16,0,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:22:55Z,2026-09-05T11:04:24Z
+189,Chabot / Villeray,15,"Petite station, 15 bornes ou moins",10,2,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:43:43Z,2026-09-05T11:04:24Z
+152,Chabot / du Mont-Royal,27,"Grande station, 26 à 35 bornes",14,12,0.5185185185185185,Disponible pour location et retour,2026-09-05T09:57:02Z,2026-09-05T11:04:24Z
+423,Chambord / Fleury,23,"Station moyenne, 16 à 25 bornes",7,15,0.30434782608695654,Disponible pour location et retour,2026-09-05T09:19:50Z,2026-09-05T11:04:24Z
+232,Chambord / Gilford,19,"Station moyenne, 16 à 25 bornes",9,9,0.47368421052631576,Disponible pour location et retour,2026-09-05T11:02:15Z,2026-09-05T11:04:24Z
+157,Chambord / du Mont-Royal,27,"Grande station, 26 à 35 bornes",2,23,0.07407407407407407,Disponible pour location et retour,2026-09-05T10:25:15Z,2026-09-05T11:04:24Z
+639,Champlain / Gagné,19,"Station moyenne, 16 à 25 bornes",4,13,0.21052631578947367,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+149,Chapleau / du Mont-Royal,27,"Grande station, 26 à 35 bornes",16,9,0.5925925925925926,Disponible pour location et retour,2026-09-05T09:39:12Z,2026-09-05T11:04:24Z
+1045,Charles / Mance,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:45:11Z,2026-09-05T11:04:24Z
+958,Charles-Biddle / Atwater,31,"Grande station, 26 à 35 bornes",3,28,0.0967741935483871,Disponible pour location et retour,2026-09-05T11:03:15Z,2026-09-05T11:04:24Z
+86,Chomedey / Ste-Catherine,27,"Grande station, 26 à 35 bornes",23,4,0.8518518518518519,Disponible pour location et retour,2026-09-05T10:55:19Z,2026-09-05T11:04:24Z
+84,Chomedey / de Maisonneuve,27,"Grande station, 26 à 35 bornes",27,0,1,Disponible pour location et retour,2026-09-05T09:27:02Z,2026-09-05T11:04:24Z
+258,Christophe-Colomb / Beaubien,19,"Station moyenne, 16 à 25 bornes",14,4,0.7368421052631579,Disponible pour location et retour,2026-09-05T08:56:29Z,2026-09-05T11:04:24Z
+270,Christophe-Colomb / St-Joseph,27,"Grande station, 26 à 35 bornes",9,16,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:51:42Z,2026-09-05T11:04:24Z
+925,Churchill / Empire,21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:44:02Z,2026-09-05T11:04:24Z
+31,City Councillors / de Maisonneuve,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:51:02Z,2026-09-05T11:04:24Z
+580,City Councillors / du Président-Kennedy,31,"Grande station, 26 à 35 bornes",0,31,0,Disponible pour location et retour,2026-09-05T10:24:48Z,2026-09-05T11:04:24Z
+962,Cité des Arts du Cirque ( Paul-Boutet / des Regratiers),19,"Station moyenne, 16 à 25 bornes",16,2,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:50:54Z,2026-09-05T11:04:24Z
+236,Clanranald / de la Côte-St-Luc,19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T11:03:13Z,2026-09-05T11:04:24Z
+3,Clark / Evans,16,"Station moyenne, 16 à 25 bornes",6,9,0.375,Disponible pour location et retour,2026-09-05T11:02:31Z,2026-09-05T11:04:24Z
+519,Clark / Fleury,19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:21:39Z,2026-09-05T11:04:24Z
+437,Clark / Laurier,19,"Station moyenne, 16 à 25 bornes",0,18,0,Disponible pour location et retour,2026-09-05T11:02:05Z,2026-09-05T11:04:24Z
+432,Clark / Prince-Arthur,31,"Grande station, 26 à 35 bornes",0,29,0,Disponible pour location et retour,2026-09-05T08:52:29Z,2026-09-05T11:04:24Z
+181,Clark / Rachel,15,"Petite station, 15 bornes ou moins",2,12,0.13333333333333333,Disponible pour location et retour,2026-09-05T10:32:08Z,2026-09-05T11:04:24Z
+220,Clark / Rachel (sud),30,"Grande station, 26 à 35 bornes",9,19,0.3,Disponible pour location et retour,2026-09-05T09:43:48Z,2026-09-05T11:04:24Z
+199,Clark / St-Viateur,15,"Petite station, 15 bornes ou moins",1,12,0.06666666666666667,Disponible pour location et retour,2026-09-05T11:03:29Z,2026-09-05T11:04:24Z
+228,Clark / de l'Arcade,19,"Station moyenne, 16 à 25 bornes",2,17,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:45:24Z,2026-09-05T11:04:24Z
+978,Collège Ahuntsic (St-Hubert / Émile-Journault),23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T11:03:52Z,2026-09-05T11:04:24Z
+913,Collège André-Grasset (Crémazie / Christophe-Colomb),19,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T10:59:50Z,2026-09-05T11:04:24Z
+941,Collège Bois-de-Boulogne (Bois-de-Boulogne / Carrier),25,"Station moyenne, 16 à 25 bornes",9,15,0.36,Disponible pour location et retour,2026-09-05T11:03:45Z,2026-09-05T11:04:24Z
+1239,Collège Marie de France (Roslyn),21,"Station moyenne, 16 à 25 bornes",1,20,0.047619047619047616,Disponible pour location et retour,2026-09-05T10:55:55Z,2026-09-05T11:04:24Z
+979,Collège de Maisonneuve (Sherbrooke / Bourbonnière),17,"Station moyenne, 16 à 25 bornes",5,12,0.29411764705882354,Disponible pour location et retour,2026-09-05T10:35:25Z,2026-09-05T11:04:24Z
+840,Collège de Rosemont (Beaubien / 15e avenue),29,"Grande station, 26 à 35 bornes",2,26,0.06896551724137931,Disponible pour location et retour,2026-09-05T10:48:25Z,2026-09-05T11:04:24Z
+211,Coloniale / Marie-Anne,23,"Station moyenne, 16 à 25 bornes",12,11,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:42:16Z,2026-09-05T11:04:24Z
+244,Coloniale / Rachel,27,"Grande station, 26 à 35 bornes",17,9,0.6296296296296297,Disponible pour location et retour,2026-09-05T11:03:34Z,2026-09-05T11:04:24Z
+1103,Complexe Aquatique St-Eustache (Arthur-Sauvé),21,"Station moyenne, 16 à 25 bornes",9,11,0.42857142857142855,Disponible pour location et retour,2026-09-05T11:00:52Z,2026-09-05T11:04:24Z
+888,Complexe Desjardins (St-Urbain / René-Lévesque),41,"Très grande station, 36 bornes ou plus",7,33,0.17073170731707318,Disponible pour location et retour,2026-09-05T10:46:36Z,2026-09-05T11:04:24Z
+130,Complexe Loto-Québec (Bridge),17,"Station moyenne, 16 à 25 bornes",6,10,0.35294117647058826,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+1188,Complexe Multisport de St-Eustache (Grignon / Jérôme-Richer),15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:43:09Z,2026-09-05T11:04:24Z
+1219,Complexe aquatique et sportif (Dawson),15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:42:50Z,2026-09-05T11:04:24Z
+81,Crescent / René-Lévesque,31,"Grande station, 26 à 35 bornes",1,25,0.03225806451612903,Disponible pour location et retour,2026-09-05T10:28:48Z,2026-09-05T11:04:24Z
+9,Crescent / de Maisonneuve,23,"Station moyenne, 16 à 25 bornes",0,21,0,Disponible pour location et retour,2026-09-05T10:27:39Z,2026-09-05T11:04:24Z
+988,Curé-Labelle / 77e Avenue,19,"Station moyenne, 16 à 25 bornes",15,4,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:37:33Z,2026-09-05T11:04:24Z
+1162,Curé-Poirier / Joliette,19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T11:02:01Z,2026-09-05T11:04:24Z
+1166,Curé-Poirier / Roland-Therrien,21,"Station moyenne, 16 à 25 bornes",5,16,0.23809523809523808,Disponible pour location et retour,2026-09-05T10:48:14Z,2026-09-05T11:04:24Z
+1043,Cuvillier / de Chambly,19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:55:05Z,2026-09-05T11:04:24Z
+57,Cypress / Stanley,27,"Grande station, 26 à 35 bornes",0,27,0,Non installée,2026-09-02T19:12:47Z,2026-09-05T11:04:24Z
+719,Cégep André-Laurendeau (Lapierre),29,"Grande station, 26 à 35 bornes",10,19,0.3448275862068966,Disponible pour location et retour,2026-09-05T10:53:48Z,2026-09-05T11:04:24Z
+1070,Cégep Gérald-Godin (Gouin),23,"Station moyenne, 16 à 25 bornes",13,9,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:52:58Z,2026-09-05T11:04:24Z
+693,Cégep Marie-Victorin,11,"Petite station, 15 bornes ou moins",1,8,0.09090909090909091,Disponible pour location et retour,2026-09-05T10:58:17Z,2026-09-05T11:04:24Z
+1079,Cégep de Sherbrooke (du Cégep / Terrill),21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T11:02:56Z,2026-09-05T11:04:24Z
+740,Cégep de St-Laurent (Ste-Croix / du Collège),21,"Station moyenne, 16 à 25 bornes",0,21,0,Disponible pour location et retour,2026-09-05T10:50:45Z,2026-09-05T11:04:24Z
+823,Cégep du Vieux-Montréal (Ontario / de l'Hôtel-de-Ville),15,"Petite station, 15 bornes ou moins",0,15,0,Disponible pour location et retour,2026-09-05T10:39:02Z,2026-09-05T11:04:24Z
+911,Cégep Édouard-Montpetit (de Normandie),19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T11:02:00Z,2026-09-05T11:04:24Z
+1126,Côte-des-Neiges / Carlton,21,"Station moyenne, 16 à 25 bornes",7,13,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:40:52Z,2026-09-05T11:04:24Z
+970,Dandurand / de Lorimier,19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:45:48Z,2026-09-05T11:04:24Z
+387,Darling / Sherbrooke,23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:22:06Z,2026-09-05T11:04:24Z
+1036,Darveau / de Lyon,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:58:16Z,2026-09-05T11:04:24Z
+1158,Davis / Montée St-Hubert,19,"Station moyenne, 16 à 25 bornes",2,17,0.10526315789473684,Disponible pour location et retour,2026-09-05T11:02:11Z,2026-09-05T11:04:24Z
+1075,Denault / Claire-Jolicoeur,21,"Station moyenne, 16 à 25 bornes",11,10,0.5238095238095238,Disponible pour location et retour,2026-09-05T10:50:15Z,2026-09-05T11:04:24Z
+922,Desaulniers / Marquette,21,"Station moyenne, 16 à 25 bornes",8,10,0.38095238095238093,Disponible pour location et retour,2026-09-05T10:45:28Z,2026-09-05T11:04:24Z
+331,Desjardins / Ontario,23,"Station moyenne, 16 à 25 bornes",12,9,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:19:33Z,2026-09-05T11:04:24Z
+651,Dollard / Bernard,23,"Station moyenne, 16 à 25 bornes",6,16,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:39:16Z,2026-09-05T11:04:24Z
+534,Dollard / Van Horne,23,"Station moyenne, 16 à 25 bornes",11,10,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:49:44Z,2026-09-05T11:04:24Z
+1116,Dollard / de la Vérendrye,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:41:51Z,2026-09-05T11:04:24Z
+237,Dorion / Gauthier,23,"Station moyenne, 16 à 25 bornes",18,4,0.782608695652174,Disponible pour location et retour,2026-09-05T10:55:53Z,2026-09-05T11:04:24Z
+907,Dorion / Ontario,31,"Grande station, 26 à 35 bornes",26,4,0.8387096774193549,Disponible pour location et retour,2026-09-05T11:01:03Z,2026-09-05T11:04:24Z
+102,Dorion / Ste-Catherine,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:32:03Z,2026-09-05T11:04:24Z
+127,Drolet / Beaubien,35,"Grande station, 26 à 35 bornes",22,11,0.6285714285714286,Disponible pour location et retour,2026-09-05T08:13:09Z,2026-09-05T11:04:24Z
+334,Drolet / Gounod,23,"Station moyenne, 16 à 25 bornes",9,14,0.391304347826087,Disponible pour location et retour,2026-09-05T10:47:41Z,2026-09-05T11:04:24Z
+576,Drolet / Jarry,19,"Station moyenne, 16 à 25 bornes",3,16,0.15789473684210525,Disponible pour location et retour,2026-09-05T08:48:05Z,2026-09-05T11:04:24Z
+134,Drolet / Marie-Anne,23,"Station moyenne, 16 à 25 bornes",5,18,0.21739130434782608,Disponible pour location et retour,2026-09-05T10:53:51Z,2026-09-05T11:04:24Z
+315,Drolet / St-Zotique,31,"Grande station, 26 à 35 bornes",28,0,0.9032258064516129,Disponible pour location et retour,2026-09-05T11:01:57Z,2026-09-05T11:04:24Z
+133,Drummond / Sherbrooke,23,"Station moyenne, 16 à 25 bornes",1,20,0.043478260869565216,Disponible pour location et retour,2026-09-05T10:22:17Z,2026-09-05T11:04:24Z
+1,Drummond / de Maisonneuve,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T11:03:25Z,2026-09-05T11:04:24Z
+56,Drummond / des-Canadiens-de-Montréal,43,"Très grande station, 36 bornes ou plus",18,24,0.4186046511627907,Disponible pour location et retour,2026-09-05T10:50:55Z,2026-09-05T11:04:24Z
+1206,Ducharme / Curé-Labelle,21,"Station moyenne, 16 à 25 bornes",8,13,0.38095238095238093,Disponible pour location et retour,2026-09-05T10:49:30Z,2026-09-05T11:04:24Z
+646,Duchesneau / de Marseille,19,"Station moyenne, 16 à 25 bornes",10,6,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:00:28Z,2026-09-05T11:04:24Z
+997,Dufault / Lesage,23,"Station moyenne, 16 à 25 bornes",13,9,0.5652173913043478,Disponible pour location et retour,2026-09-05T11:02:30Z,2026-09-05T11:04:24Z
+574,Dufour / de Chateaubriand,15,"Petite station, 15 bornes ou moins",9,5,0.6,Disponible pour location et retour,2026-09-05T07:54:50Z,2026-09-05T11:04:24Z
+76,Duke / Nazareth,19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+179,Duluth / St-Denis,14,"Petite station, 15 bornes ou moins",1,12,0.07142857142857142,Disponible pour location et retour,2026-09-05T11:04:05Z,2026-09-05T11:04:24Z
+114,Dupuis / de la Côte-des-Neiges,31,"Grande station, 26 à 35 bornes",23,3,0.7419354838709677,Disponible pour location et retour,2026-09-05T11:04:08Z,2026-09-05T11:04:24Z
+757,Durocher / Beaumont,19,"Station moyenne, 16 à 25 bornes",16,3,0.8421052631578947,Disponible pour location et retour,2026-09-05T11:03:17Z,2026-09-05T11:04:24Z
+1133,Durocher / Bernard,21,"Station moyenne, 16 à 25 bornes",12,8,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:42:50Z,2026-09-05T11:04:24Z
+547,Durocher / Prince-Arthur,27,"Grande station, 26 à 35 bornes",1,26,0.037037037037037035,Disponible pour location et retour,2026-09-05T10:22:03Z,2026-09-05T11:04:24Z
+733,Duvernay / Charlevoix,27,"Grande station, 26 à 35 bornes",3,24,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:53:25Z,2026-09-05T11:04:24Z
+327,Dézéry / Ontario,27,"Grande station, 26 à 35 bornes",20,6,0.7407407407407407,Disponible pour location et retour,2026-09-05T11:03:14Z,2026-09-05T11:04:24Z
+499,Eadie / Galt,19,"Station moyenne, 16 à 25 bornes",5,11,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:40:54Z,2026-09-05T11:04:24Z
+523,Earnscliffe / Queen-Mary,23,"Station moyenne, 16 à 25 bornes",2,20,0.08695652173913043,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+1174,Edgar / Stratton,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:50:21Z,2026-09-05T11:04:24Z
+463,Egan / Laurendeau,19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T08:26:44Z,2026-09-05T11:04:24Z
+389,Elmwood / McDougall,15,"Petite station, 15 bornes ou moins",11,2,0.7333333333333333,Disponible pour location et retour,2026-09-05T09:44:18Z,2026-09-05T11:04:24Z
+1054,Empire / Régent,15,"Petite station, 15 bornes ou moins",13,1,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:42:20Z,2026-09-05T11:04:24Z
+801,Espaces Waverly (Waverly / Jean-Talon),21,"Station moyenne, 16 à 25 bornes",4,13,0.19047619047619047,Disponible pour location et retour,2026-09-05T10:51:17Z,2026-09-05T11:04:24Z
+1067,Esther-Blondin / de Pierrefonds,23,"Station moyenne, 16 à 25 bornes",10,13,0.43478260869565216,Disponible pour location et retour,2026-09-05T10:59:59Z,2026-09-05T11:04:24Z
+521,Everett / Garnier,23,"Station moyenne, 16 à 25 bornes",7,14,0.30434782608695654,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+230,Fabre / Laurier,26,"Grande station, 26 à 35 bornes",24,1,0.9230769230769231,Disponible pour location et retour,2026-09-05T10:53:32Z,2026-09-05T11:04:24Z
+266,Fabre / St-Zotique,19,"Station moyenne, 16 à 25 bornes",15,2,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:25:28Z,2026-09-05T11:04:24Z
+964,Fabre / Villeray,23,"Station moyenne, 16 à 25 bornes",14,8,0.6086956521739131,Disponible pour location et retour,2026-09-05T11:01:55Z,2026-09-05T11:04:24Z
+333,Faillon / St-Denis,23,"Station moyenne, 16 à 25 bornes",14,2,0.6086956521739131,Disponible pour location et retour,2026-09-05T09:24:42Z,2026-09-05T11:04:24Z
+609,Fairmount / Hutchison,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:08:12Z,2026-09-05T11:04:24Z
+1035,Faribault / de Chambly,19,"Station moyenne, 16 à 25 bornes",10,8,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:45:29Z,2026-09-05T11:04:24Z
+583,Favard / Charon,23,"Station moyenne, 16 à 25 bornes",9,11,0.391304347826087,Disponible pour location et retour,2026-09-05T11:01:05Z,2026-09-05T11:04:24Z
+870,Fernand-Lafontaine / Adoncour,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:40:45Z,2026-09-05T11:04:24Z
+618,Fleury / Sackville,19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+486,Fortune / Wellington,27,"Grande station, 26 à 35 bornes",10,16,0.37037037037037035,Disponible pour location et retour,2026-09-05T09:52:08Z,2026-09-05T11:04:24Z
+470,Francis / Fleury,15,"Petite station, 15 bornes ou moins",5,9,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:02:28Z,2026-09-05T11:04:24Z
+1065,Fredmir / de Pierrefonds,23,"Station moyenne, 16 à 25 bornes",11,12,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:35:59Z,2026-09-05T11:04:24Z
+99,Frontenac / Ste-Catherine,17,"Station moyenne, 16 à 25 bornes",16,0,0.9411764705882353,Disponible pour location et retour,2026-09-05T08:57:53Z,2026-09-05T11:04:24Z
+1193,Fréchette / Lebel,13,"Petite station, 15 bornes ou moins",5,8,0.38461538461538464,Disponible pour location et retour,2026-09-05T10:35:26Z,2026-09-05T11:04:24Z
+292,Fullum / Gilford,23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:52:24Z,2026-09-05T11:04:24Z
+900,Fullum / Hochelaga,27,"Grande station, 26 à 35 bornes",10,17,0.37037037037037035,Disponible pour location et retour,2026-09-05T10:54:28Z,2026-09-05T11:04:24Z
+753,Fullum / Lalonde,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:50:33Z,2026-09-05T11:04:24Z
+541,Fullum / Marie-Anne,27,"Grande station, 26 à 35 bornes",25,1,0.9259259259259259,Disponible pour location et retour,2026-09-05T10:42:52Z,2026-09-05T11:04:24Z
+119,Fullum / Sherbrooke,31,"Grande station, 26 à 35 bornes",22,7,0.7096774193548387,Disponible pour location et retour,2026-09-05T11:01:16Z,2026-09-05T11:04:24Z
+635,Gagne / LaSalle,19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T06:21:47Z,2026-09-05T11:04:24Z
+1077,Galt Ouest / Belvédère Sud,21,"Station moyenne, 16 à 25 bornes",11,10,0.5238095238095238,Disponible pour location et retour,2026-09-05T10:53:30Z,2026-09-05T11:04:24Z
+1080,Galt Ouest / McManamy,21,"Station moyenne, 16 à 25 bornes",11,10,0.5238095238095238,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+1087,Galt Ouest / Tétreault,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:43:16Z,2026-09-05T11:04:24Z
+1221,Gare Dorval (Montréal-Toronto / Côte-de-Liesse),21,"Station moyenne, 16 à 25 bornes",9,12,0.42857142857142855,Disponible pour location et retour,2026-09-05T11:04:11Z,2026-09-05T11:04:24Z
+885,Gare LaSalle (Highlands),19,"Station moyenne, 16 à 25 bornes",8,10,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:57:32Z,2026-09-05T11:04:24Z
+862,Gare Lachine (Sir George Simpson / 48e avenue),15,"Petite station, 15 bornes ou moins",2,13,0.13333333333333333,Disponible pour location et retour,2026-09-05T11:00:05Z,2026-09-05T11:04:24Z
+1047,Gare Longueuil-St-Hubert (de l'Aéroport),21,"Station moyenne, 16 à 25 bornes",3,18,0.14285714285714285,Disponible pour location et retour,2026-09-05T11:03:36Z,2026-09-05T11:04:24Z
+954,Gare Montréal-Ouest (Coffee / Elmhurst),19,"Station moyenne, 16 à 25 bornes",10,6,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:45:51Z,2026-09-05T11:04:24Z
+825,Gare St-Michel / Montréal-Nord (Pie-IX / 56e),15,"Petite station, 15 bornes ou moins",8,5,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:37:20Z,2026-09-05T11:04:24Z
+1018,Gare Ste-Rose (Ste-Rose E),22,"Station moyenne, 16 à 25 bornes",1,20,0.045454545454545456,Disponible pour location et retour,2026-09-05T10:51:37Z,2026-09-05T11:04:24Z
+1204,Gare Ste-Thérèse (des Pianos / Virginie),19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:34:35Z,2026-09-05T11:04:24Z
+1007,Gare Vimont (Bellerose O),21,"Station moyenne, 16 à 25 bornes",6,15,0.2857142857142857,Disponible pour location et retour,2026-09-05T10:49:31Z,2026-09-05T11:04:24Z
+1164,Gareau / Lapointe,19,"Station moyenne, 16 à 25 bornes",4,13,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:49:21Z,2026-09-05T11:04:24Z
+47,Garnier / Beaubien,15,"Petite station, 15 bornes ou moins",5,7,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:01:07Z,2026-09-05T11:04:24Z
+160,Garnier / Gilford,19,"Station moyenne, 16 à 25 bornes",19,0,1,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+167,Garnier / St-Grégoire,23,"Station moyenne, 16 à 25 bornes",21,1,0.9130434782608695,Disponible pour location et retour,2026-09-05T10:42:11Z,2026-09-05T11:04:24Z
+912,Garnier / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",17,5,0.7391304347826086,Disponible pour location et retour,2026-09-05T10:59:12Z,2026-09-05T11:04:24Z
+396,Gary-Carter / St-Laurent,42,"Très grande station, 36 bornes ou plus",32,5,0.7619047619047619,Disponible pour location et retour,2026-09-05T10:09:31Z,2026-09-05T11:04:24Z
+901,Gascon / Hochelaga,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T11:01:02Z,2026-09-05T11:04:24Z
+110,Gascon / de Rouen,23,"Station moyenne, 16 à 25 bornes",21,2,0.9130434782608695,Disponible pour location et retour,2026-09-05T10:58:10Z,2026-09-05T11:04:24Z
+140,Gauthier / Papineau,23,"Station moyenne, 16 à 25 bornes",20,3,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:55:59Z,2026-09-05T11:04:24Z
+139,Gauthier / de Lorimier,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:14:36Z,2026-09-05T11:04:24Z
+1147,Gaétan-Laberge / de l'Église,19,"Station moyenne, 16 à 25 bornes",12,7,0.631578947368421,Disponible pour location et retour,2026-09-05T10:44:31Z,2026-09-05T11:04:24Z
+968,Georges-Vanier / Notre-Dame,19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:34:53Z,2026-09-05T11:04:24Z
+656,Gilford / Papineau,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:56:40Z,2026-09-05T11:04:24Z
+663,Gilford / Parthenais,15,"Petite station, 15 bornes ou moins",13,1,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:52:19Z,2026-09-05T11:04:24Z
+742,Gilford / St-Denis,39,"Très grande station, 36 bornes ou plus",1,38,0.02564102564102564,Disponible pour location et retour,2026-09-05T10:54:37Z,2026-09-05T11:04:24Z
+158,Gilford / de Brébeuf,19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T09:44:38Z,2026-09-05T11:04:24Z
+505,Gilford / de la Roche,18,"Station moyenne, 16 à 25 bornes",16,2,0.8888888888888888,Disponible pour location et retour,2026-09-05T10:53:23Z,2026-09-05T11:04:24Z
+364,Gilford / des Érables,19,"Station moyenne, 16 à 25 bornes",11,7,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:47:35Z,2026-09-05T11:04:24Z
+1098,Gillespie / King Ouest,19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T11:03:23Z,2026-09-05T11:04:24Z
+666,Glengarry / Graham,15,"Petite station, 15 bornes ou moins",11,1,0.7333333333333333,Disponible pour location et retour,2026-09-05T04:35:07Z,2026-09-05T11:04:24Z
+744,Gloria / Dollard,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:38:45Z,2026-09-05T11:04:24Z
+1130,Gordon / Wellington,15,"Petite station, 15 bornes ou moins",3,12,0.2,Disponible pour location et retour,2026-09-05T10:43:36Z,2026-09-05T11:04:24Z
+314,Goyer / Côte-des-Neiges,19,"Station moyenne, 16 à 25 bornes",8,8,0.42105263157894735,Disponible pour location et retour,2026-09-05T09:41:34Z,2026-09-05T11:04:24Z
+724,Graham / Brookfield,23,"Station moyenne, 16 à 25 bornes",11,11,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:48:54Z,2026-09-05T11:04:24Z
+629,Graham / Kindersley,11,"Petite station, 15 bornes ou moins",3,5,0.2727272727272727,Disponible pour location et retour,2026-09-05T11:00:11Z,2026-09-05T11:04:24Z
+711,Grand Boulevard / de Terrebonne,23,"Station moyenne, 16 à 25 bornes",20,2,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:59:58Z,2026-09-05T11:04:24Z
+568,Greene / Workman,19,"Station moyenne, 16 à 25 bornes",16,3,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:59:08Z,2026-09-05T11:04:24Z
+625,Grey / Sherbrooke,21,"Station moyenne, 16 à 25 bornes",15,5,0.7142857142857143,Disponible pour location et retour,2026-09-05T10:54:16Z,2026-09-05T11:04:24Z
+446,Guilbault / St-Charles,23,"Station moyenne, 16 à 25 bornes",9,14,0.391304347826087,Disponible pour location et retour,2026-09-05T08:59:39Z,2026-09-05T11:04:24Z
+336,Guizot / St-Denis,19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T11:02:00Z,2026-09-05T11:04:24Z
+332,Guizot / St-Laurent,19,"Station moyenne, 16 à 25 bornes",12,6,0.631578947368421,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+807,HEC (Decelles / Jean-Brillant),25,"Station moyenne, 16 à 25 bornes",11,12,0.44,Disponible pour location et retour,2026-09-05T10:58:24Z,2026-09-05T11:04:24Z
+987,Halte de Sedan (16e Rue / Pl. de la 16 Rue),23,"Station moyenne, 16 à 25 bornes",5,18,0.21739130434782608,Disponible pour location et retour,2026-09-05T11:00:31Z,2026-09-05T11:04:24Z
+480,Hamel / Sauriol,15,"Petite station, 15 bornes ou moins",7,2,0.4666666666666667,Disponible pour location et retour,2026-09-05T06:17:20Z,2026-09-05T11:04:24Z
+953,Hamilton / Jolicoeur,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:57:22Z,2026-09-05T11:04:24Z
+343,Harvard / de Monkland,23,"Station moyenne, 16 à 25 bornes",20,3,0.8695652173913043,Disponible pour location et retour,2026-09-05T09:15:39Z,2026-09-05T11:04:24Z
+144,Henri-Julien / Duluth,27,"Grande station, 26 à 35 bornes",12,15,0.4444444444444444,Disponible pour location et retour,2026-09-05T10:51:24Z,2026-09-05T11:04:24Z
+546,Henri-Julien / Laurier,19,"Station moyenne, 16 à 25 bornes",15,4,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:53:51Z,2026-09-05T11:04:24Z
+50,Henri-Julien / de Bellechasse,19,"Station moyenne, 16 à 25 bornes",12,6,0.631578947368421,Disponible pour location et retour,2026-09-05T10:51:02Z,2026-09-05T11:04:24Z
+78,Henri-Julien / du Carmel,23,"Station moyenne, 16 à 25 bornes",22,1,0.9565217391304348,Disponible pour location et retour,2026-09-05T08:45:45Z,2026-09-05T11:04:24Z
+671,Hickson / Ross,27,"Grande station, 26 à 35 bornes",9,16,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:03:16Z,2026-09-05T11:04:24Z
+439,Hillside / Ste-Catherine,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+526,Hingston / Somerled,15,"Petite station, 15 bornes ou moins",10,1,0.6666666666666666,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+259,Hingston / de Monkland,23,"Station moyenne, 16 à 25 bornes",14,7,0.6086956521739131,Disponible pour location et retour,2026-09-05T10:45:32Z,2026-09-05T11:04:24Z
+830,Hochelaga / de l'Assomption,23,"Station moyenne, 16 à 25 bornes",4,19,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:57:58Z,2026-09-05T11:04:24Z
+920,Hodge / Laperrière,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:35:58Z,2026-09-05T11:04:24Z
+940,Hogan / Ontario,11,"Petite station, 15 bornes ou moins",11,0,1,Disponible pour location et retour,2026-09-05T10:16:10Z,2026-09-05T11:04:24Z
+276,Holt / Fullum,27,"Grande station, 26 à 35 bornes",3,22,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:38:19Z,2026-09-05T11:04:24Z
+394,Hudson / Goyer,16,"Station moyenne, 16 à 25 bornes",5,3,0.3125,Disponible pour location et retour,2026-09-05T11:01:02Z,2026-09-05T11:04:24Z
+58,Hutchison / Beaubien,28,"Grande station, 26 à 35 bornes",5,23,0.17857142857142858,Disponible pour location et retour,2026-09-05T10:39:08Z,2026-09-05T11:04:24Z
+124,Hutchison / Prince-Arthur,27,"Grande station, 26 à 35 bornes",14,13,0.5185185185185185,Disponible pour location et retour,2026-09-05T10:51:02Z,2026-09-05T11:04:24Z
+285,Hutchison / Van Horne,23,"Station moyenne, 16 à 25 bornes",8,13,0.34782608695652173,Disponible pour location et retour,2026-09-05T09:44:57Z,2026-09-05T11:04:24Z
+210,Hutchison / des Pins,27,"Grande station, 26 à 35 bornes",19,7,0.7037037037037037,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+198,Hélène-Baillargeon / St-Denis,23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:52:05Z,2026-09-05T11:04:24Z
+223,Hôpital Maisonneuve-Rosemont (Rosemont / Chatelain),35,"Grande station, 26 à 35 bornes",11,23,0.3142857142857143,Disponible pour location et retour,2026-09-05T11:02:54Z,2026-09-05T11:04:24Z
+800,Hôpital Notre-Dame (Alexandre-DeSève),21,"Station moyenne, 16 à 25 bornes",7,13,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:49:52Z,2026-09-05T11:04:24Z
+879,Hôpital Pierre-Boucher (Jacques-Cartier / Bourdon),19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:36:56Z,2026-09-05T11:04:24Z
+774,Hôpital Santa Cabrini (de Pontoise / d'Évreux),15,"Petite station, 15 bornes ou moins",3,10,0.2,Disponible pour location et retour,2026-09-05T11:02:35Z,2026-09-05T11:04:24Z
+694,Hôpital du Sacré-Coeur (Forbes / St-Évariste),21,"Station moyenne, 16 à 25 bornes",13,5,0.6190476190476191,Disponible pour location et retour,2026-09-05T10:36:17Z,2026-09-05T11:04:24Z
+851,Hôpital général juif (de la Côte-Ste-Catherine / Légaré),37,"Très grande station, 36 bornes ou plus",22,15,0.5945945945945946,Disponible pour location et retour,2026-09-05T10:44:37Z,2026-09-05T11:04:24Z
+1024,Hôtel de Ville (Chomedey / Cardinal),19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T11:01:31Z,2026-09-05T11:04:24Z
+1187,Hôtel de Ville de Boisbriand (des Commissaires / de la Grande-Allée),21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T11:02:36Z,2026-09-05T11:04:24Z
+1136,Hôtel-de-Ville / Viger,23,"Station moyenne, 16 à 25 bornes",12,11,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:36:28Z,2026-09-05T11:04:24Z
+1113,INRS (Cartier O / Armand-Frappier),21,"Station moyenne, 16 à 25 bornes",3,18,0.14285714285714285,Disponible pour location et retour,2026-09-05T10:43:41Z,2026-09-05T11:04:24Z
+826,IUSMM (Georges-Villeneuve),18,"Station moyenne, 16 à 25 bornes",9,9,0.5,Disponible pour location et retour,2026-09-05T10:45:13Z,2026-09-05T11:04:24Z
+1010,Industriel / Dagenais O,27,"Grande station, 26 à 35 bornes",3,23,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:39:43Z,2026-09-05T11:04:24Z
+871,Industriel / Louis-J.-Lafortune,11,"Petite station, 15 bornes ou moins",4,7,0.36363636363636365,Disponible pour location et retour,2026-09-05T10:53:05Z,2026-09-05T11:04:24Z
+1135,Industriel / Primeau,21,"Station moyenne, 16 à 25 bornes",9,12,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:52:28Z,2026-09-05T11:04:24Z
+874,Irwin / Allard,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:37:24Z,2026-09-05T11:04:24Z
+996,J J Joubert / Champfleury,23,"Station moyenne, 16 à 25 bornes",11,12,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:56:56Z,2026-09-05T11:04:24Z
+1041,Jacques-Cartier / St-Hélène,19,"Station moyenne, 16 à 25 bornes",12,6,0.631578947368421,Disponible pour location et retour,2026-09-05T10:44:23Z,2026-09-05T11:04:24Z
+491,Jacques-Casault / Christophe-Colomb,21,"Station moyenne, 16 à 25 bornes",17,1,0.8095238095238095,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+16,Jacques-Le Ber / de la Pointe Nord,27,"Grande station, 26 à 35 bornes",10,16,0.37037037037037035,Disponible pour location et retour,2026-09-05T08:15:41Z,2026-09-05T11:04:24Z
+660,Jean-Brillant / Decelles,27,"Grande station, 26 à 35 bornes",13,14,0.48148148148148145,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+592,Jean-D'Estrées / Notre-Dame,23,"Station moyenne, 16 à 25 bornes",9,12,0.391304347826087,Disponible pour location et retour,2026-09-05T09:46:08Z,2026-09-05T11:04:24Z
+590,Jean-Langlois / Fullum,31,"Grande station, 26 à 35 bornes",9,19,0.2903225806451613,Disponible pour location et retour,2026-09-05T11:03:45Z,2026-09-05T11:04:24Z
+868,Jean-Paul-Vincent / Adoncour,15,"Petite station, 15 bornes ou moins",14,0,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:50:51Z,2026-09-05T11:04:24Z
+65,Jean-Rivard / du Cirque,19,"Station moyenne, 16 à 25 bornes",11,5,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:45:27Z,2026-09-05T11:04:24Z
+500,Jean-Talon / de l'Épée,15,"Petite station, 15 bornes ou moins",9,4,0.6,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+654,Jeanne-Mance / Beaubien,15,"Petite station, 15 bornes ou moins",1,12,0.06666666666666667,Disponible pour location et retour,2026-09-05T06:23:02Z,2026-09-05T11:04:24Z
+224,Jeanne-Mance / Laurier,22,"Station moyenne, 16 à 25 bornes",1,20,0.045454545454545456,Disponible pour location et retour,2026-09-05T10:41:38Z,2026-09-05T11:04:24Z
+582,Jeanne-Mance / René-Lévesque,61,"Très grande station, 36 bornes ou plus",14,47,0.22950819672131148,Disponible pour location et retour,2026-09-05T11:04:01Z,2026-09-05T11:04:24Z
+122,Jeanne-Mance / Sherbrooke,21,"Station moyenne, 16 à 25 bornes",14,6,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:16:10Z,2026-09-05T11:04:24Z
+222,Jeanne-Mance / St-Joseph,31,"Grande station, 26 à 35 bornes",17,14,0.5483870967741935,Disponible pour location et retour,2026-09-05T10:43:37Z,2026-09-05T11:04:24Z
+227,Jeanne-Mance / St-Viateur,27,"Grande station, 26 à 35 bornes",21,3,0.7777777777777778,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+80,Jeanne-d'Arc / Ontario,23,"Station moyenne, 16 à 25 bornes",4,14,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:59:40Z,2026-09-05T11:04:24Z
+564,Jogues / Allard,19,"Station moyenne, 16 à 25 bornes",16,2,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:37:32Z,2026-09-05T11:04:24Z
+591,Joseph-Manseau / René-Levesque,31,"Grande station, 26 à 35 bornes",28,3,0.9032258064516129,Disponible pour location et retour,2026-09-05T10:56:40Z,2026-09-05T11:04:24Z
+371,Jourdain / D'Iberville,19,"Station moyenne, 16 à 25 bornes",12,6,0.631578947368421,Disponible pour location et retour,2026-09-05T10:32:44Z,2026-09-05T11:04:24Z
+986,Jubinville / Proulx,19,"Station moyenne, 16 à 25 bornes",6,13,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:56:06Z,2026-09-05T11:04:24Z
+112,La Fontaine / Alexandre-DeSève,15,"Petite station, 15 bornes ou moins",12,2,0.8,Disponible pour location et retour,2026-09-05T10:09:24Z,2026-09-05T11:04:24Z
+329,La Fontaine / Bossuet,19,"Station moyenne, 16 à 25 bornes",14,2,0.7368421052631579,Disponible pour location et retour,2026-09-05T09:57:46Z,2026-09-05T11:04:24Z
+321,La Fontaine / Lyall,19,"Station moyenne, 16 à 25 bornes",1,15,0.05263157894736842,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+729,La Fontaine / Panet,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T11:00:35Z,2026-09-05T11:04:24Z
+409,La Ronde,23,"Station moyenne, 16 à 25 bornes",6,14,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:40:08Z,2026-09-05T11:04:24Z
+798,La Tour de Montréal (Pierre-de-Coubertin / Bennett),25,"Station moyenne, 16 à 25 bornes",3,19,0.12,Disponible pour location et retour,2026-09-05T10:54:13Z,2026-09-05T11:04:24Z
+1090,LaRocque / de Mère-Teresa,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:59:39Z,2026-09-05T11:04:24Z
+638,LaSalle / 37e avenue,19,"Station moyenne, 16 à 25 bornes",11,7,0.5789473684210527,Disponible pour location et retour,2026-09-05T04:14:32Z,2026-09-05T11:04:24Z
+803,LaSalle / 90e avenue,15,"Petite station, 15 bornes ou moins",6,8,0.4,Disponible pour location et retour,2026-09-05T11:02:46Z,2026-09-05T11:04:24Z
+466,LaSalle / Crawford,15,"Petite station, 15 bornes ou moins",11,2,0.7333333333333333,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+670,LaSalle / Godin,27,"Grande station, 26 à 35 bornes",21,6,0.7777777777777778,Disponible pour location et retour,2026-09-05T10:56:33Z,2026-09-05T11:04:24Z
+550,Labadie / du Parc,19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:48:34Z,2026-09-05T11:04:24Z
+447,Labonté / du Coteau-Rouge,23,"Station moyenne, 16 à 25 bornes",8,13,0.34782608695652173,Disponible pour location et retour,2026-09-05T02:06:13Z,2026-09-05T11:04:24Z
+688,Laird / Kenilworth,19,"Station moyenne, 16 à 25 bornes",10,5,0.5263157894736842,Disponible pour location et retour,2026-09-05T07:28:09Z,2026-09-05T11:04:24Z
+489,Lajeunesse / Villeray,15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T11:02:05Z,2026-09-05T11:04:24Z
+356,Lajeunesse / de Liège,19,"Station moyenne, 16 à 25 bornes",14,2,0.7368421052631579,Disponible pour location et retour,2026-09-05T09:02:40Z,2026-09-05T11:04:24Z
+1211,Lake / de Salaberry,15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T10:34:53Z,2026-09-05T11:04:24Z
+880,Lamarre / Lavallée,23,"Station moyenne, 16 à 25 bornes",9,11,0.391304347826087,Disponible pour location et retour,2026-09-05T10:36:51Z,2026-09-05T11:04:24Z
+39,Lambert-Closse / de Maisonneuve,35,"Grande station, 26 à 35 bornes",26,6,0.7428571428571429,Disponible pour location et retour,2026-09-05T11:01:14Z,2026-09-05T11:04:24Z
+578,Lanaudière / Bélanger,23,"Station moyenne, 16 à 25 bornes",18,2,0.782608695652174,Disponible pour location et retour,2026-09-05T10:35:04Z,2026-09-05T11:04:24Z
+737,Langelier / Marie-Victorin,15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:52:47Z,2026-09-05T11:04:24Z
+383,Lanouette / de l'Église,15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T11:03:38Z,2026-09-05T11:04:24Z
+1231,Lansdowne / Ste-Catherine,19,"Station moyenne, 16 à 25 bornes",7,11,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:57:56Z,2026-09-05T11:04:24Z
+732,Lapierre / Serge,15,"Petite station, 15 bornes ou moins",0,15,0,Disponible pour location et retour,2026-09-05T10:41:20Z,2026-09-05T11:04:24Z
+1021,Larivière / du Bord-de-l'Eau,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:41:27Z,2026-09-05T11:04:24Z
+558,Laurier / St-Denis,37,"Très grande station, 36 bornes ou plus",17,20,0.4594594594594595,Disponible pour location et retour,2026-09-05T10:46:24Z,2026-09-05T11:04:24Z
+165,Laurier / de Brébeuf,31,"Grande station, 26 à 35 bornes",24,2,0.7741935483870968,Disponible pour location et retour,2026-09-05T10:13:07Z,2026-09-05T11:04:24Z
+1201,Laurin / 25e avenue,15,"Petite station, 15 bornes ou moins",13,0,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:41:03Z,2026-09-05T11:04:24Z
+43,Laval / Rachel,23,"Station moyenne, 16 à 25 bornes",0,22,0,Disponible pour location et retour,2026-09-05T08:41:33Z,2026-09-05T11:04:24Z
+183,Laval / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",2,21,0.08695652173913043,Disponible pour location et retour,2026-09-05T10:22:06Z,2026-09-05T11:04:24Z
+1042,Lawrence / Miller,15,"Petite station, 15 bornes ou moins",13,1,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:57:38Z,2026-09-05T11:04:24Z
+261,Le Ber / Ste-Madeleine,19,"Station moyenne, 16 à 25 bornes",4,14,0.21052631578947367,Disponible pour location et retour,2026-09-05T11:02:51Z,2026-09-05T11:04:24Z
+846,Le Corbusier / St-Martin O,18,"Station moyenne, 16 à 25 bornes",3,14,0.16666666666666666,Disponible pour location et retour,2026-09-05T10:56:10Z,2026-09-05T11:04:24Z
+872,Lebrun / Bédard,15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T10:51:11Z,2026-09-05T11:04:24Z
+485,Legendre / André-Grasset,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T11:03:38Z,2026-09-05T11:04:24Z
+709,Legendre / D'Iberville,15,"Petite station, 15 bornes ou moins",12,2,0.8,Disponible pour location et retour,2026-09-05T10:58:47Z,2026-09-05T11:04:24Z
+338,Leman / St-Hubert,17,"Station moyenne, 16 à 25 bornes",15,1,0.8823529411764706,Disponible pour location et retour,2026-09-05T10:41:54Z,2026-09-05T11:04:24Z
+414,Letourneux / Hochelaga,15,"Petite station, 15 bornes ou moins",4,10,0.26666666666666666,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+454,Letourneux / Ste-Catherine,19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:45:19Z,2026-09-05T11:04:24Z
+498,Lincoln / St-Marc,23,"Station moyenne, 16 à 25 bornes",7,16,0.30434782608695654,Disponible pour location et retour,2026-09-05T10:47:16Z,2026-09-05T11:04:24Z
+1138,Lionel-Groulx / Vinet,19,"Station moyenne, 16 à 25 bornes",12,7,0.631578947368421,Disponible pour location et retour,2026-09-05T10:43:34Z,2026-09-05T11:04:24Z
+648,Liébert / Hochelaga,19,"Station moyenne, 16 à 25 bornes",3,11,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:29:41Z,2026-09-05T11:04:24Z
+891,Logan / Lafayette,23,"Station moyenne, 16 à 25 bornes",17,0,0.7391304347826086,Disponible pour location et retour,2026-09-05T10:47:54Z,2026-09-05T11:04:24Z
+113,Logan / Poupart,19,"Station moyenne, 16 à 25 bornes",10,8,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:51:53Z,2026-09-05T11:04:24Z
+448,Logan / Tiffin,15,"Petite station, 15 bornes ou moins",12,1,0.8,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+527,Louis-Colin / Willowdale,26,"Grande station, 26 à 35 bornes",3,22,0.11538461538461539,Disponible pour location et retour,2026-09-05T09:53:10Z,2026-09-05T11:04:24Z
+274,Louis-Hébert / Bélanger,19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:09:29Z,2026-09-05T11:04:24Z
+257,Louis-Hémon / Rosemont,19,"Station moyenne, 16 à 25 bornes",15,3,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:53:22Z,2026-09-05T11:04:24Z
+273,Louis-Hémon / St-Zotique,15,"Petite station, 15 bornes ou moins",7,7,0.4666666666666667,Disponible pour location et retour,2026-09-05T11:03:49Z,2026-09-05T11:04:24Z
+262,Louis-Hémon / de Bellechasse,23,"Station moyenne, 16 à 25 bornes",19,2,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:58:50Z,2026-09-05T11:04:24Z
+577,Lucien-L'Allier / St-Jacques,31,"Grande station, 26 à 35 bornes",11,20,0.3548387096774194,Disponible pour location et retour,2026-09-05T09:54:15Z,2026-09-05T11:04:24Z
+982,Léon / Donck,19,"Station moyenne, 16 à 25 bornes",7,11,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:45:18Z,2026-09-05T11:04:24Z
+675,Léonard-de-Vinci / Villeray,15,"Petite station, 15 bornes ou moins",14,0,0.9333333333333333,Disponible pour location et retour,2026-09-05T11:00:36Z,2026-09-05T11:04:24Z
+723,Lévesque O / 91e Avenue,23,"Station moyenne, 16 à 25 bornes",9,12,0.391304347826087,Disponible pour location et retour,2026-09-05T10:43:51Z,2026-09-05T11:04:24Z
+95,Mackay / René-Lévesque,35,"Grande station, 26 à 35 bornes",11,24,0.3142857142857143,Disponible pour location et retour,2026-09-05T10:40:00Z,2026-09-05T11:04:24Z
+213,Mackay / Sherbrooke,22,"Station moyenne, 16 à 25 bornes",14,8,0.6363636363636364,Disponible pour location et retour,2026-09-05T08:20:42Z,2026-09-05T11:04:24Z
+89,Mackay / de Maisonneuve,35,"Grande station, 26 à 35 bornes",25,10,0.7142857142857143,Disponible pour location et retour,2026-09-05T09:15:54Z,2026-09-05T11:04:24Z
+282,Mackenzie/ Westbury,19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T08:49:40Z,2026-09-05T11:04:24Z
+540,Maguire / Henri-Julien,19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T09:59:45Z,2026-09-05T11:04:24Z
+200,Maguire / St-Laurent,26,"Grande station, 26 à 35 bornes",0,26,0,Disponible pour location et retour,2026-09-05T08:45:34Z,2026-09-05T11:04:24Z
+194,Maguire / de Gaspé,27,"Grande station, 26 à 35 bornes",9,18,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:40:13Z,2026-09-05T11:04:24Z
+636,Mairie d'arrondissement LaSalle (Dupras / Jeannette),15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T09:14:54Z,2026-09-05T11:04:24Z
+776,Mairie d'arrondissement Montréal-Nord (Hébert / de Charleroi),21,"Station moyenne, 16 à 25 bornes",0,21,0,Disponible pour location et retour,2026-09-05T10:40:04Z,2026-09-05T11:04:24Z
+829,Mairie d'arrondissement St-Laurent (Beaudet / Marcel-Laurin),27,"Grande station, 26 à 35 bornes",6,19,0.2222222222222222,Disponible pour location et retour,2026-09-05T10:38:12Z,2026-09-05T11:04:24Z
+1066,Mairie d'arrondissement de Pierrefonds-Roxboro (St-Léon / de Pierrefonds),23,"Station moyenne, 16 à 25 bornes",1,21,0.043478260869565216,Disponible pour location et retour,2026-09-05T10:59:13Z,2026-09-05T11:04:24Z
+1102,Mairie de St-Eustache (de l'Église / St-Louis),13,"Petite station, 15 bornes ou moins",10,3,0.7692307692307693,Disponible pour location et retour,2026-09-05T10:58:23Z,2026-09-05T11:04:24Z
+83,Mansfield / Sherbrooke,34,"Grande station, 26 à 35 bornes",5,28,0.14705882352941177,Disponible pour location et retour,2026-09-05T09:33:46Z,2026-09-05T11:04:24Z
+610,Mansfield / Ste-Catherine,35,"Grande station, 26 à 35 bornes",1,34,0.02857142857142857,Disponible pour location et retour,2026-09-05T06:52:46Z,2026-09-05T11:04:24Z
+306,Marché Atwater,32,"Grande station, 26 à 35 bornes",6,26,0.1875,Disponible pour location et retour,2026-09-05T10:58:21Z,2026-09-05T11:04:24Z
+794,Marché Jean-Talon (Casgrain / Shamrock),29,"Grande station, 26 à 35 bornes",11,17,0.3793103448275862,Disponible pour location et retour,2026-09-05T10:58:53Z,2026-09-05T11:04:24Z
+246,Marché Jean-Talon (Henri-Julien / Jean-Talon),23,"Station moyenne, 16 à 25 bornes",2,20,0.08695652173913043,Disponible pour location et retour,2026-09-05T10:55:56Z,2026-09-05T11:04:24Z
+330,Marché Maisonneuve (Ontario / Morgan),22,"Station moyenne, 16 à 25 bornes",12,9,0.5454545454545454,Disponible pour location et retour,2026-09-05T08:09:04Z,2026-09-05T11:04:24Z
+17,Marché St-Jacques (Atateken),27,"Grande station, 26 à 35 bornes",9,17,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:00:42Z,2026-09-05T11:04:24Z
+1081,Marché de la Gare (Belvédère Sud / de la Gare),19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:55:39Z,2026-09-05T11:04:24Z
+1052,Marché public de Longueuil (de la Savane),22,"Station moyenne, 16 à 25 bornes",5,17,0.22727272727272727,Disponible pour location et retour,2026-09-05T10:48:30Z,2026-09-05T11:04:24Z
+1084,Marcil / King Ouest,21,"Station moyenne, 16 à 25 bornes",12,8,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:59:01Z,2026-09-05T11:04:24Z
+926,Marie / de Mont-Royal,21,"Station moyenne, 16 à 25 bornes",1,20,0.047619047619047616,Disponible pour location et retour,2026-09-05T10:53:36Z,2026-09-05T11:04:24Z
+281,Marie-Anne / Christophe-Colomb,19,"Station moyenne, 16 à 25 bornes",7,8,0.3684210526315789,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+153,Marie-Anne / Papineau,31,"Grande station, 26 à 35 bornes",11,20,0.3548387096774194,Disponible pour location et retour,2026-09-05T10:35:49Z,2026-09-05T11:04:24Z
+156,Marie-Anne / de la Roche,19,"Station moyenne, 16 à 25 bornes",15,4,0.7894736842105263,Disponible pour location et retour,2026-09-05T09:33:26Z,2026-09-05T11:04:24Z
+168,Marmier / St-Denis,27,"Grande station, 26 à 35 bornes",18,9,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:31:41Z,2026-09-05T11:04:24Z
+518,Marquette / Fleury,15,"Petite station, 15 bornes ou moins",10,3,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:55:23Z,2026-09-05T11:04:24Z
+163,Marquette / Laurier,31,"Grande station, 26 à 35 bornes",31,0,1,Disponible pour location et retour,2026-09-05T08:59:21Z,2026-09-05T11:04:24Z
+969,Marquette / des Carrières,27,"Grande station, 26 à 35 bornes",9,17,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:41:28Z,2026-09-05T11:04:24Z
+154,Marquette / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",20,2,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:58:14Z,2026-09-05T11:04:24Z
+161,Marquette / du Mont-Royal (sud),23,"Station moyenne, 16 à 25 bornes",22,1,0.9565217391304348,Disponible pour location et retour,2026-09-05T10:59:53Z,2026-09-05T11:04:24Z
+1198,Martel / Bourgogne,21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:38:42Z,2026-09-05T11:04:24Z
+1216,Martin / du Bord-du-Lac-Lakeshore,21,"Station moyenne, 16 à 25 bornes",7,14,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:42:16Z,2026-09-05T11:04:24Z
+780,Masson / Molson,19,"Station moyenne, 16 à 25 bornes",15,3,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:58:43Z,2026-09-05T11:04:24Z
+810,Mayfield / St-Martin O,19,"Station moyenne, 16 à 25 bornes",3,15,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:45:21Z,2026-09-05T11:04:24Z
+187,McGill / Place d'Youville,28,"Grande station, 26 à 35 bornes",1,27,0.03571428571428571,Disponible pour location et retour,2026-09-05T08:40:43Z,2026-09-05T11:04:24Z
+180,McGill / Wellington,30,"Grande station, 26 à 35 bornes",7,23,0.23333333333333334,Disponible pour location et retour,2026-09-05T08:40:46Z,2026-09-05T11:04:24Z
+73,McGill College / de Maisonneuve,31,"Grande station, 26 à 35 bornes",1,30,0.03225806451612903,Disponible pour location et retour,2026-09-05T09:45:08Z,2026-09-05T11:04:24Z
+584,McKenna / Édouard-Montpetit,19,"Station moyenne, 16 à 25 bornes",6,11,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:17:46Z,2026-09-05T11:04:24Z
+1089,McManamy / Belvédère Sud,15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:43:09Z,2026-09-05T11:04:24Z
+847,McNamara / St-Martin O,27,"Grande station, 26 à 35 bornes",15,11,0.5555555555555556,Disponible pour location et retour,2026-09-05T11:02:06Z,2026-09-05T11:04:24Z
+608,McTavish / Sherbrooke,54,"Très grande station, 36 bornes ou plus",5,44,0.09259259259259259,Disponible pour location et retour,2026-09-05T11:03:48Z,2026-09-05T11:04:24Z
+572,Melrose / de Verdun,19,"Station moyenne, 16 à 25 bornes",13,5,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:26:05Z,2026-09-05T11:04:24Z
+681,Melville / de Maisonneuve,15,"Petite station, 15 bornes ou moins",9,3,0.6,Disponible pour location et retour,2026-09-05T10:05:49Z,2026-09-05T11:04:24Z
+120,Messier / Rachel,27,"Grande station, 26 à 35 bornes",25,2,0.9259259259259259,Disponible pour location et retour,2026-09-05T11:03:22Z,2026-09-05T11:04:24Z
+752,Messier / St-Joseph,17,"Station moyenne, 16 à 25 bornes",14,3,0.8235294117647058,Disponible pour location et retour,2026-09-05T10:51:05Z,2026-09-05T11:04:24Z
+150,Messier / du Mont-Royal,35,"Grande station, 26 à 35 bornes",33,2,0.9428571428571428,Disponible pour location et retour,2026-09-05T10:10:55Z,2026-09-05T11:04:24Z
+1183,Metcalfe / Ste-Catherine,45,"Très grande station, 36 bornes ou plus",0,44,0,Disponible pour location et retour,2026-09-05T10:50:09Z,2026-09-05T11:04:24Z
+620,Metcalfe / de Maisonneuve,27,"Grande station, 26 à 35 bornes",1,26,0.037037037037037035,Disponible pour location et retour,2026-09-05T10:38:35Z,2026-09-05T11:04:24Z
+12,Metcalfe / de Maisonneuve (sud),23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+588,Michelet / Jean-Talon,19,"Station moyenne, 16 à 25 bornes",8,9,0.42105263157894735,Disponible pour location et retour,2026-09-05T09:58:58Z,2026-09-05T11:04:24Z
+1223,Milton / Clark,29,"Grande station, 26 à 35 bornes",3,25,0.10344827586206896,Disponible pour location et retour,2026-09-05T11:04:05Z,2026-09-05T11:04:24Z
+46,Milton / Durocher,43,"Très grande station, 36 bornes ou plus",2,35,0.046511627906976744,Disponible pour location et retour,2026-09-05T11:02:00Z,2026-09-05T11:04:24Z
+425,Milton / Hutchison,22,"Station moyenne, 16 à 25 bornes",16,5,0.7272727272727273,Disponible pour location et retour,2026-09-05T10:57:06Z,2026-09-05T11:04:24Z
+207,Milton / St-Laurent,21,"Station moyenne, 16 à 25 bornes",0,21,0,Non installée,2026-08-31T17:39:13Z,2026-09-05T11:04:24Z
+203,Milton / du Parc,31,"Grande station, 26 à 35 bornes",29,2,0.9354838709677419,Disponible pour location et retour,2026-09-05T08:36:55Z,2026-09-05T11:04:24Z
+460,Moffat / de Verdun,23,"Station moyenne, 16 à 25 bornes",22,1,0.9565217391304348,Disponible pour location et retour,2026-09-05T09:23:00Z,2026-09-05T11:04:24Z
+959,Molson / Beaubien,23,"Station moyenne, 16 à 25 bornes",20,2,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:52:40Z,2026-09-05T11:04:24Z
+886,Molson / William-Tremblay,29,"Grande station, 26 à 35 bornes",2,27,0.06896551724137931,Disponible pour location et retour,2026-09-05T11:03:04Z,2026-09-05T11:04:24Z
+725,Monk / Jacques-Hertel,23,"Station moyenne, 16 à 25 bornes",13,9,0.5652173913043478,Disponible pour location et retour,2026-09-05T11:03:37Z,2026-09-05T11:04:24Z
+1053,Montarville / Beaubien,15,"Petite station, 15 bornes ou moins",5,10,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:51:40Z,2026-09-05T11:04:24Z
+587,Montcalm / Ontario,24,"Station moyenne, 16 à 25 bornes",18,6,0.75,Disponible pour location et retour,2026-09-05T10:34:12Z,2026-09-05T11:04:24Z
+101,Montcalm / de Maisonneuve,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:58:32Z,2026-09-05T11:04:24Z
+1009,Montgolfier / Notre-Dame,31,"Grande station, 26 à 35 bornes",13,17,0.41935483870967744,Disponible pour location et retour,2026-09-05T11:00:35Z,2026-09-05T11:04:24Z
+687,Montmorency / Legrand,31,"Grande station, 26 à 35 bornes",8,20,0.25806451612903225,Disponible pour location et retour,2026-09-05T11:03:40Z,2026-09-05T11:04:24Z
+1171,Montée St-Hubert / Grande Allée,23,"Station moyenne, 16 à 25 bornes",10,13,0.43478260869565216,Disponible pour location et retour,2026-09-05T11:02:04Z,2026-09-05T11:04:24Z
+1152,Moreau / Ontario,29,"Grande station, 26 à 35 bornes",6,16,0.20689655172413793,Disponible pour location et retour,2026-09-05T10:49:44Z,2026-09-05T11:04:24Z
+248,Mozart / St-Laurent,23,"Station moyenne, 16 à 25 bornes",7,15,0.30434782608695654,Disponible pour location et retour,2026-09-05T10:35:29Z,2026-09-05T11:04:24Z
+465,Mozart / Waverly,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T09:34:14Z,2026-09-05T11:04:24Z
+556,Moïse-Picard / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",14,9,0.6086956521739131,Disponible pour location et retour,2026-09-05T10:37:11Z,2026-09-05T11:04:24Z
+1094,Murray / Woodward,19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:54:07Z,2026-09-05T11:04:24Z
+931,Métro / REM Édouard-Montpetit (Vincent-d'Indy),23,"Station moyenne, 16 à 25 bornes",5,16,0.21739130434782608,Disponible pour location et retour,2026-09-05T10:55:10Z,2026-09-05T11:04:24Z
+501,Métro Acadie (de l'Acadie / Beaumont),21,"Station moyenne, 16 à 25 bornes",2,19,0.09523809523809523,Disponible pour location et retour,2026-09-05T10:44:52Z,2026-09-05T11:04:24Z
+561,Métro Angrignon (Lamont / des Trinitaires),23,"Station moyenne, 16 à 25 bornes",4,17,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:56:48Z,2026-09-05T11:04:24Z
+1127,Métro Assomption (Chauveau / de l'Assomption),23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:51:40Z,2026-09-05T11:04:24Z
+927,Métro Atwater (Atwater / Ste-Catherine),35,"Grande station, 26 à 35 bornes",14,21,0.4,Disponible pour location et retour,2026-09-05T10:46:32Z,2026-09-05T11:04:24Z
+82,Métro Beaubien (de St-Vallier / Beaubien),23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:14:31Z,2026-09-05T11:04:24Z
+524,Métro Beaudry (Beaudry / Ste-Catherine),23,"Station moyenne, 16 à 25 bornes",15,6,0.6521739130434783,Disponible pour location et retour,2026-09-05T11:02:31Z,2026-09-05T11:04:24Z
+45,Métro Bonaventure (de la Gauchetière / Mansfield),31,"Grande station, 26 à 35 bornes",3,28,0.0967741935483871,Disponible pour location et retour,2026-09-05T10:34:33Z,2026-09-05T11:04:24Z
+475,Métro Cadillac (Cadillac / Sherbrooke),19,"Station moyenne, 16 à 25 bornes",14,1,0.7368421052631579,Disponible pour location et retour,2026-09-05T11:02:37Z,2026-09-05T11:04:24Z
+791,Métro Cartier (des Laurentides),18,"Station moyenne, 16 à 25 bornes",9,9,0.5,Disponible pour location et retour,2026-09-05T10:59:58Z,2026-09-05T11:04:24Z
+1061,Métro Champ-de-Mars (Viger / Sanguinet),37,"Très grande station, 36 bornes ou plus",7,29,0.1891891891891892,Disponible pour location et retour,2026-09-05T10:39:54Z,2026-09-05T11:04:24Z
+297,Métro Charlevoix (Centre / Charlevoix),19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:50:44Z,2026-09-05T11:04:24Z
+424,Métro Crémazie (Crémazie / Lajeunesse),15,"Petite station, 15 bornes ou moins",6,5,0.4,Disponible pour location et retour,2026-09-05T11:03:26Z,2026-09-05T11:04:24Z
+419,Métro Côte-Ste-Catherine (Beaucourt / de la Côte-Ste-Catherine),23,"Station moyenne, 16 à 25 bornes",4,15,0.17391304347826086,Disponible pour location et retour,2026-09-05T09:38:11Z,2026-09-05T11:04:24Z
+317,Métro Côte-des-Neiges (Jean-Brillant / de la Côte-des-Neiges),31,"Grande station, 26 à 35 bornes",5,24,0.16129032258064516,Disponible pour location et retour,2026-09-05T08:27:08Z,2026-09-05T11:04:24Z
+132,Métro D'Iberville (Louis-Hébert / Jean-Talon),15,"Petite station, 15 bornes ou moins",5,9,0.3333333333333333,Disponible pour location et retour,2026-09-05T09:37:07Z,2026-09-05T11:04:24Z
+628,Métro De la Savane (Bougainville / de Sorel),19,"Station moyenne, 16 à 25 bornes",2,13,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:44:46Z,2026-09-05T11:04:24Z
+131,Métro Fabre (Fabre / Jean-Talon),11,"Petite station, 15 bornes ou moins",10,0,0.9090909090909091,Disponible pour location et retour,2026-09-05T10:54:05Z,2026-09-05T11:04:24Z
+109,Métro Frontenac (Ontario / du Havre),23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T11:01:37Z,2026-09-05T11:04:24Z
+308,Métro Georges-Vanier (Terrasse Coursol / Canning),19,"Station moyenne, 16 à 25 bornes",6,12,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:56:48Z,2026-09-05T11:04:24Z
+490,Métro Henri-Bourassa (Henri-Bourassa / Millen),16,"Station moyenne, 16 à 25 bornes",6,7,0.375,Disponible pour location et retour,2026-09-05T10:32:46Z,2026-09-05T11:04:24Z
+643,Métro Honoré-Beaugrand (Sherbrooke / Honoré-Beaugrand),27,"Grande station, 26 à 35 bornes",4,18,0.14814814814814814,Disponible pour location et retour,2026-09-05T10:43:22Z,2026-09-05T11:04:24Z
+339,Métro Jarry (Lajeunesse / Jarry),23,"Station moyenne, 16 à 25 bornes",3,16,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:31:52Z,2026-09-05T11:04:24Z
+1229,Métro Jean-Drapeau (Chemin du Tour de l'Isle),45,"Très grande station, 36 bornes ou plus",19,26,0.4222222222222222,Disponible pour location et retour,2026-09-05T11:00:05Z,2026-09-05T11:04:24Z
+249,Métro Jean-Talon (Berri / Jean-Talon),19,"Station moyenne, 16 à 25 bornes",2,15,0.10526315789473684,Disponible pour location et retour,2026-09-05T11:02:33Z,2026-09-05T11:04:24Z
+461,Métro Jolicoeur (de Sève / Drake),19,"Station moyenne, 16 à 25 bornes",4,13,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:39:51Z,2026-09-05T11:04:24Z
+322,Métro Joliette (Hochelaga / Joliette),29,"Grande station, 26 à 35 bornes",8,20,0.27586206896551724,Disponible pour location et retour,2026-09-05T10:24:13Z,2026-09-05T11:04:24Z
+430,Métro Lasalle (de Rushbrooke / Caisse),31,"Grande station, 26 à 35 bornes",14,17,0.45161290322580644,Disponible pour location et retour,2026-09-05T10:25:28Z,2026-09-05T11:04:24Z
+537,Métro Laurier (Berri / St-Joseph),21,"Station moyenne, 16 à 25 bornes",16,5,0.7619047619047619,Disponible pour location et retour,2026-09-05T10:29:07Z,2026-09-05T11:04:24Z
+607,Métro Lionel-Groulx (St-Jacques / Atwater),33,"Grande station, 26 à 35 bornes",13,19,0.3939393939393939,Disponible pour location et retour,2026-09-05T11:00:21Z,2026-09-05T11:04:24Z
+896,Métro Longueuil-Université-de-Sherbrooke (du Terminus),35,"Grande station, 26 à 35 bornes",5,29,0.14285714285714285,Disponible pour location et retour,2026-09-05T10:48:48Z,2026-09-05T11:04:24Z
+79,Métro Lucien-L'Allier (Lucien l'Allier / Argyle),17,"Station moyenne, 16 à 25 bornes",6,11,0.35294117647058826,Disponible pour location et retour,2026-09-05T10:55:44Z,2026-09-05T11:04:24Z
+516,Métro McGill (Union / de Maisonneuve),27,"Grande station, 26 à 35 bornes",1,26,0.037037037037037035,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+479,Métro Monk (Beaulieu / Allard),19,"Station moyenne, 16 à 25 bornes",12,4,0.631578947368421,Disponible pour location et retour,2026-09-05T11:03:14Z,2026-09-05T11:04:24Z
+347,Métro Mont-Royal (Place Gérald-Godin),46,"Très grande station, 36 bornes ou plus",4,42,0.08695652173913043,Disponible pour location et retour,2026-09-05T10:58:29Z,2026-09-05T11:04:24Z
+790,Métro Montmorency (de l'Avenir),23,"Station moyenne, 16 à 25 bornes",5,17,0.21739130434782608,Disponible pour location et retour,2026-09-05T10:56:34Z,2026-09-05T11:04:24Z
+242,Métro Outremont (Stuart / Van Horne),23,"Station moyenne, 16 à 25 bornes",17,3,0.7391304347826086,Disponible pour location et retour,2026-09-05T11:00:10Z,2026-09-05T11:04:24Z
+103,Métro Papineau (Dorion / De Maisonneuve),32,"Grande station, 26 à 35 bornes",27,3,0.84375,Disponible pour location et retour,2026-09-05T11:00:20Z,2026-09-05T11:04:24Z
+408,Métro Parc (Hutchison / Ogilvy),33,"Grande station, 26 à 35 bornes",10,21,0.30303030303030304,Disponible pour location et retour,2026-09-05T10:42:09Z,2026-09-05T11:04:24Z
+62,Métro Peel (de Maisonneuve / Stanley),49,"Très grande station, 36 bornes ou plus",3,46,0.061224489795918366,Disponible pour location et retour,2026-09-05T10:55:40Z,2026-09-05T11:04:24Z
+388,Métro Pie-IX (Pierre-de-Coubertin / Desjardins),49,"Très grande station, 36 bornes ou plus",4,39,0.08163265306122448,Disponible pour location et retour,2026-09-05T10:43:12Z,2026-09-05T11:04:24Z
+611,Métro Place-des-Arts (du Président-Kennedy / Jeanne-Mance),27,"Grande station, 26 à 35 bornes",13,14,0.48148148148148145,Disponible pour location et retour,2026-09-05T10:51:07Z,2026-09-05T11:04:24Z
+471,Métro Plamondon (de Kent / Victoria),19,"Station moyenne, 16 à 25 bornes",4,6,0.21052631578947367,Disponible pour location et retour,2026-09-05T11:00:08Z,2026-09-05T11:04:24Z
+985,Métro Préfontaine (Moreau / Hochelaga),31,"Grande station, 26 à 35 bornes",8,23,0.25806451612903225,Disponible pour location et retour,2026-09-05T11:03:23Z,2026-09-05T11:04:24Z
+642,Métro Radisson (Sherbrooke / des Groseilliers),19,"Station moyenne, 16 à 25 bornes",1,16,0.05263157894736842,Disponible pour location et retour,2026-09-05T11:02:52Z,2026-09-05T11:04:24Z
+949,Métro Rosemont (de St-Vallier / Rosemont),15,"Petite station, 15 bornes ou moins",4,11,0.26666666666666666,Disponible pour location et retour,2026-09-05T11:02:20Z,2026-09-05T11:04:24Z
+208,Métro Sauvé (Berri / Sauvé),29,"Grande station, 26 à 35 bornes",6,21,0.20689655172413793,Disponible pour location et retour,2026-09-05T09:24:00Z,2026-09-05T11:04:24Z
+19,Métro Sherbrooke (de Rigaud / Berri),27,"Grande station, 26 à 35 bornes",18,9,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:54:42Z,2026-09-05T11:04:24Z
+422,Métro Snowdon (de Westbury / Queen-Mary),27,"Grande station, 26 à 35 bornes",2,24,0.07407407407407407,Disponible pour location et retour,2026-09-05T11:03:25Z,2026-09-05T11:04:24Z
+40,Métro Square-Victoria-OACI (St-Jacques),21,"Station moyenne, 16 à 25 bornes",20,1,0.9523809523809523,Disponible pour location et retour,2026-09-05T11:00:20Z,2026-09-05T11:04:24Z
+834,Métro St-Laurent (de Maisonneuve / St-Laurent),24,"Station moyenne, 16 à 25 bornes",1,22,0.041666666666666664,Disponible pour location et retour,2026-09-05T10:58:28Z,2026-09-05T11:04:24Z
+349,Métro St-Michel (Shaugnessy),23,"Station moyenne, 16 à 25 bornes",3,18,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:51:02Z,2026-09-05T11:04:24Z
+735,Métro Université-de-Montréal (Édouard-Montpetit),27,"Grande station, 26 à 35 bornes",0,25,0,Disponible pour location et retour,2026-09-05T11:04:04Z,2026-09-05T11:04:24Z
+115,Métro Vendôme (de Maisonneuve / de Vendôme),29,"Grande station, 26 à 35 bornes",15,11,0.5172413793103449,Disponible pour location et retour,2026-09-05T10:54:13Z,2026-09-05T11:04:24Z
+462,Métro Verdun (Willibrord / de Verdun),21,"Station moyenne, 16 à 25 bornes",9,11,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:28:17Z,2026-09-05T11:04:24Z
+952,Métro Viau (Pierre-de-Coubertin / Viau),55,"Très grande station, 36 bornes ou plus",22,31,0.4,Disponible pour location et retour,2026-09-05T10:39:26Z,2026-09-05T11:04:24Z
+1228,Métro Villa-Maria (de Monkland),29,"Grande station, 26 à 35 bornes",22,7,0.7586206896551724,Disponible pour location et retour,2026-09-05T10:49:20Z,2026-09-05T11:04:24Z
+674,Métro de Castelnau (de Castelnau / St-Dominique),23,"Station moyenne, 16 à 25 bornes",5,16,0.21739130434782608,Disponible pour location et retour,2026-09-05T10:51:28Z,2026-09-05T11:04:24Z
+428,Métro de l'Église (Ross / de l'Église),19,"Station moyenne, 16 à 25 bornes",3,16,0.15789473684210525,Disponible pour location et retour,2026-09-05T11:02:14Z,2026-09-05T11:04:24Z
+796,Métro de la Concorde (Léo-Lacombe),19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:51:38Z,2026-09-05T11:04:24Z
+657,Métro du Collège (Cartier / Décarie),17,"Station moyenne, 16 à 25 bornes",2,10,0.11764705882352941,Disponible pour location et retour,2026-09-05T11:00:31Z,2026-09-05T11:04:24Z
+944,N.-P. Lapierre / Armand-Frappier,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:51:31Z,2026-09-05T11:04:24Z
+469,Natatorium (LaSalle / Rolland),23,"Station moyenne, 16 à 25 bornes",2,20,0.08695652173913043,Disponible pour location et retour,2026-09-05T02:38:31Z,2026-09-05T11:04:24Z
+994,Newman / Léger,21,"Station moyenne, 16 à 25 bornes",1,19,0.047619047619047616,Disponible pour location et retour,2026-09-05T11:01:18Z,2026-09-05T11:04:24Z
+1044,Nielsen / Windsor,15,"Petite station, 15 bornes ou moins",4,10,0.26666666666666666,Disponible pour location et retour,2026-09-05T10:50:07Z,2026-09-05T11:04:24Z
+87,Notre-Dame / Gauvin,19,"Station moyenne, 16 à 25 bornes",3,15,0.15789473684210525,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+24,Notre-Dame / St-Gabriel,11,"Petite station, 15 bornes ou moins",1,9,0.09090909090909091,Disponible pour location et retour,2026-09-05T10:57:40Z,2026-09-05T11:04:24Z
+301,Notre-Dame / St-Martin,19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:40:39Z,2026-09-05T11:04:24Z
+418,Notre-Dame-de-Grâce / Décarie,15,"Petite station, 15 bornes ou moins",10,4,0.6666666666666666,Disponible pour location et retour,2026-09-05T09:19:43Z,2026-09-05T11:04:24Z
+659,Notre-Dame-de-Grâce / Westmount,15,"Petite station, 15 bornes ou moins",4,11,0.26666666666666666,Disponible pour location et retour,2026-09-05T10:48:12Z,2026-09-05T11:04:24Z
+662,O'Brien / Poirier,23,"Station moyenne, 16 à 25 bornes",11,8,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:33:00Z,2026-09-05T11:04:24Z
+385,Omer-Lavallée / du Midway,18,"Station moyenne, 16 à 25 bornes",15,2,0.8333333333333334,Disponible pour location et retour,2026-09-05T08:07:43Z,2026-09-05T11:04:24Z
+359,Ontario / Sicard,27,"Grande station, 26 à 35 bornes",13,12,0.48148148148148145,Disponible pour location et retour,2026-09-05T10:11:46Z,2026-09-05T11:04:24Z
+474,Ontario / Ville-Marie,19,"Station moyenne, 16 à 25 bornes",11,6,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:59:07Z,2026-09-05T11:04:24Z
+445,Orchard / Grenier,23,"Station moyenne, 16 à 25 bornes",13,8,0.5652173913043478,Disponible pour location et retour,2026-09-05T11:00:49Z,2026-09-05T11:04:24Z
+90,Ottawa / Guy,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:02:11Z,2026-09-05T11:04:24Z
+919,Ottawa / Young,39,"Très grande station, 36 bornes ou plus",10,26,0.2564102564102564,Disponible pour location et retour,2026-09-05T11:02:04Z,2026-09-05T11:04:24Z
+381,Ottawa / du Séminaire,17,"Station moyenne, 16 à 25 bornes",6,11,0.35294117647058826,Disponible pour location et retour,2026-09-05T10:01:00Z,2026-09-05T11:04:24Z
+360,Oxford / Upper-Lachine,19,"Station moyenne, 16 à 25 bornes",12,4,0.631578947368421,Disponible pour location et retour,2026-09-05T10:32:52Z,2026-09-05T11:04:24Z
+522,Panet / de Maisonneuve,22,"Station moyenne, 16 à 25 bornes",10,7,0.45454545454545453,Disponible pour location et retour,2026-09-05T11:02:49Z,2026-09-05T11:04:24Z
+346,Papineau / Jean-Talon,26,"Grande station, 26 à 35 bornes",24,2,0.9230769230769231,Disponible pour location et retour,2026-09-05T09:37:10Z,2026-09-05T11:04:24Z
+965,Papineau / Émile-Journault,27,"Grande station, 26 à 35 bornes",12,15,0.4444444444444444,Disponible pour location et retour,2026-09-05T10:57:09Z,2026-09-05T11:04:24Z
+1093,Parc Adrien-Cambron (7e avenue Nord / Zéphirin-Cormier),15,"Petite station, 15 bornes ou moins",3,11,0.2,Disponible pour location et retour,2026-09-05T10:42:16Z,2026-09-05T11:04:24Z
+820,Parc Aimé-Léonard (Gouin / Ste-Gertrude),17,"Station moyenne, 16 à 25 bornes",16,0,0.9411764705882353,Disponible pour location et retour,2026-09-05T10:58:32Z,2026-09-05T11:04:24Z
+378,Parc André-Lavallée (Laurier),24,"Station moyenne, 16 à 25 bornes",8,14,0.3333333333333333,Disponible pour location et retour,2026-09-05T09:50:36Z,2026-09-05T11:04:24Z
+841,Parc Armand-Bombardier (Perras / Armand-Bombardier),15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:39:40Z,2026-09-05T11:04:24Z
+892,Parc Bariteau (St-Georges),15,"Petite station, 15 bornes ou moins",12,0,0.8,Disponible pour location et retour,2026-09-05T10:58:20Z,2026-09-05T11:04:24Z
+1155,Parc Beaubien (Beaubien / 8e avenue),21,"Station moyenne, 16 à 25 bornes",9,12,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:58:07Z,2026-09-05T11:04:24Z
+806,Parc Beaubien Outremont (Stuart / St-Viateur),15,"Petite station, 15 bornes ou moins",10,4,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:40:54Z,2026-09-05T11:04:24Z
+771,Parc Beaulac (Élizabeth),15,"Petite station, 15 bornes ou moins",3,8,0.2,Disponible pour location et retour,2026-09-05T10:45:57Z,2026-09-05T11:04:24Z
+1159,Parc Belcourt (Bariteau),19,"Station moyenne, 16 à 25 bornes",12,6,0.631578947368421,Disponible pour location et retour,2026-09-05T11:03:14Z,2026-09-05T11:04:24Z
+118,Parc Benny (Benny / de Monkland),23,"Station moyenne, 16 à 25 bornes",19,1,0.8260869565217391,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+1104,Parc Boisé des Moissons (25e Avenue / 23e Avenue),21,"Station moyenne, 16 à 25 bornes",10,11,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:50:19Z,2026-09-05T11:04:24Z
+1227,Parc Campbell Ouest (Dubois),25,"Station moyenne, 16 à 25 bornes",17,7,0.68,Disponible pour location et retour,2026-09-05T11:01:46Z,2026-09-05T11:04:24Z
+783,Parc Chamberland (Dorais / de l'Église),19,"Station moyenne, 16 à 25 bornes",18,0,0.9473684210526315,Disponible pour location et retour,2026-09-05T10:49:55Z,2026-09-05T11:04:24Z
+819,Parc Charleroi (Alfred / Louis-Francoeur),15,"Petite station, 15 bornes ou moins",2,13,0.13333333333333333,Disponible pour location et retour,2026-09-05T10:39:33Z,2026-09-05T11:04:24Z
+683,Parc Chopin (Dumouchel / Tessier),19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T02:14:24Z,2026-09-05T11:04:24Z
+1100,Parc Chénier (Albert / Pie-XII),29,"Grande station, 26 à 35 bornes",13,14,0.4482758620689655,Disponible pour location et retour,2026-09-05T11:00:39Z,2026-09-05T11:04:24Z
+743,Parc Chénier (de l'Aréna / Chénier),19,"Station moyenne, 16 à 25 bornes",2,16,0.10526315789473684,Disponible pour location et retour,2026-09-05T11:03:06Z,2026-09-05T11:04:24Z
+1105,Parc Clair Matin (St-Laurent),13,"Petite station, 15 bornes ou moins",9,4,0.6923076923076923,Disponible pour location et retour,2026-09-05T10:58:28Z,2026-09-05T11:04:24Z
+1215,Parc Coolbrooke (Spring Garden / Coolbrooke),21,"Station moyenne, 16 à 25 bornes",8,13,0.38095238095238093,Disponible pour location et retour,2026-09-05T10:50:50Z,2026-09-05T11:04:24Z
+890,Parc D.-E.-Joyal (Édouard / Windsor),15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:57:20Z,2026-09-05T11:04:24Z
+972,Parc Dakin (Kenilworth / Morrison),23,"Station moyenne, 16 à 25 bornes",18,5,0.782608695652174,Disponible pour location et retour,2026-09-05T11:03:28Z,2026-09-05T11:04:24Z
+669,Parc Dan-Hanganu (Elgar / de l'Île-des-Sœurs),14,"Petite station, 15 bornes ou moins",5,9,0.35714285714285715,Disponible pour location et retour,2026-09-05T10:03:31Z,2026-09-05T11:04:24Z
+775,Parc Delorme (Malouin / Laferté),19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:57:31Z,2026-09-05T11:04:24Z
+745,Parc Dixie (Dixie / 54e avenue),19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:47:11Z,2026-09-05T11:04:24Z
+852,Parc Ernest-Rouleau (Gouin),19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:43:04Z,2026-09-05T11:04:24Z
+827,Parc Eusèbe-Ménard (Gouin / St-Vital),21,"Station moyenne, 16 à 25 bornes",13,7,0.6190476190476191,Disponible pour location et retour,2026-09-05T10:55:38Z,2026-09-05T11:04:24Z
+665,Parc Ferland (Belleherbe / Albanel),15,"Petite station, 15 bornes ou moins",15,0,1,Disponible pour location et retour,2026-09-05T03:29:21Z,2026-09-05T11:04:24Z
+1049,Parc Fernand-Bouffard (Duvernay),21,"Station moyenne, 16 à 25 bornes",15,5,0.7142857142857143,Disponible pour location et retour,2026-09-05T10:51:10Z,2026-09-05T11:04:24Z
+951,Parc Gabriel-Sagard (Jean-Talon / Sagard),23,"Station moyenne, 16 à 25 bornes",5,18,0.21739130434782608,Disponible pour location et retour,2026-09-05T11:03:44Z,2026-09-05T11:04:24Z
+817,Parc Garibaldi (Liénart / Bélanger),15,"Petite station, 15 bornes ou moins",7,6,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:58:22Z,2026-09-05T11:04:24Z
+1046,Parc Gentilly Ouest (Belcourt / Bagot),15,"Petite station, 15 bornes ou moins",1,14,0.06666666666666667,Disponible pour location et retour,2026-09-05T10:40:42Z,2026-09-05T11:04:24Z
+1111,Parc Gordon (Desaulniers / Victoria),21,"Station moyenne, 16 à 25 bornes",20,0,0.9523809523809523,Disponible pour location et retour,2026-09-05T10:58:38Z,2026-09-05T11:04:24Z
+787,Parc Grovehill (St-Antoine / Ivan-Franko),15,"Petite station, 15 bornes ou moins",9,5,0.6,Disponible pour location et retour,2026-09-05T10:37:56Z,2026-09-05T11:04:24Z
+1176,Parc Génération (René-Philippe),21,"Station moyenne, 16 à 25 bornes",16,5,0.7619047619047619,Disponible pour location et retour,2026-09-05T10:47:56Z,2026-09-05T11:04:24Z
+950,Parc Hector-Toe-Blake (René-Lévesque),17,"Station moyenne, 16 à 25 bornes",15,2,0.8823529411764706,Disponible pour location et retour,2026-09-05T10:41:57Z,2026-09-05T11:04:24Z
+685,Parc Henri-Dunant (Léger / Henri-Dunant),27,"Grande station, 26 à 35 bornes",8,17,0.2962962962962963,Disponible pour location et retour,2026-09-05T11:01:16Z,2026-09-05T11:04:24Z
+287,Parc Henri-Julien (Legendre),23,"Station moyenne, 16 à 25 bornes",11,9,0.4782608695652174,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+390,Parc Hilda-Ramacière (Hôtel-de-ville / Prince-Arthur),35,"Grande station, 26 à 35 bornes",30,3,0.8571428571428571,Disponible pour location et retour,2026-09-05T11:01:16Z,2026-09-05T11:04:24Z
+1236,Parc Hodgson-Field (Bedbrook / Nelson),23,"Station moyenne, 16 à 25 bornes",23,0,1,Disponible pour location et retour,2026-09-05T10:55:48Z,2026-09-05T11:04:24Z
+855,Parc Honoré-Mercier (Notre-Dame / Liébert),27,"Grande station, 26 à 35 bornes",23,2,0.8518518518518519,Disponible pour location et retour,2026-09-05T11:02:14Z,2026-09-05T11:04:24Z
+942,Parc Howard (de l'Épée / de Liège),21,"Station moyenne, 16 à 25 bornes",15,5,0.7142857142857143,Disponible pour location et retour,2026-09-05T10:52:54Z,2026-09-05T11:04:24Z
+815,Parc Hébert (Colbert / Provencher),14,"Petite station, 15 bornes ou moins",4,4,0.2857142857142857,Disponible pour location et retour,2026-09-05T10:45:31Z,2026-09-05T11:04:24Z
+1032,Parc Hôtel de Ville (de l'Hôtel-de-Ville / Principale),19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T11:01:35Z,2026-09-05T11:04:24Z
+1137,Parc Ignace-Bourget (de Montmagny / Newman),15,"Petite station, 15 bornes ou moins",13,2,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:50:48Z,2026-09-05T11:04:24Z
+443,Parc Immaculée-Conception (Davis),27,"Grande station, 26 à 35 bornes",16,9,0.5925925925925926,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+1076,Parc Jacques-Cartier (Marcil / Jacques-Cartier Sud),21,"Station moyenne, 16 à 25 bornes",13,8,0.6190476190476191,Disponible pour location et retour,2026-09-05T11:00:56Z,2026-09-05T11:04:24Z
+1022,Parc Jarry (Dautry / de Lorne),27,"Grande station, 26 à 35 bornes",18,9,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:34:16Z,2026-09-05T11:04:24Z
+406,Parc Jean-Drapeau (Chemin Mac Donald),35,"Grande station, 26 à 35 bornes",21,12,0.6,Disponible pour location et retour,2026-09-05T11:03:57Z,2026-09-05T11:04:24Z
+1167,Parc Jean-Jacques-Bertrand (Murray),15,"Petite station, 15 bornes ou moins",3,12,0.2,Disponible pour location et retour,2026-09-05T10:56:49Z,2026-09-05T11:04:24Z
+1101,Parc Jean-Paul Beauchemin (15e Avenue / du Lac),21,"Station moyenne, 16 à 25 bornes",15,6,0.7142857142857143,Disponible pour location et retour,2026-09-05T10:49:10Z,2026-09-05T11:04:24Z
+1178,Parc Jean-de-Lalande (Bourassa),15,"Petite station, 15 bornes ou moins",13,2,0.8666666666666667,Disponible pour location et retour,2026-09-05T11:02:06Z,2026-09-05T11:04:24Z
+1115,Parc Jenkins (Jenkins / Skaniatarati),23,"Station moyenne, 16 à 25 bornes",11,12,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:46:08Z,2026-09-05T11:04:24Z
+392,Parc Joyce (Rockland / Lajoie),19,"Station moyenne, 16 à 25 bornes",0,17,0,Disponible pour location et retour,2026-09-05T10:49:40Z,2026-09-05T11:04:24Z
+789,Parc Kirkland (des Érables / Boyer),15,"Petite station, 15 bornes ou moins",12,0,0.8,Disponible pour location et retour,2026-09-05T10:57:41Z,2026-09-05T11:04:24Z
+778,Parc LaSalle (10e avenue / Victoria),19,"Station moyenne, 16 à 25 bornes",4,13,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:49:49Z,2026-09-05T11:04:24Z
+708,Parc Labelle (LaSalle / Henri-Duhamel),19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:57:05Z,2026-09-05T11:04:24Z
+637,Parc Lacharité (Latour / Forget),19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:59:41Z,2026-09-05T11:04:24Z
+328,Parc Lalancette (de Rouen / Valois),22,"Station moyenne, 16 à 25 bornes",12,8,0.5454545454545454,Disponible pour location et retour,2026-09-05T08:19:25Z,2026-09-05T11:04:24Z
+881,Parc Laurier (Laurier / Dubuc),19,"Station moyenne, 16 à 25 bornes",6,11,0.3157894736842105,Disponible pour location et retour,2026-09-05T11:00:34Z,2026-09-05T11:04:24Z
+1008,Parc Le Boutillier (Eliot),23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:59:38Z,2026-09-05T11:04:24Z
+1175,Parc Lecavalier (McGill),19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:48:01Z,2026-09-05T11:04:24Z
+1119,Parc Leta-Graydon (Bouvier / Jacqueline-Sicotte),17,"Station moyenne, 16 à 25 bornes",9,7,0.5294117647058824,Disponible pour location et retour,2026-09-05T11:00:38Z,2026-09-05T11:04:24Z
+555,Parc Loyola (Doherty / Somerled),15,"Petite station, 15 bornes ou moins",13,1,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:54:59Z,2026-09-05T11:04:24Z
+1083,Parc Lucien-Blanchard (de la Pointe / Cabana),21,"Station moyenne, 16 à 25 bornes",13,8,0.6190476190476191,Disponible pour location et retour,2026-09-05T10:39:16Z,2026-09-05T11:04:24Z
+452,Parc Ludger-Duvernay (St-André / St-Hubert),19,"Station moyenne, 16 à 25 bornes",3,16,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:59:57Z,2026-09-05T11:04:24Z
+777,Parc Luigi-Pirandello (de Bretagne / Jean-Rivard),15,"Petite station, 15 bornes ou moins",8,5,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:37:16Z,2026-09-05T11:04:24Z
+706,Parc MacDonald (Clanranald / Isabella),15,"Petite station, 15 bornes ou moins",12,1,0.8,Disponible pour location et retour,2026-09-05T10:39:32Z,2026-09-05T11:04:24Z
+557,Parc Maisonneuve (Viau / Sherbrooke),23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:44:18Z,2026-09-05T11:04:24Z
+1124,Parc Marguerite-Bourgeoys (Liverpool / Wellington),15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:56:38Z,2026-09-05T11:04:24Z
+716,Parc Marlborough (Beauzèle / Robichaud),14,"Petite station, 15 bornes ou moins",2,12,0.14285714285714285,Disponible pour location et retour,2026-09-05T10:40:53Z,2026-09-05T11:04:24Z
+1177,Parc Marquette (Nobert),21,"Station moyenne, 16 à 25 bornes",10,10,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:37:27Z,2026-09-05T11:04:24Z
+821,Parc Maurice-Bélanger (Hébert / Denommée),15,"Petite station, 15 bornes ou moins",8,4,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:49:29Z,2026-09-05T11:04:24Z
+1050,Parc Michel-Chartrand (Adoncour / du Lac),21,"Station moyenne, 16 à 25 bornes",5,15,0.23809523809523808,Disponible pour location et retour,2026-09-05T11:00:41Z,2026-09-05T11:04:24Z
+769,Parc Molson (d'Iberville / Beaubien),19,"Station moyenne, 16 à 25 bornes",13,5,0.6842105263157895,Disponible pour location et retour,2026-09-05T11:01:27Z,2026-09-05T11:04:24Z
+682,Parc Montcalm (Parkway / Montcalm),19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-04T22:38:55Z,2026-09-05T11:04:24Z
+1069,Parc Nature du Cap-St-Jacques (Gouin O./ Pilon),23,"Station moyenne, 16 à 25 bornes",12,11,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:58:50Z,2026-09-05T11:04:24Z
+835,Parc Nicolas-Tillemont (des Érables / Villeray),18,"Station moyenne, 16 à 25 bornes",18,0,1,Disponible pour location et retour,2026-09-05T09:54:46Z,2026-09-05T11:04:24Z
+785,Parc Noel-Nord (Toupin / Keller),19,"Station moyenne, 16 à 25 bornes",5,11,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:51:22Z,2026-09-05T11:04:24Z
+1030,Parc Notre-Dame (Galipeau / Dufferin),23,"Station moyenne, 16 à 25 bornes",21,1,0.9130434782608695,Disponible pour location et retour,2026-09-04T23:34:38Z,2026-09-05T11:04:24Z
+1109,Parc Olympia (Guy / 11e Avenue),15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:44:11Z,2026-09-05T11:04:24Z
+808,Parc Olympique (Pie-IX / Sherbrooke),25,"Station moyenne, 16 à 25 bornes",1,21,0.04,Disponible pour location et retour,2026-09-05T11:03:26Z,2026-09-05T11:04:24Z
+1112,Parc Olympique - Biodôme (Pierre-de-Coubertin),53,"Très grande station, 36 bornes ou plus",35,18,0.660377358490566,Disponible pour location et retour,2026-09-05T10:38:21Z,2026-09-05T11:04:24Z
+837,Parc Ottawa (de Belleville / Fleury),15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:50:31Z,2026-09-05T11:04:24Z
+1235,Parc Paula-Cordeau (Ainslie / Westminster),19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T11:01:35Z,2026-09-05T11:04:24Z
+1186,Parc Pellerin (Péladeau / Pesant),19,"Station moyenne, 16 à 25 bornes",9,8,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:46:11Z,2026-09-05T11:04:24Z
+225,Parc Plage,19,"Station moyenne, 16 à 25 bornes",14,1,0.7368421052631579,Disponible pour location et retour,2026-09-05T11:00:02Z,2026-09-05T11:04:24Z
+391,Parc Pratt (Dunlop / Van Horne),15,"Petite station, 15 bornes ou moins",1,14,0.06666666666666667,Disponible pour location et retour,2026-09-05T08:22:39Z,2026-09-05T11:04:24Z
+1019,Parc Père-Vimont (de Palerme / Marc),15,"Petite station, 15 bornes ou moins",9,5,0.6,Disponible pour location et retour,2026-09-04T23:52:01Z,2026-09-05T11:04:24Z
+707,Parc Reine-Élizabeth (Penniston / Crawford),15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:45:08Z,2026-09-05T11:04:24Z
+1161,Parc René-Veillet (Parklane),19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:46:06Z,2026-09-05T11:04:24Z
+1191,Parc Rivière-Nord (Primeau / Lamoureux),15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:39:05Z,2026-09-05T11:04:24Z
+318,Parc Rosemary-Brown (McLynn / Plamondon),18,"Station moyenne, 16 à 25 bornes",14,4,0.7777777777777778,Disponible pour location et retour,2026-09-05T08:40:44Z,2026-09-05T11:04:24Z
+728,Parc Sauvé (Balzac / de Bayonne),15,"Petite station, 15 bornes ou moins",6,8,0.4,Disponible pour location et retour,2026-09-05T10:59:28Z,2026-09-05T11:04:24Z
+684,Parc St-Claude (7e Avenue / 7e rue),27,"Grande station, 26 à 35 bornes",10,17,0.37037037037037035,Disponible pour location et retour,2026-09-05T04:25:21Z,2026-09-05T11:04:24Z
+889,Parc St-Gabriel (Grand Trunk / Ropery),19,"Station moyenne, 16 à 25 bornes",9,8,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:51:15Z,2026-09-05T11:04:24Z
+427,Parc St-Henri (Laporte / Guay),15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+770,Parc St-Laurent (Dutrisac),19,"Station moyenne, 16 à 25 bornes",6,11,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:50:03Z,2026-09-05T11:04:24Z
+768,Parc St-Laurent (Salk / Thomas-Chapais),19,"Station moyenne, 16 à 25 bornes",10,7,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:40:10Z,2026-09-05T11:04:24Z
+632,Parc St-Louis (St-Joseph / 34e avenue),23,"Station moyenne, 16 à 25 bornes",13,7,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:45:45Z,2026-09-05T11:04:24Z
+726,Parc St-Paul (Champigny / d'Angers),19,"Station moyenne, 16 à 25 bornes",15,4,0.7894736842105263,Disponible pour location et retour,2026-09-05T10:48:16Z,2026-09-05T11:04:24Z
+155,Parc St-Roch (Ball / Durocher),15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T08:30:42Z,2026-09-05T11:04:24Z
+882,Parc St-Sacrement (des Seigneurs / St-Sacrement),19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:45:46Z,2026-09-05T11:04:24Z
+779,Parc Stoney-Point (St-Joseph / 47e avenue),19,"Station moyenne, 16 à 25 bornes",14,4,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:51:23Z,2026-09-05T11:04:24Z
+788,Parc Summerlea (53e avenue / St-Joseph),15,"Petite station, 15 bornes ou moins",3,11,0.2,Disponible pour location et retour,2026-09-05T10:57:19Z,2026-09-05T11:04:24Z
+1213,Parc Sunnybrooke (Cadman / Kieffer),19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:39:39Z,2026-09-05T11:04:24Z
+1209,Parc Terry-Fox (Westpark / Wilson),15,"Petite station, 15 bornes ou moins",3,12,0.2,Disponible pour location et retour,2026-09-05T10:58:49Z,2026-09-05T11:04:24Z
+473,Parc Trenholme (Sherbrooke),18,"Station moyenne, 16 à 25 bornes",15,1,0.8333333333333334,Disponible pour location et retour,2026-09-05T11:00:31Z,2026-09-05T11:04:24Z
+342,Parc Villeray (Jarry / Christophe-Colomb),15,"Petite station, 15 bornes ou moins",3,7,0.2,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+1220,Parc Walters (Pine Beach),19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:55:35Z,2026-09-05T11:04:24Z
+1214,Parc Westwood (Thornton / Fabre),15,"Petite station, 15 bornes ou moins",13,2,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:45:31Z,2026-09-05T11:04:24Z
+773,Parc Wilfrid-Bastien (Lacordaire / des Galets),19,"Station moyenne, 16 à 25 bornes",0,17,0,Disponible pour location et retour,2026-09-05T10:40:37Z,2026-09-05T11:04:24Z
+1212,Parc Wilson (Fredmir / Poplar),15,"Petite station, 15 bornes ou moins",11,4,0.7333333333333333,Disponible pour location et retour,2026-09-05T10:42:14Z,2026-09-05T11:04:24Z
+799,Parc d'Antioche (Place d'Antioche / St-Zotique),19,"Station moyenne, 16 à 25 bornes",13,2,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:45:18Z,2026-09-05T11:04:24Z
+699,Parc de Beauséjour (Gouin / Henri-d'Arles),15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T10:51:59Z,2026-09-05T11:04:24Z
+562,Parc de Dieppe (Pierre-Dupuy),35,"Grande station, 26 à 35 bornes",2,32,0.05714285714285714,Disponible pour location et retour,2026-09-05T10:48:00Z,2026-09-05T11:04:24Z
+866,Parc de Montréal-Est (Notre-Dame / David),19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:39:18Z,2026-09-05T11:04:24Z
+1063,Parc de Roxboro (11e avenue / 9e Rue),19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:40:26Z,2026-09-05T11:04:24Z
+1170,Parc de la Cité (Davis),21,"Station moyenne, 16 à 25 bornes",7,13,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:34:14Z,2026-09-05T11:04:24Z
+1189,Parc des Camélias (Binette / des Clématites),19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:47:05Z,2026-09-05T11:04:24Z
+1141,Parc des Gorilles (Beaubien / St-Urbain),21,"Station moyenne, 16 à 25 bornes",1,20,0.047619047619047616,Disponible pour location et retour,2026-09-05T10:51:22Z,2026-09-05T11:04:24Z
+998,Parc des Hirondelles (Bousquet / Patenaude),23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T10:58:44Z,2026-09-05T11:04:24Z
+1033,Parc des Orioles (Le Corbusier / des Orioles),19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:56:10Z,2026-09-05T11:04:24Z
+1196,Parc des Patriotes (Jean-Casgrain),19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:46:31Z,2026-09-05T11:04:24Z
+528,Parc des Rapides (LaSalle / 6e avenue),23,"Station moyenne, 16 à 25 bornes",23,0,1,Disponible pour location et retour,2026-09-05T06:47:06Z,2026-09-05T11:04:24Z
+861,Parc des Vétérans (des Vétérans / Broadway),11,"Petite station, 15 bornes ou moins",5,5,0.45454545454545453,Disponible pour location et retour,2026-09-05T10:51:42Z,2026-09-05T11:04:24Z
+786,Parc du Bois-Franc (de l'Équateur / des Andes),19,"Station moyenne, 16 à 25 bornes",16,0,0.8421052631578947,Disponible pour location et retour,2026-09-05T09:02:37Z,2026-09-05T11:04:24Z
+1107,Parc du Centenaire (Grand-Moulin / du Lac),15,"Petite station, 15 bornes ou moins",8,6,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:38:59Z,2026-09-05T11:04:24Z
+1210,Parc du Centenaire (Lake / Westpark),19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:49:34Z,2026-09-05T11:04:24Z
+1068,Parc du Château-Pierrefonds (de Pierrefonds / du Château-Pierrefonds),23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:51:12Z,2026-09-05T11:04:24Z
+793,Parc du Mail (Bois de Coulonges / du Mail),15,"Petite station, 15 bornes ou moins",2,12,0.13333333333333333,Disponible pour location et retour,2026-09-05T10:38:44Z,2026-09-05T11:04:24Z
+1149,Parc du Mont-Royal (Remembrance),25,"Station moyenne, 16 à 25 bornes",23,2,0.92,Disponible pour location et retour,2026-09-05T10:38:16Z,2026-09-05T11:04:24Z
+1190,Parc du Mont-St-Eustache (Boileau),21,"Station moyenne, 16 à 25 bornes",10,11,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:50:16Z,2026-09-05T11:04:24Z
+1060,Parc du Père-Marquette (de Bellechasse),37,"Très grande station, 36 bornes ou plus",14,23,0.3783783783783784,Disponible pour location et retour,2026-09-05T10:36:40Z,2026-09-05T11:04:24Z
+376,Parc du Pélican (1ère avenue / Masson),39,"Très grande station, 36 bornes ou plus",35,2,0.8974358974358975,Disponible pour location et retour,2026-09-05T10:57:24Z,2026-09-05T11:04:24Z
+700,Parc nature de l'Île-de-la-Visitation (Gouin / Bruchési),19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T10:51:44Z,2026-09-05T11:04:24Z
+100,Parthenais / Ste-Catherine,27,"Grande station, 26 à 35 bornes",9,17,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:01:36Z,2026-09-05T11:04:24Z
+151,Parthenais / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",17,6,0.7391304347826086,Disponible pour location et retour,2026-09-05T10:46:36Z,2026-09-05T11:04:24Z
+171,Paré / Mountain Sights,13,"Petite station, 15 bornes ou moins",9,1,0.6923076923076923,Disponible pour location et retour,2026-09-05T10:59:42Z,2026-09-05T11:04:24Z
+904,Pasteur / Perras,19,"Station moyenne, 16 à 25 bornes",8,9,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:56:48Z,2026-09-05T11:04:24Z
+1173,Payer / Boisvert,19,"Station moyenne, 16 à 25 bornes",8,10,0.42105263157894735,Disponible pour location et retour,2026-09-05T11:03:23Z,2026-09-05T11:04:24Z
+1169,Payer / Montée St-Hubert,19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:45:03Z,2026-09-05T11:04:24Z
+974,Peel / Notre-Dame,27,"Grande station, 26 à 35 bornes",2,24,0.07407407407407407,Disponible pour location et retour,2026-09-05T10:49:03Z,2026-09-05T11:04:24Z
+560,Peel / Ottawa,27,"Grande station, 26 à 35 bornes",2,25,0.07407407407407407,Disponible pour location et retour,2026-09-05T10:40:49Z,2026-09-05T11:04:24Z
+512,Peel / St-Jacques,27,"Grande station, 26 à 35 bornes",7,20,0.25925925925925924,Disponible pour location et retour,2026-09-05T09:35:58Z,2026-09-05T11:04:24Z
+1134,Pie-XII / Beauséjour,19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:46:33Z,2026-09-05T11:04:24Z
+843,Pierre-Péladeau / du Centropolis,31,"Grande station, 26 à 35 bornes",8,22,0.25806451612903225,Disponible pour location et retour,2026-09-05T10:52:59Z,2026-09-05T11:04:24Z
+989,Pincourt / de Batiscan,19,"Station moyenne, 16 à 25 bornes",3,12,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:52:17Z,2026-09-05T11:04:24Z
+905,Place Charles-Le Moyne (St-Charles),27,"Grande station, 26 à 35 bornes",1,25,0.037037037037037035,Disponible pour location et retour,2026-09-05T10:41:34Z,2026-09-05T11:04:24Z
+1207,Place Gabriel-Labelle (Blainville / Leduc),15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:53:20Z,2026-09-05T11:04:24Z
+571,Place Jean-Paul-Riopelle (St-Antoine),23,"Station moyenne, 16 à 25 bornes",8,14,0.34782608695652173,Disponible pour location et retour,2026-09-05T11:04:02Z,2026-09-05T11:04:24Z
+899,Place Joseph-Venne (Poupart),23,"Station moyenne, 16 à 25 bornes",15,8,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:59:02Z,2026-09-05T11:04:24Z
+717,Place Rodolphe-Rousseau (Gohier / Édouard-Laurin),24,"Station moyenne, 16 à 25 bornes",10,11,0.4166666666666667,Disponible pour location et retour,2026-09-05T10:48:46Z,2026-09-05T11:04:24Z
+967,Place Valois (Valois / Ontario),21,"Station moyenne, 16 à 25 bornes",5,16,0.23809523809523808,Disponible pour location et retour,2026-09-05T10:46:27Z,2026-09-05T11:04:24Z
+873,Place Ville-Marie (Robert-Bourassa / René-Lévesque),33,"Grande station, 26 à 35 bornes",1,31,0.030303030303030304,Disponible pour location et retour,2026-09-05T10:38:44Z,2026-09-05T11:04:24Z
+104,Place d'Youville / St-Pierre,27,"Grande station, 26 à 35 bornes",3,24,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:49:16Z,2026-09-05T11:04:24Z
+1139,Place de la Fontaine / Berlioz,21,"Station moyenne, 16 à 25 bornes",12,7,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:52:06Z,2026-09-05T11:04:24Z
+363,Place de la Paix (St-Laurent),27,"Grande station, 26 à 35 bornes",0,26,0,Disponible pour location et retour,2026-09-05T10:54:26Z,2026-09-05T11:04:24Z
+52,Place des Festivals (du Président-Kennedy / Bleury),27,"Grande station, 26 à 35 bornes",15,9,0.5555555555555556,Disponible pour location et retour,2026-09-05T10:27:14Z,2026-09-05T11:04:24Z
+1062,Place des Montréalaises (St-Antoine),17,"Station moyenne, 16 à 25 bornes",1,16,0.058823529411764705,Disponible pour location et retour,2026-09-05T10:34:56Z,2026-09-05T11:04:24Z
+55,Place du Canada (Peel / des Canadiens-de-Montréal),23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T08:44:42Z,2026-09-05T11:04:24Z
+431,Place du Commerce,33,"Grande station, 26 à 35 bornes",24,9,0.7272727272727273,Disponible pour location et retour,2026-09-05T08:50:47Z,2026-09-05T11:04:24Z
+822,Place Émilie-Gamelin (St-Hubert / de Maisonneuve),23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:53:08Z,2026-09-05T11:04:24Z
+1072,Plage du Parc-Nature du Cap St-Jacques (de la Plage / Service),23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:37:59Z,2026-09-05T11:04:24Z
+421,Plessis / Ontario,19,"Station moyenne, 16 à 25 bornes",15,2,0.7894736842105263,Disponible pour location et retour,2026-09-05T11:01:01Z,2026-09-05T11:04:24Z
+1165,Port Réal-Bouvier (Ch. de la Rive),21,"Station moyenne, 16 à 25 bornes",1,20,0.047619047619047616,Disponible pour location et retour,2026-09-05T10:56:54Z,2026-09-05T11:04:24Z
+1192,Poste de police (25e avenue),21,"Station moyenne, 16 à 25 bornes",7,13,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:58:38Z,2026-09-05T11:04:24Z
+267,Prince-Albert / St-Jean-Baptiste,15,"Petite station, 15 bornes ou moins",9,4,0.6,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+404,Prince-Arthur / St-Urbain,23,"Station moyenne, 16 à 25 bornes",4,19,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:45:29Z,2026-09-05T11:04:24Z
+946,Principale / Jean-Duceppe,19,"Station moyenne, 16 à 25 bornes",7,11,0.3684210526315789,Disponible pour location et retour,2026-09-05T11:02:02Z,2026-09-05T11:04:24Z
+730,Provost / 16e avenue,15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T10:39:32Z,2026-09-05T11:04:24Z
+848,Préfontaine / Marcel-Pépin,19,"Station moyenne, 16 à 25 bornes",13,4,0.6842105263157895,Disponible pour location et retour,2026-09-05T10:59:16Z,2026-09-05T11:04:24Z
+464,Péloquin / Fleury,14,"Petite station, 15 bornes ou moins",7,6,0.5,Disponible pour location et retour,2026-09-05T09:17:46Z,2026-09-05T11:04:24Z
+859,Quai Yvon-Julien (Marie-Victorin / de Montarville),21,"Station moyenne, 16 à 25 bornes",14,7,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:37:37Z,2026-09-05T11:04:24Z
+64,Quai de la navette fluviale,19,"Station moyenne, 16 à 25 bornes",4,14,0.21052631578947367,Disponible pour location et retour,2026-09-05T09:57:33Z,2026-09-05T11:04:24Z
+844,Quartier-St-Martin / Jeanne-Mance,23,"Station moyenne, 16 à 25 bornes",11,12,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:39:05Z,2026-09-05T11:04:24Z
+1088,Queen-Victoria / de Portland,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:51:27Z,2026-09-05T11:04:24Z
+849,REM Bois-Franc (Keller / Cousineau),15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+520,REM Canora (Dunkirk / Jean-Talon),27,"Grande station, 26 à 35 bornes",10,11,0.37037037037037035,Disponible pour location et retour,2026-09-05T10:55:30Z,2026-09-05T11:04:24Z
+1108,REM Deux-Montagnes (de Deux-Montagnes),27,"Grande station, 26 à 35 bornes",10,17,0.37037037037037035,Disponible pour location et retour,2026-09-05T11:03:45Z,2026-09-05T11:04:24Z
+41,REM Gare Centrale (de la Gauchetière / Mansfield),43,"Très grande station, 36 bornes ou plus",4,38,0.09302325581395349,Disponible pour location et retour,2026-09-05T11:01:39Z,2026-09-05T11:04:24Z
+1145,REM Grand-Moulin (9e avenue / du Lac),21,"Station moyenne, 16 à 25 bornes",10,10,0.47619047619047616,Disponible pour location et retour,2026-09-05T11:01:19Z,2026-09-05T11:04:24Z
+929,REM McGill (de Maisonneuve / Mansfield),27,"Grande station, 26 à 35 bornes",1,24,0.037037037037037035,Disponible pour location et retour,2026-09-05T10:44:31Z,2026-09-05T11:04:24Z
+831,REM Montpellier (Muir / de la Côte-Vertu),15,"Petite station, 15 bornes ou moins",6,6,0.4,Disponible pour location et retour,2026-09-05T10:49:29Z,2026-09-05T11:04:24Z
+1003,REM Ste-Dorothée (du Bord-de-l'Eau / Gobeil),23,"Station moyenne, 16 à 25 bornes",1,21,0.043478260869565216,Disponible pour location et retour,2026-09-05T10:59:01Z,2026-09-05T11:04:24Z
+696,REM Ville-de-Mont-Royal (Canora),23,"Station moyenne, 16 à 25 bornes",19,4,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:35:35Z,2026-09-05T11:04:24Z
+833,REM du Ruisseau (Dutrisac / Henri-Bourassa),19,"Station moyenne, 16 à 25 bornes",3,14,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:47:18Z,2026-09-05T11:04:24Z
+271,REM Île-des-Soeurs (René-Lévesque),19,"Station moyenne, 16 à 25 bornes",1,17,0.05263157894736842,Disponible pour location et retour,2026-09-05T08:40:43Z,2026-09-05T11:04:24Z
+217,Rachel / de Brébeuf,29,"Grande station, 26 à 35 bornes",22,6,0.7586206896551724,Disponible pour location et retour,2026-09-05T11:04:03Z,2026-09-05T11:04:24Z
+1160,Racicot / Roberval,19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:54:48Z,2026-09-05T11:04:24Z
+1038,Regent / Mackay,15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T10:56:42Z,2026-09-05T11:04:24Z
+345,Regina / de Verdun,19,"Station moyenne, 16 à 25 bornes",16,1,0.8421052631578947,Disponible pour location et retour,2026-09-05T09:06:39Z,2026-09-05T11:04:24Z
+1129,René-Lévesque / Berlioz,21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:41:28Z,2026-09-05T11:04:24Z
+917,René-Lévesque / Papineau,35,"Grande station, 26 à 35 bornes",15,20,0.42857142857142855,Disponible pour location et retour,2026-09-05T11:02:34Z,2026-09-05T11:04:24Z
+184,Resther / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",2,19,0.08695652173913043,Disponible pour location et retour,2026-09-05T10:59:38Z,2026-09-05T11:04:24Z
+1020,Richard / de Villiers,21,"Station moyenne, 16 à 25 bornes",11,10,0.5238095238095238,Disponible pour location et retour,2026-09-05T10:57:58Z,2026-09-05T11:04:24Z
+481,Richardson / Montmorency,35,"Grande station, 26 à 35 bornes",10,25,0.2857142857142857,Disponible pour location et retour,2026-09-05T10:56:59Z,2026-09-05T11:04:24Z
+963,Rielle / Wellington,31,"Grande station, 26 à 35 bornes",8,22,0.25806451612903225,Disponible pour location et retour,2026-09-05T10:42:31Z,2026-09-05T11:04:24Z
+456,Rivard / Duluth,21,"Station moyenne, 16 à 25 bornes",0,21,0,Disponible pour location et retour,2026-09-05T09:24:06Z,2026-09-05T11:04:24Z
+1144,Riverside / Étienne-Truteau,21,"Station moyenne, 16 à 25 bornes",10,11,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:52:35Z,2026-09-05T11:04:24Z
+49,Robert-Bourassa / St-Maurice,23,"Station moyenne, 16 à 25 bornes",3,15,0.13043478260869565,Disponible pour location et retour,2026-09-05T11:04:07Z,2026-09-05T11:04:24Z
+504,Robert-Bourassa / Ste-Catherine,39,"Très grande station, 36 bornes ou plus",1,38,0.02564102564102564,Disponible pour location et retour,2026-09-05T09:11:58Z,2026-09-05T11:04:24Z
+1168,Robillard / Mackay,23,"Station moyenne, 16 à 25 bornes",14,9,0.6086956521739131,Disponible pour location et retour,2026-09-05T10:59:35Z,2026-09-05T11:04:24Z
+1037,Roland-Therrien / Antoinette-Robidoux,19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T11:02:39Z,2026-09-05T11:04:24Z
+1034,Roland-Therrien / Jacques-Cartier,15,"Petite station, 15 bornes ou moins",1,12,0.06666666666666667,Disponible pour location et retour,2026-09-05T11:01:40Z,2026-09-05T11:04:24Z
+1172,Roland-Therrien / Roberval,15,"Petite station, 15 bornes ou moins",7,6,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:41:24Z,2026-09-05T11:04:24Z
+566,Ropery / Augustin-Cantin,19,"Station moyenne, 16 à 25 bornes",14,1,0.7368421052631579,Disponible pour location et retour,2026-09-05T11:04:08Z,2026-09-05T11:04:24Z
+1151,Rose-de-Lima / Delisle,21,"Station moyenne, 16 à 25 bornes",5,16,0.23809523809523808,Disponible pour location et retour,2026-09-05T10:37:19Z,2026-09-05T11:04:24Z
+652,Rosemont / Viau,23,"Station moyenne, 16 à 25 bornes",3,19,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:29:15Z,2026-09-05T11:04:24Z
+761,Rousselot / Jarry,23,"Station moyenne, 16 à 25 bornes",11,9,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:43:45Z,2026-09-05T11:04:24Z
+1163,Route de l'Aéroport (No 5799),19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:54:17Z,2026-09-05T11:04:24Z
+147,Roy / Du Parc Lafontaine,19,"Station moyenne, 16 à 25 bornes",0,19,0,Non installée,2026-09-04T16:24:20Z,2026-09-05T11:04:24Z
+960,Roy / St-André,23,"Station moyenne, 16 à 25 bornes",20,3,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:41:29Z,2026-09-05T11:04:24Z
+174,Roy / St-Denis,26,"Grande station, 26 à 35 bornes",2,24,0.07692307692307693,Disponible pour location et retour,2026-09-05T10:35:32Z,2026-09-05T11:04:24Z
+915,Roy / St-Laurent,23,"Station moyenne, 16 à 25 bornes",0,22,0,Disponible pour location et retour,2026-09-05T10:55:08Z,2026-09-05T11:04:24Z
+1000,SRB Pie-IX (de la Concorde E / Rose-de-Lima),21,"Station moyenne, 16 à 25 bornes",12,8,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:57:15Z,2026-09-05T11:04:24Z
+1040,Sacré-Coeur / Gamache,19,"Station moyenne, 16 à 25 bornes",12,7,0.631578947368421,Disponible pour location et retour,2026-09-05T11:02:48Z,2026-09-05T11:04:24Z
+667,Sanguinet / Ontario,23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T11:03:15Z,2026-09-05T11:04:24Z
+552,Sewell / Roy,27,"Grande station, 26 à 35 bornes",9,17,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:31:31Z,2026-09-05T11:04:24Z
+565,Shearer / Centre,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:49:34Z,2026-09-05T11:04:24Z
+472,Sherbrooke / Grand Boulevard,19,"Station moyenne, 16 à 25 bornes",16,1,0.8421052631578947,Disponible pour location et retour,2026-09-05T11:03:09Z,2026-09-05T11:04:24Z
+457,Sherbrooke / Jeanne-d'Arc,27,"Grande station, 26 à 35 bornes",21,6,0.7777777777777778,Disponible pour location et retour,2026-09-05T11:03:52Z,2026-09-05T11:04:24Z
+1110,Simard / Riverside,21,"Station moyenne, 16 à 25 bornes",18,3,0.8571428571428571,Disponible pour location et retour,2026-09-05T10:47:21Z,2026-09-05T11:04:24Z
+478,Sir-Georges-Etienne-Cartier / Léa-Roback,31,"Grande station, 26 à 35 bornes",0,30,0,Disponible pour location et retour,2026-09-05T09:37:27Z,2026-09-05T11:04:24Z
+641,Smith / Peel,27,"Grande station, 26 à 35 bornes",9,16,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:57:26Z,2026-09-05T11:04:24Z
+704,Souligny / Desmarteau,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:51:52Z,2026-09-05T11:04:24Z
+935,Square St-Patrick (St-Columban),19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:42:06Z,2026-09-05T11:04:24Z
+839,Square Viger (Berri / Viger),29,"Grande station, 26 à 35 bornes",9,19,0.3103448275862069,Disponible pour location et retour,2026-09-05T10:58:24Z,2026-09-05T11:04:24Z
+854,Square du Petit-Prince (des Appalaches / Alexis-Nihon),15,"Petite station, 15 bornes ou moins",15,0,1,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+107,Square-Victoria (Viger),37,"Très grande station, 36 bornes ou plus",11,26,0.2972972972972973,Disponible pour location et retour,2026-09-05T09:36:29Z,2026-09-05T11:04:24Z
+71,St-Alexandre / Ste-Catherine,27,"Grande station, 26 à 35 bornes",1,25,0.037037037037037035,Disponible pour location et retour,2026-09-05T10:59:29Z,2026-09-05T11:04:24Z
+32,St-André /  Cherrier,27,"Grande station, 26 à 35 bornes",18,7,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:41:21Z,2026-09-05T11:04:24Z
+170,St-André / Laurier,19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T11:00:05Z,2026-09-05T11:04:24Z
+18,St-André / Ontario,19,"Station moyenne, 16 à 25 bornes",16,3,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:53:24Z,2026-09-05T11:04:24Z
+178,St-André / Rachel,15,"Petite station, 15 bornes ou moins",3,12,0.2,Disponible pour location et retour,2026-09-05T10:17:37Z,2026-09-05T11:04:24Z
+971,St-André / St-Antoine,23,"Station moyenne, 16 à 25 bornes",22,1,0.9565217391304348,Disponible pour location et retour,2026-09-05T10:55:39Z,2026-09-05T11:04:24Z
+483,St-André / Ste-Catherine,27,"Grande station, 26 à 35 bornes",11,15,0.4074074074074074,Disponible pour location et retour,2026-09-05T10:37:34Z,2026-09-05T11:04:24Z
+21,St-André / de Maisonneuve,19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:54:57Z,2026-09-05T11:04:24Z
+722,St-Antoine / 19e avenue,15,"Petite station, 15 bornes ou moins",11,3,0.7333333333333333,Disponible pour location et retour,2026-09-05T11:03:06Z,2026-09-05T11:04:24Z
+934,St-Antoine / Robert-Bourassa,31,"Grande station, 26 à 35 bornes",29,2,0.9354838709677419,Disponible pour location et retour,2026-09-05T11:02:14Z,2026-09-05T11:04:24Z
+30,St-Antoine / St-François-Xavier,29,"Grande station, 26 à 35 bornes",10,19,0.3448275862068966,Disponible pour location et retour,2026-09-05T10:56:46Z,2026-09-05T11:04:24Z
+914,St-Antoine / de la Montagne,19,"Station moyenne, 16 à 25 bornes",16,2,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:52:44Z,2026-09-05T11:04:24Z
+1071,St-Charles / De Pierrefonds,23,"Station moyenne, 16 à 25 bornes",21,0,0.9130434782608695,Disponible pour location et retour,2026-09-05T10:34:00Z,2026-09-05T11:04:24Z
+444,St-Charles / Grant,23,"Station moyenne, 16 à 25 bornes",1,22,0.043478260869565216,Disponible pour location et retour,2026-09-05T09:28:03Z,2026-09-05T11:04:24Z
+895,St-Charles / Montarville,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:58:40Z,2026-09-05T11:04:24Z
+619,St-Cuthbert / Clark,19,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T10:45:05Z,2026-09-05T11:04:24Z
+1120,St-Denis / Chabanel,19,"Station moyenne, 16 à 25 bornes",5,14,0.2631578947368421,Disponible pour location et retour,2026-09-05T10:48:24Z,2026-09-05T11:04:24Z
+536,St-Denis / René-Lévesque,23,"Station moyenne, 16 à 25 bornes",7,15,0.30434782608695654,Disponible pour location et retour,2026-09-05T11:00:51Z,2026-09-05T11:04:24Z
+539,St-Dominique / Bernard,35,"Grande station, 26 à 35 bornes",2,33,0.05714285714285714,Disponible pour location et retour,2026-09-05T10:35:43Z,2026-09-05T11:04:24Z
+429,St-Dominique / Duluth,23,"Station moyenne, 16 à 25 bornes",1,22,0.043478260869565216,Disponible pour location et retour,2026-09-05T10:18:44Z,2026-09-05T11:04:24Z
+589,St-Dominique / Gounod,22,"Station moyenne, 16 à 25 bornes",3,18,0.13636363636363635,Disponible pour location et retour,2026-09-05T10:38:11Z,2026-09-05T11:04:24Z
+397,St-Dominique / Jean-Talon,31,"Grande station, 26 à 35 bornes",5,25,0.16129032258064516,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+294,St-Dominique / Laurier,22,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T10:31:12Z,2026-09-05T11:04:24Z
+233,St-Dominique / Napoléon,31,"Grande station, 26 à 35 bornes",20,11,0.6451612903225806,Disponible pour location et retour,2026-09-05T10:57:18Z,2026-09-05T11:04:24Z
+758,St-Dominique / Rachel,23,"Station moyenne, 16 à 25 bornes",1,22,0.043478260869565216,Disponible pour location et retour,2026-09-05T11:00:13Z,2026-09-05T11:04:24Z
+23,St-Dominique / St-Viateur,31,"Grande station, 26 à 35 bornes",3,26,0.0967741935483871,Disponible pour location et retour,2026-09-05T10:29:02Z,2026-09-05T11:04:24Z
+243,St-Dominique / St-Zotique,31,"Grande station, 26 à 35 bornes",22,9,0.7096774193548387,Disponible pour location et retour,2026-09-05T10:57:18Z,2026-09-05T11:04:24Z
+162,St-Dominique / de Bellechasse,27,"Grande station, 26 à 35 bornes",3,22,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:47:14Z,2026-09-05T11:04:24Z
+85,St-Dominique / de Liège,18,"Station moyenne, 16 à 25 bornes",12,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T09:23:24Z,2026-09-05T11:04:24Z
+302,St-Dominique / de Maisonneuve,23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+909,St-Dominique / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",7,15,0.30434782608695654,Disponible pour location et retour,2026-09-05T11:00:23Z,2026-09-05T11:04:24Z
+533,St-Germain / Hochelaga,19,"Station moyenne, 16 à 25 bornes",10,7,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:59:25Z,2026-09-05T11:04:24Z
+166,St-Grégoire / Christophe-Colomb,39,"Très grande station, 36 bornes ou plus",28,11,0.717948717948718,Disponible pour location et retour,2026-09-05T09:33:05Z,2026-09-05T11:04:24Z
+177,St-Hubert / Duluth,27,"Grande station, 26 à 35 bornes",16,11,0.5925925925925926,Disponible pour location et retour,2026-09-05T10:49:23Z,2026-09-05T11:04:24Z
+186,St-Hubert / Laurier,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T10:46:30Z,2026-09-05T11:04:24Z
+525,St-Hubert / René-Levesque,19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T10:18:20Z,2026-09-05T11:04:24Z
+594,St-Hubert / de Maisonneuve,23,"Station moyenne, 16 à 25 bornes",6,16,0.2608695652173913,Disponible pour location et retour,2026-09-05T11:03:47Z,2026-09-05T11:04:24Z
+1182,St-Hubert / du Mont-Royal,20,"Station moyenne, 16 à 25 bornes",1,19,0.05,Disponible pour location et retour,2026-09-05T10:58:34Z,2026-09-05T11:04:24Z
+936,St-Jacques / Gauvin,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:54:22Z,2026-09-05T11:04:24Z
+1181,St-Jacques / Vinet,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T10:44:50Z,2026-09-05T11:04:24Z
+673,St-Jacques / des Seigneurs,23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T11:00:29Z,2026-09-05T11:04:24Z
+902,St-Jean / Guillaume,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:50:13Z,2026-09-05T11:04:24Z
+612,St-Jean-Baptiste / René-Lévesque,15,"Petite station, 15 bornes ou moins",11,4,0.7333333333333333,Disponible pour location et retour,2026-09-05T04:13:46Z,2026-09-05T11:04:24Z
+634,St-Joseph / 21e avenue Lachine,19,"Station moyenne, 16 à 25 bornes",9,9,0.47368421052631576,Disponible pour location et retour,2026-09-05T11:00:03Z,2026-09-05T11:04:24Z
+630,St-Joseph / 8e avenue Lachine,27,"Grande station, 26 à 35 bornes",16,7,0.5925925925925926,Disponible pour location et retour,2026-09-05T11:03:57Z,2026-09-05T11:04:24Z
+943,St-Joseph / Lamoureux,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T10:34:59Z,2026-09-05T11:04:24Z
+921,St-Laurent / Joliette,21,"Station moyenne, 16 à 25 bornes",10,10,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:49:29Z,2026-09-05T11:04:24Z
+897,St-Laurent / de Chambly,21,"Station moyenne, 16 à 25 bornes",10,11,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:55:58Z,2026-09-05T11:04:24Z
+549,St-Martin / William,23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:51:07Z,2026-09-05T11:04:24Z
+992,St-Martin O. / de Neuchâtel,23,"Station moyenne, 16 à 25 bornes",9,12,0.391304347826087,Disponible pour location et retour,2026-09-05T11:01:15Z,2026-09-05T11:04:24Z
+497,St-Mathieu / Sherbrooke,19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+96,St-Mathieu / Tupper,31,"Grande station, 26 à 35 bornes",24,3,0.7741935483870968,Disponible pour location et retour,2026-09-05T10:27:23Z,2026-09-05T11:04:24Z
+275,St-Maurice / St-Henri,18,"Station moyenne, 16 à 25 bornes",6,11,0.3333333333333333,Disponible pour location et retour,2026-09-05T08:40:44Z,2026-09-05T11:04:24Z
+91,St-Patrick / Briand,17,"Station moyenne, 16 à 25 bornes",10,7,0.5882352941176471,Disponible pour location et retour,2026-09-05T10:53:35Z,2026-09-05T11:04:24Z
+1222,St-Patrick / Island,29,"Grande station, 26 à 35 bornes",11,17,0.3793103448275862,Disponible pour location et retour,2026-09-05T10:59:31Z,2026-09-05T11:04:24Z
+910,St-Patrick / Thomas-Keefer,31,"Grande station, 26 à 35 bornes",10,19,0.3225806451612903,Disponible pour location et retour,2026-09-05T10:54:18Z,2026-09-05T11:04:24Z
+746,St-Philippe / St-Ambroise,23,"Station moyenne, 16 à 25 bornes",9,13,0.391304347826087,Disponible pour location et retour,2026-09-05T10:43:48Z,2026-09-05T11:04:24Z
+697,St-Philippe / St-Jacques,23,"Station moyenne, 16 à 25 bornes",16,5,0.6956521739130435,Disponible pour location et retour,2026-09-05T11:00:28Z,2026-09-05T11:04:24Z
+379,St-Rémi / Ste-Émilie,27,"Grande station, 26 à 35 bornes",0,26,0,Disponible pour location et retour,2026-09-05T10:51:11Z,2026-09-05T11:04:24Z
+93,St-Timothée / René-Lévesque,23,"Station moyenne, 16 à 25 bornes",16,5,0.6956521739130435,Disponible pour location et retour,2026-09-05T11:03:29Z,2026-09-05T11:04:24Z
+933,St-Timothée / Ste-Catherine,23,"Station moyenne, 16 à 25 bornes",18,3,0.782608695652174,Disponible pour location et retour,2026-09-05T10:51:06Z,2026-09-05T11:04:24Z
+923,St-Urbain / Laurier,19,"Station moyenne, 16 à 25 bornes",13,5,0.6842105263157895,Disponible pour location et retour,2026-09-05T11:02:58Z,2026-09-05T11:04:24Z
+579,St-Urbain / de la Gauchetière,43,"Très grande station, 36 bornes ou plus",1,42,0.023255813953488372,Disponible pour location et retour,2026-09-05T11:04:03Z,2026-09-05T11:04:24Z
+1184,St-Urbain / du Mont-Royal,21,"Station moyenne, 16 à 25 bornes",11,8,0.5238095238095238,Disponible pour location et retour,2026-09-05T11:02:35Z,2026-09-05T11:04:24Z
+631,St-Viateur / Casgrain,23,"Station moyenne, 16 à 25 bornes",3,19,0.13043478260869565,Disponible pour location et retour,2026-09-05T05:53:57Z,2026-09-05T11:04:24Z
+191,St-Zotique / St-Urbain,39,"Très grande station, 36 bornes ou plus",27,11,0.6923076923076923,Disponible pour location et retour,2026-09-05T11:00:29Z,2026-09-05T11:04:24Z
+930,Stanley / René-Lévesque,39,"Très grande station, 36 bornes ou plus",1,37,0.02564102564102564,Disponible pour location et retour,2026-09-05T10:50:48Z,2026-09-05T11:04:24Z
+455,Stanley / Sherbrooke,34,"Grande station, 26 à 35 bornes",5,29,0.14705882352941177,Disponible pour location et retour,2026-09-05T10:33:45Z,2026-09-05T11:04:24Z
+858,Stationnement incitatif de Montarville (de Montarville),19,"Station moyenne, 16 à 25 bornes",2,16,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:44:30Z,2026-09-05T11:04:24Z
+853,Stationnement incitatif de Mortagne (Ampère),23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:54:17Z,2026-09-05T11:04:24Z
+2,Ste-Catherine / Dézéry,27,"Grande station, 26 à 35 bornes",14,10,0.5185185185185185,Disponible pour location et retour,2026-09-05T11:01:46Z,2026-09-05T11:04:24Z
+8,Ste-Catherine / Sanguinet,43,"Très grande station, 36 bornes ou plus",3,39,0.06976744186046512,Disponible pour location et retour,2026-09-05T09:20:59Z,2026-09-05T11:04:24Z
+69,Ste-Catherine / St-Clément,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:27:08Z,2026-09-05T11:04:24Z
+175,Ste-Catherine / St-Denis,31,"Grande station, 26 à 35 bornes",8,22,0.25806451612903225,Disponible pour location et retour,2026-09-05T10:45:53Z,2026-09-05T11:04:24Z
+14,Ste-Catherine / St-Denis (ouest),43,"Très grande station, 36 bornes ou plus",1,42,0.023255813953488372,Disponible pour location et retour,2026-09-05T10:12:43Z,2026-09-05T11:04:24Z
+88,Ste-Catherine / St-Laurent,43,"Très grande station, 36 bornes ou plus",0,42,0,Disponible pour location et retour,2026-09-05T09:26:35Z,2026-09-05T11:04:24Z
+426,Ste-Catherine / Union,37,"Très grande station, 36 bornes ou plus",0,34,0,Disponible pour location et retour,2026-09-05T09:48:36Z,2026-09-05T11:04:24Z
+7,Ste-Catherine / de Bullion,39,"Très grande station, 36 bornes ou plus",6,31,0.15384615384615385,Disponible pour location et retour,2026-09-05T09:31:39Z,2026-09-05T11:04:24Z
+283,Ste-Catherine / du Fort,35,"Grande station, 26 à 35 bornes",23,12,0.6571428571428571,Disponible pour location et retour,2026-09-05T11:01:11Z,2026-09-05T11:04:24Z
+645,Ste-Claire / Baldwin,23,"Station moyenne, 16 à 25 bornes",1,16,0.043478260869565216,Disponible pour location et retour,2026-09-05T11:00:49Z,2026-09-05T11:04:24Z
+204,Ste-Famille / Prince-Arthur,35,"Grande station, 26 à 35 bornes",29,4,0.8285714285714286,Disponible pour location et retour,2026-09-05T10:41:33Z,2026-09-05T11:04:24Z
+966,Ste-Famille / Sherbrooke,31,"Grande station, 26 à 35 bornes",30,1,0.967741935483871,Disponible pour location et retour,2026-09-05T00:16:02Z,2026-09-05T11:04:24Z
+205,Ste-Famille / des Pins,27,"Grande station, 26 à 35 bornes",25,1,0.9259259259259259,Disponible pour location et retour,2026-09-05T08:30:43Z,2026-09-05T11:04:24Z
+1055,Ste-Hélène / Curé-Poirier,19,"Station moyenne, 16 à 25 bornes",1,17,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:54:54Z,2026-09-05T11:04:24Z
+1016,Ste-Rose E / Soubirous,31,"Grande station, 26 à 35 bornes",12,18,0.3870967741935484,Disponible pour location et retour,2026-09-04T23:39:41Z,2026-09-05T11:04:24Z
+956,Ste-Émilie / Sir-Georges-Etienne-Cartier,23,"Station moyenne, 16 à 25 bornes",2,21,0.08695652173913043,Disponible pour location et retour,2026-09-05T10:58:36Z,2026-09-05T11:04:24Z
+802,Terminus Le Carrefour (Terry-Fox / Le Carrefour),31,"Grande station, 26 à 35 bornes",18,13,0.5806451612903226,Disponible pour location et retour,2026-09-05T11:01:24Z,2026-09-05T11:04:24Z
+720,Terminus Newman (Airlie / Lafleur),19,"Station moyenne, 16 à 25 bornes",3,16,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:44:57Z,2026-09-05T11:04:24Z
+947,Terminus Ste-Julie (Armand-Frappier),17,"Station moyenne, 16 à 25 bornes",7,9,0.4117647058823529,Disponible pour location et retour,2026-09-05T10:53:39Z,2026-09-05T11:04:24Z
+884,Terminus de bus EXO (Côte de Terrebonne),21,"Station moyenne, 16 à 25 bornes",3,16,0.14285714285714285,Disponible pour location et retour,2026-09-05T10:57:22Z,2026-09-05T11:04:24Z
+1014,Thibault / d'Amay,23,"Station moyenne, 16 à 25 bornes",12,11,0.5217391304347826,Disponible pour location et retour,2026-09-05T11:01:19Z,2026-09-05T11:04:24Z
+984,Thomas-Chapais / Notre-Dame,23,"Station moyenne, 16 à 25 bornes",10,13,0.43478260869565216,Disponible pour location et retour,2026-09-05T10:43:45Z,2026-09-05T11:04:24Z
+535,Thérèse-Lavoix-Roux / Wiseman,15,"Petite station, 15 bornes ou moins",8,7,0.5333333333333333,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+883,Théâtre du Vieux-Terrebonne (St-Pierre / des Braves),19,"Station moyenne, 16 à 25 bornes",11,7,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:55:49Z,2026-09-05T11:04:24Z
+515,Tolhurst / Fleury,19,"Station moyenne, 16 à 25 bornes",15,3,0.7894736842105263,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+754,Travaux publics LaSalle (Cordner / Léger),15,"Petite station, 15 bornes ou moins",0,14,0,Disponible pour location et retour,2026-09-05T10:56:28Z,2026-09-05T11:04:24Z
+438,Tupper / Gladstone,19,"Station moyenne, 16 à 25 bornes",15,4,0.7894736842105263,Disponible pour location et retour,2026-09-05T07:51:49Z,2026-09-05T11:04:24Z
+355,Tupper / du Fort,23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:40:34Z,2026-09-05T11:04:24Z
+647,Tupper / du Sussex,31,"Grande station, 26 à 35 bornes",28,2,0.9032258064516129,Disponible pour location et retour,2026-09-05T09:45:44Z,2026-09-05T11:04:24Z
+668,Turgeon / Notre-Dame,19,"Station moyenne, 16 à 25 bornes",1,17,0.05263157894736842,Disponible pour location et retour,2026-09-05T07:08:48Z,2026-09-05T11:04:24Z
+305,Turgeon / St-Ambroise,19,"Station moyenne, 16 à 25 bornes",0,18,0,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+1142,Télé-Québec (René-Lévesque / de Lorimier),21,"Station moyenne, 16 à 25 bornes",4,17,0.19047619047619047,Disponible pour location et retour,2026-09-05T11:00:16Z,2026-09-05T11:04:24Z
+373,U. Concordia - Campus Loyola (Sherbrooke / West Broadway),27,"Grande station, 26 à 35 bornes",17,9,0.6296296296296297,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+1085,U. de Sherbrooke (Registrariat - Voie 3),21,"Station moyenne, 16 à 25 bornes",9,12,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:58:43Z,2026-09-05T11:04:24Z
+1086,U. de Sherbrooke (École de musique - Voie 1),21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:58:32Z,2026-09-05T11:04:24Z
+664,Union / René-Lévesque,27,"Grande station, 26 à 35 bornes",0,26,0,Disponible pour location et retour,2026-09-05T10:59:39Z,2026-09-05T11:04:24Z
+626,Union / Ste-Catherine,28,"Grande station, 26 à 35 bornes",3,25,0.10714285714285714,Disponible pour location et retour,2026-09-05T10:26:17Z,2026-09-05T11:04:24Z
+649,University / Des Pins,31,"Grande station, 26 à 35 bornes",8,22,0.25806451612903225,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+67,University / Milton,39,"Très grande station, 36 bornes ou plus",2,37,0.05128205128205128,Disponible pour location et retour,2026-09-05T10:30:26Z,2026-09-05T11:04:24Z
+123,University / Prince Arthur,47,"Très grande station, 36 bornes ou plus",1,45,0.02127659574468085,Disponible pour location et retour,2026-09-05T08:10:42Z,2026-09-05T11:04:24Z
+215,Vallières / St-Laurent,23,"Station moyenne, 16 à 25 bornes",13,10,0.5652173913043478,Disponible pour location et retour,2026-09-05T10:46:37Z,2026-09-05T11:04:24Z
+531,Valois / Ste-Catherine,23,"Station moyenne, 16 à 25 bornes",19,2,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:14:09Z,2026-09-05T11:04:24Z
+1082,Veilleux / Dunant,23,"Station moyenne, 16 à 25 bornes",19,4,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:47:23Z,2026-09-05T11:04:24Z
+633,Victoria / 18e avenue Lachine,15,"Petite station, 15 bornes ou moins",7,8,0.4666666666666667,Disponible pour location et retour,2026-09-05T04:21:28Z,2026-09-05T11:04:24Z
+1132,Victoria / Bouchette,21,"Station moyenne, 16 à 25 bornes",12,9,0.5714285714285714,Disponible pour location et retour,2026-09-05T10:57:00Z,2026-09-05T11:04:24Z
+1230,Victoria / Sherbrooke,19,"Station moyenne, 16 à 25 bornes",2,16,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:47:19Z,2026-09-05T11:04:24Z
+440,Victoria / de Maisonneuve,15,"Petite station, 15 bornes ou moins",10,4,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:48:30Z,2026-09-05T11:04:24Z
+441,Victoria Hall (Sherbrooke),15,"Petite station, 15 bornes ou moins",10,4,0.6666666666666666,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+34,Viger / Chenneville,37,"Très grande station, 36 bornes ou plus",15,22,0.40540540540540543,Disponible pour location et retour,2026-09-05T10:34:37Z,2026-09-05T11:04:24Z
+219,Viger / St-Alexandre,27,"Grande station, 26 à 35 bornes",3,23,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:52:58Z,2026-09-05T11:04:24Z
+196,Villeneuve / St-Dominique,27,"Grande station, 26 à 35 bornes",2,24,0.07407407407407407,Disponible pour location et retour,2026-09-05T11:03:20Z,2026-09-05T11:04:24Z
+221,Villeneuve / du Parc,15,"Petite station, 15 bornes ou moins",8,6,0.5333333333333333,Disponible pour location et retour,2026-09-05T09:42:45Z,2026-09-05T11:04:24Z
+1122,Villeray / de Normanville,21,"Station moyenne, 16 à 25 bornes",15,3,0.7142857142857143,Disponible pour location et retour,2026-09-05T10:59:59Z,2026-09-05T11:04:24Z
+502,Waverly / Beaumont,19,"Station moyenne, 16 à 25 bornes",2,16,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:47:07Z,2026-09-05T11:04:24Z
+192,Waverly / Bernard,31,"Grande station, 26 à 35 bornes",27,0,0.8709677419354839,Disponible pour location et retour,2026-09-05T10:56:54Z,2026-09-05T11:04:24Z
+226,Waverly / St-Viateur,31,"Grande station, 26 à 35 bornes",9,22,0.2903225806451613,Disponible pour location et retour,2026-09-05T10:41:46Z,2026-09-05T11:04:24Z
+980,Wellington / Queen,21,"Station moyenne, 16 à 25 bornes",2,19,0.09523809523809523,Disponible pour location et retour,2026-09-05T10:51:10Z,2026-09-05T11:04:24Z
+1096,Wellington Nord / Meadow,19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:36:54Z,2026-09-05T11:04:24Z
+1078,Wellington Sud / Sanborn,21,"Station moyenne, 16 à 25 bornes",12,8,0.5714285714285714,Disponible pour location et retour,2026-09-05T11:03:55Z,2026-09-05T11:04:24Z
+1154,Westbury / Van Horne,19,"Station moyenne, 16 à 25 bornes",11,8,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:47:59Z,2026-09-05T11:04:24Z
+1232,Westmount / Roslyn,19,"Station moyenne, 16 à 25 bornes",3,15,0.15789473684210525,Disponible pour location et retour,2026-09-05T10:55:47Z,2026-09-05T11:04:24Z
+370,Wilderton  / Van Horne,35,"Grande station, 26 à 35 bornes",18,14,0.5142857142857142,Disponible pour location et retour,2026-09-05T10:27:41Z,2026-09-05T11:04:24Z
+624,Wilfrid-Pelletier / Joseph-Renaud,15,"Petite station, 15 bornes ou moins",4,10,0.26666666666666666,Disponible pour location et retour,2026-09-05T10:41:44Z,2026-09-05T11:04:24Z
+48,William / King,27,"Grande station, 26 à 35 bornes",5,22,0.18518518518518517,Disponible pour location et retour,2026-09-05T10:57:37Z,2026-09-05T11:04:24Z
+575,William / Robert-Bourassa,21,"Station moyenne, 16 à 25 bornes",5,16,0.23809523809523808,Disponible pour location et retour,2026-09-05T10:37:14Z,2026-09-05T11:04:24Z
+482,Wiseman/ Ogilvy,19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:51:04Z,2026-09-05T11:04:24Z
+61,Wolfe / Robin,31,"Grande station, 26 à 35 bornes",13,18,0.41935483870967744,Disponible pour location et retour,2026-09-05T10:06:33Z,2026-09-05T11:04:24Z
+307,Workman / Vinet,23,"Station moyenne, 16 à 25 bornes",8,15,0.34782608695652173,Disponible pour location et retour,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+92,Wurtele / Ontario,19,"Station moyenne, 16 à 25 bornes",11,6,0.5789473684210527,Disponible pour location et retour,2026-09-05T11:03:45Z,2026-09-05T11:04:24Z
+265,Wurtele / de Rouen,15,"Petite station, 15 bornes ou moins",11,0,0.7333333333333333,Disponible pour location et retour,2026-09-05T11:01:45Z,2026-09-05T11:04:24Z
+1048,d'Iberville / Perrault,19,"Station moyenne, 16 à 25 bornes",9,10,0.47368421052631576,Disponible pour location et retour,2026-09-05T11:01:37Z,2026-09-05T11:04:24Z
+1200,d'Oka / des Promenades,15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T10:48:49Z,2026-09-05T11:04:24Z
+1013,d'Olympia / Olivier-Chauveau,23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T10:36:10Z,2026-09-05T11:04:24Z
+374,d'Orléans / Masson,19,"Station moyenne, 16 à 25 bornes",9,8,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:59:41Z,2026-09-05T11:04:24Z
+358,d'Oxford / Sherbrooke,27,"Grande station, 26 à 35 bornes",24,3,0.8888888888888888,Disponible pour location et retour,2026-09-05T10:07:23Z,2026-09-05T11:04:24Z
+824,de Bellechasse / de Lanaudière,19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T10:44:16Z,2026-09-05T11:04:24Z
+279,de Bellechasse / de St-Vallier,19,"Station moyenne, 16 à 25 bornes",16,3,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:39:14Z,2026-09-05T11:04:24Z
+991,de Blois / des Grandes-Piles,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T11:02:48Z,2026-09-05T11:04:24Z
+13,de Boisbriand / Sanguinet,31,"Grande station, 26 à 35 bornes",8,23,0.25806451612903225,Disponible pour location et retour,2026-09-05T10:29:53Z,2026-09-05T11:04:24Z
+916,de Bordeaux / Gilford,23,"Station moyenne, 16 à 25 bornes",20,1,0.8695652173913043,Disponible pour location et retour,2026-09-05T11:00:06Z,2026-09-05T11:04:24Z
+234,de Bordeaux / Jean-Talon,19,"Station moyenne, 16 à 25 bornes",14,2,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:39:01Z,2026-09-05T11:04:24Z
+197,de Bordeaux / Masson,19,"Station moyenne, 16 à 25 bornes",17,1,0.8947368421052632,Disponible pour location et retour,2026-09-05T10:53:43Z,2026-09-05T11:04:24Z
+749,de Bordeaux / Rachel,23,"Station moyenne, 16 à 25 bornes",21,1,0.9130434782608695,Disponible pour location et retour,2026-09-05T11:02:39Z,2026-09-05T11:04:24Z
+121,de Bordeaux / Sherbrooke,19,"Station moyenne, 16 à 25 bornes",11,4,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:59:35Z,2026-09-05T11:04:24Z
+320,de Bordeaux / St-Joseph,19,"Station moyenne, 16 à 25 bornes",16,3,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:24:58Z,2026-09-05T11:04:24Z
+260,de Bordeaux / de Bellechasse,19,"Station moyenne, 16 à 25 bornes",11,5,0.5789473684210527,Disponible pour location et retour,2026-09-05T11:00:39Z,2026-09-05T11:04:24Z
+142,de Bordeaux / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",5,17,0.21739130434782608,Disponible pour location et retour,2026-09-05T11:01:58Z,2026-09-05T11:04:24Z
+195,de Bullion / Laurier,19,"Station moyenne, 16 à 25 bornes",3,16,0.15789473684210525,Disponible pour location et retour,2026-09-05T09:46:46Z,2026-09-05T11:04:24Z
+216,de Bullion / Roy,19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T11:01:04Z,2026-09-05T11:04:24Z
+741,de Callières / d'Auvergne,23,"Station moyenne, 16 à 25 bornes",12,10,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:35:27Z,2026-09-05T11:04:24Z
+368,de Chambly / Rachel,23,"Station moyenne, 16 à 25 bornes",20,3,0.8695652173913043,Disponible pour location et retour,2026-09-05T11:01:29Z,2026-09-05T11:04:24Z
+348,de Chambly / Sherbrooke,23,"Station moyenne, 16 à 25 bornes",14,8,0.6086956521739131,Disponible pour location et retour,2026-09-05T10:41:17Z,2026-09-05T11:04:24Z
+850,de Chambly / de Rouen,11,"Petite station, 15 bornes ou moins",5,6,0.45454545454545453,Disponible pour location et retour,2026-09-05T10:48:51Z,2026-09-05T11:04:24Z
+384,de Chambly / du Mont-Royal,27,"Grande station, 26 à 35 bornes",4,23,0.14814814814814814,Disponible pour location et retour,2026-09-05T10:36:33Z,2026-09-05T11:04:24Z
+712,de Chateaubriand / Jarry,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T11:01:06Z,2026-09-05T11:04:24Z
+809,de Chenonceau / Chomedey,23,"Station moyenne, 16 à 25 bornes",7,16,0.30434782608695654,Disponible pour location et retour,2026-09-05T11:03:51Z,2026-09-05T11:04:24Z
+751,de Châteaubriand / Beaubien,23,"Station moyenne, 16 à 25 bornes",14,9,0.6086956521739131,Disponible pour location et retour,2026-09-05T11:02:04Z,2026-09-05T11:04:24Z
+981,de Courcelle / Acorn,21,"Station moyenne, 16 à 25 bornes",10,11,0.47619047619047616,Disponible pour location et retour,2026-09-05T10:54:34Z,2026-09-05T11:04:24Z
+731,de Côme / Jean-Talon,15,"Petite station, 15 bornes ou moins",4,11,0.26666666666666666,Disponible pour location et retour,2026-09-05T10:56:08Z,2026-09-05T11:04:24Z
+312,de Darlington / Van Horne,23,"Station moyenne, 16 à 25 bornes",9,14,0.391304347826087,Disponible pour location et retour,2026-09-05T08:35:43Z,2026-09-05T11:04:24Z
+128,de Gaspé / Beaubien,19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:17:05Z,2026-09-05T11:04:24Z
+532,de Gaspé / Bernard,31,"Grande station, 26 à 35 bornes",3,27,0.0967741935483871,Disponible pour location et retour,2026-09-05T10:14:57Z,2026-09-05T11:04:24Z
+247,de Gaspé / Dante,23,"Station moyenne, 16 à 25 bornes",4,19,0.17391304347826086,Disponible pour location et retour,2026-09-05T08:40:43Z,2026-09-05T11:04:24Z
+335,de Gaspé / Jarry,23,"Station moyenne, 16 à 25 bornes",9,12,0.391304347826087,Disponible pour location et retour,2026-09-05T10:22:56Z,2026-09-05T11:04:24Z
+692,de Gaspé / Marmier,21,"Station moyenne, 16 à 25 bornes",7,13,0.3333333333333333,Disponible pour location et retour,2026-09-05T11:02:33Z,2026-09-05T11:04:24Z
+542,de Gaspé / St-Viateur,23,"Station moyenne, 16 à 25 bornes",0,23,0,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+357,de Gaspé / Villeray,19,"Station moyenne, 16 à 25 bornes",18,1,0.9473684210526315,Disponible pour location et retour,2026-09-05T11:00:57Z,2026-09-05T11:04:24Z
+337,de Gaspé / de Liège,23,"Station moyenne, 16 à 25 bornes",20,1,0.8695652173913043,Disponible pour location et retour,2026-09-05T06:49:33Z,2026-09-05T11:04:24Z
+924,de Gentilly / Roland-Therrien,21,"Station moyenne, 16 à 25 bornes",1,20,0.047619047619047616,Disponible pour location et retour,2026-09-05T10:47:50Z,2026-09-05T11:04:24Z
+908,de Gentilly / St-Jean,23,"Station moyenne, 16 à 25 bornes",12,11,0.5217391304347826,Disponible pour location et retour,2026-09-05T10:59:30Z,2026-09-05T11:04:24Z
+845,de Grenoble / de Cassis,19,"Station moyenne, 16 à 25 bornes",8,10,0.42105263157894735,Disponible pour location et retour,2026-09-05T11:02:13Z,2026-09-05T11:04:24Z
+10,de Grosbois / Duchesneau,22,"Station moyenne, 16 à 25 bornes",13,6,0.5909090909090909,Disponible pour location et retour,2026-09-05T08:45:40Z,2026-09-05T11:04:24Z
+955,de Kent / Hudson,27,"Grande station, 26 à 35 bornes",10,17,0.37037037037037035,Disponible pour location et retour,2026-09-05T10:51:46Z,2026-09-05T11:04:24Z
+1117,de Lanaudière / Jean-Talon,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:36:52Z,2026-09-05T11:04:24Z
+164,de Lanaudière / Laurier,27,"Grande station, 26 à 35 bornes",24,2,0.8888888888888888,Disponible pour location et retour,2026-09-05T10:52:08Z,2026-09-05T11:04:24Z
+316,de Lanaudière / Marie-Anne,30,"Grande station, 26 à 35 bornes",10,20,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:36:40Z,2026-09-05T11:04:24Z
+254,de Lanaudière / Rosemont,43,"Très grande station, 36 bornes ou plus",30,8,0.6976744186046512,Disponible pour location et retour,2026-09-05T10:59:56Z,2026-09-05T11:04:24Z
+42,de Lanaudière / St-Zotique,31,"Grande station, 26 à 35 bornes",20,11,0.6451612903225806,Disponible pour location et retour,2026-09-05T09:29:37Z,2026-09-05T11:04:24Z
+143,de Lanaudière / du Mont-Royal,31,"Grande station, 26 à 35 bornes",23,6,0.7419354838709677,Disponible pour location et retour,2026-09-05T10:39:14Z,2026-09-05T11:04:24Z
+351,de Laprairie / Centre,22,"Station moyenne, 16 à 25 bornes",11,11,0.5,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+325,de Léry / Sherbrooke,27,"Grande station, 26 à 35 bornes",3,20,0.1111111111111111,Disponible pour location et retour,2026-09-05T10:12:51Z,2026-09-05T11:04:24Z
+106,de Maisonneuve / Aylmer (est),21,"Station moyenne, 16 à 25 bornes",5,9,0.23809523809523808,Disponible pour location et retour,2026-09-05T10:59:24Z,2026-09-05T11:04:24Z
+68,de Maisonneuve / Aylmer (ouest),37,"Très grande station, 36 bornes ou plus",7,28,0.1891891891891892,Disponible pour location et retour,2026-09-05T11:04:11Z,2026-09-05T11:04:24Z
+97,de Maisonneuve / Fullum,3,"Petite station, 15 bornes ou moins",0,3,0,Non installée,2026-09-05T08:45:44Z,2026-09-05T11:04:24Z
+1146,de Maisonneuve / Mackay,19,"Station moyenne, 16 à 25 bornes",13,3,0.6842105263157895,Disponible pour location et retour,2026-09-05T11:03:28Z,2026-09-05T11:04:24Z
+559,de Maisonneuve / Mansfield (nord),19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T08:34:49Z,2026-09-05T11:04:24Z
+26,de Maisonneuve / Mansfield (sud),27,"Grande station, 26 à 35 bornes",4,22,0.14814814814814814,Disponible pour location et retour,2026-09-05T09:52:46Z,2026-09-05T11:04:24Z
+15,de Maisonneuve / St-Dominique,15,"Petite station, 15 bornes ou moins",2,13,0.13333333333333333,Disponible pour location et retour,2026-09-05T09:43:48Z,2026-09-05T11:04:24Z
+661,de Maisonneuve / Wood,19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:39:41Z,2026-09-05T11:04:24Z
+111,de Maisonneuve / de Bleury,36,"Très grande station, 36 bornes ou plus",5,31,0.1388888888888889,Disponible pour location et retour,2026-09-05T08:15:41Z,2026-09-05T11:04:24Z
+72,de Marlowe / de Maisonneuve,31,"Grande station, 26 à 35 bornes",26,3,0.8387096774193549,Disponible pour location et retour,2026-09-05T10:33:47Z,2026-09-05T11:04:24Z
+476,de Marseille / de la Pépinière,21,"Station moyenne, 16 à 25 bornes",10,4,0.47619047619047616,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+413,de Melrose / Sherbrooke,23,"Station moyenne, 16 à 25 bornes",20,3,0.8695652173913043,Disponible pour location et retour,2026-09-05T10:48:49Z,2026-09-05T11:04:24Z
+188,de Mentana / Marie-Anne,27,"Grande station, 26 à 35 bornes",18,9,0.6666666666666666,Disponible pour location et retour,2026-09-05T08:50:47Z,2026-09-05T11:04:24Z
+37,de Mentana / du Mont-Royal,23,"Station moyenne, 16 à 25 bornes",8,15,0.34782608695652173,Disponible pour location et retour,2026-09-05T11:03:34Z,2026-09-05T11:04:24Z
+702,de Monkland / Girouard,23,"Station moyenne, 16 à 25 bornes",15,8,0.6521739130434783,Disponible pour location et retour,2026-09-05T11:01:58Z,2026-09-05T11:04:24Z
+878,de Mortagne / Jean-Neveu,19,"Station moyenne, 16 à 25 bornes",1,18,0.05263157894736842,Disponible pour location et retour,2026-09-05T10:51:44Z,2026-09-05T11:04:24Z
+877,de Mortagne / de Montarville,19,"Station moyenne, 16 à 25 bornes",11,7,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:55:30Z,2026-09-05T11:04:24Z
+1015,de Naples / St-Elzéar O,31,"Grande station, 26 à 35 bornes",5,25,0.16129032258064516,Disponible pour location et retour,2026-09-05T10:59:48Z,2026-09-05T11:04:24Z
+759,de Normandie / de la Concorde,15,"Petite station, 15 bornes ou moins",1,12,0.06666666666666667,Disponible pour location et retour,2026-09-05T10:34:08Z,2026-09-05T11:04:24Z
+750,de Normanville / Beaubien,19,"Station moyenne, 16 à 25 bornes",16,2,0.8421052631578947,Disponible pour location et retour,2026-09-05T10:44:31Z,2026-09-05T11:04:24Z
+344,de Normanville / Everett,23,"Station moyenne, 16 à 25 bornes",8,13,0.34782608695652173,Disponible pour location et retour,2026-09-05T11:03:49Z,2026-09-05T11:04:24Z
+1064,de Pierrefonds / Athéna,23,"Station moyenne, 16 à 25 bornes",6,17,0.2608695652173913,Disponible pour location et retour,2026-09-05T10:49:32Z,2026-09-05T11:04:24Z
+1004,de Périgueux / Ampère,23,"Station moyenne, 16 à 25 bornes",4,18,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:51:09Z,2026-09-05T11:04:24Z
+1199,de Richelieu / Willett,19,"Station moyenne, 16 à 25 bornes",11,7,0.5789473684210527,Disponible pour location et retour,2026-09-05T10:52:36Z,2026-09-05T11:04:24Z
+350,de Ryde / Charlevoix,27,"Grande station, 26 à 35 bornes",15,10,0.5555555555555556,Disponible pour location et retour,2026-09-05T11:03:29Z,2026-09-05T11:04:24Z
+617,de St-Firmin / Fleury,15,"Petite station, 15 bornes ou moins",12,1,0.8,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+713,de St-Firmin / Sauvé,23,"Station moyenne, 16 à 25 bornes",15,7,0.6521739130434783,Disponible pour location et retour,2026-09-05T10:55:34Z,2026-09-05T11:04:24Z
+277,de St-Vallier / Rosemont,23,"Station moyenne, 16 à 25 bornes",5,17,0.21739130434782608,Disponible pour location et retour,2026-09-05T10:26:16Z,2026-09-05T11:04:24Z
+253,de St-Vallier / St-Zotique,19,"Station moyenne, 16 à 25 bornes",9,8,0.47368421052631576,Disponible pour location et retour,2026-09-05T10:08:45Z,2026-09-05T11:04:24Z
+727,de Valognes / Vallières,23,"Station moyenne, 16 à 25 bornes",10,12,0.43478260869565216,Disponible pour location et retour,2026-09-04T23:56:07Z,2026-09-05T11:04:24Z
+1097,de l'Ancienne-Carrière / de Kingston,15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T10:52:25Z,2026-09-05T11:04:24Z
+554,de l'Esplanade / Beaubien,19,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T10:37:48Z,2026-09-05T11:04:24Z
+284,de l'Esplanade / Bernard,35,"Grande station, 26 à 35 bornes",26,7,0.7428571428571429,Disponible pour location et retour,2026-09-05T11:03:24Z,2026-09-05T11:04:24Z
+193,de l'Esplanade / Fairmount,15,"Petite station, 15 bornes ou moins",4,2,0.26666666666666666,Disponible pour location et retour,2026-09-05T11:01:25Z,2026-09-05T11:04:24Z
+551,de l'Esplanade / Henri-Bourassa,23,"Station moyenne, 16 à 25 bornes",12,8,0.5217391304347826,Disponible pour location et retour,2026-09-05T11:04:07Z,2026-09-05T11:04:24Z
+214,de l'Esplanade / St-Joseph,35,"Grande station, 26 à 35 bornes",18,17,0.5142857142857142,Disponible pour location et retour,2026-09-05T10:59:31Z,2026-09-05T11:04:24Z
+621,de l'Hôtel-de-Ville / Duluth,23,"Station moyenne, 16 à 25 bornes",0,22,0,Disponible pour location et retour,2026-09-05T10:21:03Z,2026-09-05T11:04:24Z
+20,de l'Hôtel-de-Ville / Ontario,35,"Grande station, 26 à 35 bornes",2,33,0.05714285714285714,Disponible pour location et retour,2026-09-05T08:05:41Z,2026-09-05T11:04:24Z
+309,de l'Hôtel-de-Ville / Rachel,14,"Petite station, 15 bornes ou moins",3,11,0.21428571428571427,Disponible pour location et retour,2026-09-05T10:49:40Z,2026-09-05T11:04:24Z
+401,de l'Hôtel-de-Ville / Sherbrooke,39,"Très grande station, 36 bornes ou plus",5,34,0.1282051282051282,Disponible pour location et retour,2026-09-05T10:58:53Z,2026-09-05T11:04:24Z
+201,de l'Hôtel-de-Ville / Villeneuve,43,"Très grande station, 36 bornes ou plus",24,19,0.5581395348837209,Disponible pour location et retour,2026-09-05T09:38:18Z,2026-09-05T11:04:24Z
+182,de l'Hôtel-de-Ville / du Mont-Royal,19,"Station moyenne, 16 à 25 bornes",0,19,0,Disponible pour location et retour,2026-09-05T08:45:45Z,2026-09-05T11:04:24Z
+1150,de l'Inspecteur / Notre-Dame,19,"Station moyenne, 16 à 25 bornes",14,5,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:49:57Z,2026-09-05T11:04:24Z
+1092,de l'Ontario / Walton,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:59:30Z,2026-09-05T11:04:24Z
+573,de l'Église / de Verdun,15,"Petite station, 15 bornes ou moins",14,0,0.9333333333333333,Disponible pour location et retour,2026-09-05T08:55:59Z,2026-09-05T11:04:24Z
+906,de l'Épée / Laurier,27,"Grande station, 26 à 35 bornes",13,14,0.48148148148148145,Disponible pour location et retour,2026-09-05T11:02:34Z,2026-09-05T11:04:24Z
+1074,de la Commune / Berri,53,"Très grande station, 36 bornes ou plus",1,52,0.018867924528301886,Disponible pour location et retour,2026-09-05T10:58:59Z,2026-09-05T11:04:24Z
+51,de la Commune / King,79,"Très grande station, 36 bornes ou plus",33,46,0.4177215189873418,Disponible pour location et retour,2026-09-05T08:10:41Z,2026-09-05T11:04:24Z
+1058,de la Commune / McGill,56,"Très grande station, 36 bornes ou plus",2,53,0.03571428571428571,Disponible pour location et retour,2026-09-05T11:03:33Z,2026-09-05T11:04:24Z
+1057,de la Commune / Nazareth,19,"Station moyenne, 16 à 25 bornes",17,2,0.8947368421052632,Disponible pour location et retour,2026-09-05T11:00:16Z,2026-09-05T11:04:24Z
+25,de la Commune / Place Jacques-Cartier,81,"Très grande station, 36 bornes ou plus",2,76,0.024691358024691357,Disponible pour location et retour,2026-09-05T11:04:03Z,2026-09-05T11:04:24Z
+35,de la Commune / St-Sulpice,47,"Très grande station, 36 bornes ou plus",6,41,0.1276595744680851,Disponible pour location et retour,2026-09-05T11:03:20Z,2026-09-05T11:04:24Z
+22,de la Commune / des Soeurs-Grises,67,"Très grande station, 36 bornes ou plus",18,49,0.26865671641791045,Disponible pour location et retour,2026-09-05T10:12:44Z,2026-09-05T11:04:24Z
+1002,de la Concorde / Le Corbusier,31,"Grande station, 26 à 35 bornes",2,28,0.06451612903225806,Disponible pour location et retour,2026-09-05T10:44:36Z,2026-09-05T11:04:24Z
+442,de la Côte St-Antoine / Argyle,19,"Station moyenne, 16 à 25 bornes",6,11,0.3157894736842105,Disponible pour location et retour,2026-09-05T10:55:58Z,2026-09-05T11:04:24Z
+567,de la Côte St-Paul / St-Ambroise,27,"Grande station, 26 à 35 bornes",17,7,0.6296296296296297,Disponible pour location et retour,2026-09-05T10:39:29Z,2026-09-05T11:04:24Z
+367,de la Côte-St-Antoine / Royal,19,"Station moyenne, 16 à 25 bornes",14,1,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:22:34Z,2026-09-05T11:04:24Z
+857,de la Côte-Ste-Catherine / Decelles,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T11:03:36Z,2026-09-05T11:04:24Z
+977,de la Côte-des-Neiges / Remembrance,21,"Station moyenne, 16 à 25 bornes",20,0,0.9523809523809523,Disponible pour location et retour,2026-09-05T10:48:07Z,2026-09-05T11:04:24Z
+928,de la Gauchetière / St-Alexandre,19,"Station moyenne, 16 à 25 bornes",2,17,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:38:47Z,2026-09-05T11:04:24Z
+1131,de la Gauchetière / de la Cathédrale,49,"Très grande station, 36 bornes ou plus",1,47,0.02040816326530612,Disponible pour location et retour,2026-09-05T10:58:35Z,2026-09-05T11:04:24Z
+1185,de la Grande-Allée / des Francs-Bourgeois,21,"Station moyenne, 16 à 25 bornes",8,13,0.38095238095238093,Disponible pour location et retour,2026-09-05T10:38:34Z,2026-09-05T11:04:24Z
+291,de la Montagne / Notre-Dame,23,"Station moyenne, 16 à 25 bornes",7,16,0.30434782608695654,Disponible pour location et retour,2026-09-05T10:36:19Z,2026-09-05T11:04:24Z
+63,de la Montagne / Sherbrooke,19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T10:59:44Z,2026-09-05T11:04:24Z
+1011,de la Renaissance / Honoré Mercier,19,"Station moyenne, 16 à 25 bornes",13,6,0.6842105263157895,Disponible pour location et retour,2026-09-05T04:52:06Z,2026-09-05T11:04:24Z
+272,de la Roche / Bélanger,23,"Station moyenne, 16 à 25 bornes",19,1,0.8260869565217391,Disponible pour location et retour,2026-09-05T09:28:36Z,2026-09-05T11:04:24Z
+842,de la Sorbonne / du Rousillon,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T11:02:50Z,2026-09-05T11:04:24Z
+1028,de la Volière / du Chardonneret,23,"Station moyenne, 16 à 25 bornes",19,2,0.8260869565217391,Disponible pour location et retour,2026-09-05T10:52:24Z,2026-09-05T11:04:24Z
+468,de la Vérendrye / 75e avenue,19,"Station moyenne, 16 à 25 bornes",5,13,0.2631578947368421,Disponible pour location et retour,2026-09-05T08:50:46Z,2026-09-05T11:04:24Z
+614,de l’Esplanade / St-Zotique,27,"Grande station, 26 à 35 bornes",1,26,0.037037037037037035,Disponible pour location et retour,2026-09-05T09:26:41Z,2026-09-05T11:04:24Z
+581,des Barges / des Bassins,19,"Station moyenne, 16 à 25 bornes",14,3,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:00:04Z,2026-09-05T11:04:24Z
+503,des Bassins / Rioux,31,"Grande station, 26 à 35 bornes",15,15,0.4838709677419355,Disponible pour location et retour,2026-09-05T11:00:10Z,2026-09-05T11:04:24Z
+1123,des Galeries d'Anjou / Bélanger,23,"Station moyenne, 16 à 25 bornes",4,19,0.17391304347826086,Disponible pour location et retour,2026-09-05T11:00:16Z,2026-09-05T11:04:24Z
+1023,des Jacinthes / des Nénuphars,23,"Station moyenne, 16 à 25 bornes",9,12,0.391304347826087,Disponible pour location et retour,2026-09-05T10:52:27Z,2026-09-05T11:04:24Z
+627,des Jockeys / Décarie,19,"Station moyenne, 16 à 25 bornes",4,15,0.21052631578947367,Disponible pour location et retour,2026-09-05T07:29:40Z,2026-09-05T11:04:24Z
+1025,des Nénuphars / du Bord-de-l'Eau,19,"Station moyenne, 16 à 25 bornes",10,9,0.5263157894736842,Disponible pour location et retour,2026-09-05T10:55:21Z,2026-09-05T11:04:24Z
+1039,des Ormeaux / Mathieu,19,"Station moyenne, 16 à 25 bornes",2,17,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:54:23Z,2026-09-05T11:04:24Z
+705,des Ormeaux / de Grosbois,19,"Station moyenne, 16 à 25 bornes",2,13,0.10526315789473684,Disponible pour location et retour,2026-09-05T10:40:11Z,2026-09-05T11:04:24Z
+324,des Pins / Hutchison,26,"Grande station, 26 à 35 bornes",4,21,0.15384615384615385,Disponible pour location et retour,2026-09-05T10:33:15Z,2026-09-05T11:04:24Z
+209,des Pins / St-Laurent,31,"Grande station, 26 à 35 bornes",3,26,0.0967741935483871,Disponible pour location et retour,2026-09-05T11:02:58Z,2026-09-05T11:04:24Z
+990,des Prairies / du Pacifique,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T10:44:59Z,2026-09-05T11:04:24Z
+1203,des Promenades / des Bénédictines,15,"Petite station, 15 bornes ou moins",10,5,0.6666666666666666,Disponible pour location et retour,2026-09-05T11:00:24Z,2026-09-05T11:04:24Z
+1202,des Promenades / des Mélèzes,15,"Petite station, 15 bornes ou moins",9,6,0.6,Disponible pour location et retour,2026-09-05T10:53:33Z,2026-09-05T11:04:24Z
+1029,des Rossignols / des Oiseaux,15,"Petite station, 15 bornes ou moins",13,1,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:54:01Z,2026-09-05T11:04:24Z
+650,des Récollets / Martial,3,"Petite station, 15 bornes ou moins",2,0,0.6666666666666666,Disponible pour location et retour,2026-09-05T08:56:00Z,2026-09-05T11:04:24Z
+38,des Récollets / McGill,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T08:44:58Z,2026-09-05T11:04:24Z
+563,des Vraquiers / Ottawa,15,"Petite station, 15 bornes ou moins",14,1,0.9333333333333333,Disponible pour location et retour,2026-09-05T11:03:44Z,2026-09-05T11:04:24Z
+185,des Érables / Bélanger,15,"Petite station, 15 bornes ou moins",14,0,0.9333333333333333,Disponible pour location et retour,2026-09-05T08:05:40Z,2026-09-05T11:04:24Z
+399,des Érables / Laurier,19,"Station moyenne, 16 à 25 bornes",14,3,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:15:55Z,2026-09-05T11:04:24Z
+1148,des Érables / Rachel,31,"Grande station, 26 à 35 bornes",27,3,0.8709677419354839,Disponible pour location et retour,2026-09-05T10:57:59Z,2026-09-05T11:04:24Z
+136,des Érables / de Rouen,22,"Station moyenne, 16 à 25 bornes",17,5,0.7727272727272727,Disponible pour location et retour,2026-09-05T10:38:39Z,2026-09-05T11:04:24Z
+1006,du Bas-du-Plateau-Ouimet / Ste-Rose,19,"Station moyenne, 16 à 25 bornes",8,11,0.42105263157894735,Disponible pour location et retour,2026-09-05T10:45:31Z,2026-09-05T11:04:24Z
+1031,du Bord-de-l'Eau / Lafontaine,19,"Station moyenne, 16 à 25 bornes",7,12,0.3684210526315789,Disponible pour location et retour,2026-09-05T11:01:19Z,2026-09-05T11:04:24Z
+721,du Canal / McLaughlin,23,"Station moyenne, 16 à 25 bornes",7,15,0.30434782608695654,Disponible pour location et retour,2026-09-05T11:01:06Z,2026-09-05T11:04:24Z
+4,du Champ-de-Mars / Gosford,23,"Station moyenne, 16 à 25 bornes",3,20,0.13043478260869565,Disponible pour location et retour,2026-09-05T10:40:20Z,2026-09-05T11:04:24Z
+945,du Fer-à-Cheval / des Hauts-Bois,15,"Petite station, 15 bornes ou moins",6,9,0.4,Disponible pour location et retour,2026-09-05T10:37:48Z,2026-09-05T11:04:24Z
+875,du Fort St-Louis / de la Perrière,15,"Petite station, 15 bornes ou moins",5,10,0.3333333333333333,Disponible pour location et retour,2026-09-05T10:36:16Z,2026-09-05T11:04:24Z
+695,du Manoir / Pratt,23,"Station moyenne, 16 à 25 bornes",9,13,0.391304347826087,Disponible pour location et retour,2026-09-05T10:54:58Z,2026-09-05T11:04:24Z
+718,du Marché Central / Crémazie,15,"Petite station, 15 bornes ou moins",12,3,0.8,Disponible pour location et retour,2026-09-05T10:40:01Z,2026-09-05T11:04:24Z
+553,du Mont-Royal / Augustin-Frigon,23,"Station moyenne, 16 à 25 bornes",17,5,0.7391304347826086,Disponible pour location et retour,2026-09-05T10:49:32Z,2026-09-05T11:04:24Z
+218,du Mont-Royal / Clark,39,"Très grande station, 36 bornes ou plus",16,18,0.41025641025641024,Disponible pour location et retour,2026-09-05T11:04:05Z,2026-09-05T11:04:24Z
+145,du Parc-La Fontaine / Duluth,30,"Grande station, 26 à 35 bornes",22,7,0.7333333333333333,Disponible pour location et retour,2026-09-05T09:12:24Z,2026-09-05T11:04:24Z
+176,du Parc-La Fontaine / Rachel,15,"Petite station, 15 bornes ou moins",2,12,0.13333333333333333,Disponible pour location et retour,2026-09-05T10:43:01Z,2026-09-05T11:04:24Z
+146,du Parc-La Fontaine / Roy,23,"Station moyenne, 16 à 25 bornes",17,6,0.7391304347826086,Disponible pour location et retour,2026-09-05T10:52:46Z,2026-09-05T11:04:24Z
+593,du Président-Kennedy / Union,39,"Très grande station, 36 bornes ou plus",6,33,0.15384615384615385,Disponible pour location et retour,2026-09-05T10:07:15Z,2026-09-05T11:04:24Z
+340,du Rosaire / St-Hubert,15,"Petite station, 15 bornes ou moins",13,2,0.8666666666666667,Disponible pour location et retour,2026-09-05T10:23:35Z,2026-09-05T11:04:24Z
+1001,du Souvenir / Le Corbusier,27,"Grande station, 26 à 35 bornes",2,24,0.07407407407407407,Disponible pour location et retour,2026-09-05T10:54:14Z,2026-09-05T11:04:24Z
+400,du Souvenir / de Bois-de-Boulogne,23,"Station moyenne, 16 à 25 bornes",4,16,0.17391304347826086,Disponible pour location et retour,2026-09-05T10:38:53Z,2026-09-05T11:04:24Z
+995,du Souvenir / de l'Avenir,27,"Grande station, 26 à 35 bornes",10,16,0.37037037037037035,Disponible pour location et retour,2026-09-05T11:03:35Z,2026-09-05T11:04:24Z
+212,du Square-St-Louis / Laval,35,"Grande station, 26 à 35 bornes",18,17,0.5142857142857142,Disponible pour location et retour,2026-09-05T10:53:43Z,2026-09-05T11:04:24Z
+98,du Square-St-Louis / St-Denis,35,"Grande station, 26 à 35 bornes",14,21,0.4,Disponible pour location et retour,2026-09-05T10:54:43Z,2026-09-05T11:04:24Z
+1143,du Séminaire / Olier,29,"Grande station, 26 à 35 bornes",17,12,0.5862068965517241,Disponible pour location et retour,2026-09-05T10:50:01Z,2026-09-05T11:04:24Z
+290,du Séminaire / de la Montagne,39,"Très grande station, 36 bornes ou plus",15,22,0.38461538461538464,Disponible pour location et retour,2026-09-05T10:49:53Z,2026-09-05T11:04:24Z
+613,du Tricentenaire / Prince-Albert,15,"Petite station, 15 bornes ou moins",8,5,0.5333333333333333,Disponible pour location et retour,2026-09-05T06:51:30Z,2026-09-05T11:04:24Z
+736,Édouard-Montpetit / Victoria,19,"Station moyenne, 16 à 25 bornes",14,4,0.7368421052631579,Disponible pour location et retour,2026-09-05T10:46:04Z,2026-09-05T11:04:24Z
+948,Édouard-Montpetit / de Stirling,31,"Grande station, 26 à 35 bornes",11,19,0.3548387096774194,Disponible pour location et retour,2026-09-05T10:54:02Z,2026-09-05T11:04:24Z
+999,Élodie-Boucher / Samson,21,"Station moyenne, 16 à 25 bornes",9,9,0.42857142857142855,Disponible pour location et retour,2026-09-05T10:38:18Z,2026-09-05T11:04:24Z
+141,Émile-Duployé / Rachel,40,"Très grande station, 36 bornes ou plus",26,12,0.65,Disponible pour location et retour,2026-09-05T10:48:57Z,2026-09-05T11:04:24Z
+148,Émile-Duployé / Sherbrooke,27,"Grande station, 26 à 35 bornes",21,3,0.7777777777777778,Disponible pour location et retour,2026-09-05T11:03:50Z,2026-09-05T11:04:24Z
+701,Émile-Journault / Christophe-Colomb,23,"Station moyenne, 16 à 25 bornes",11,11,0.4782608695652174,Disponible pour location et retour,2026-09-05T10:56:46Z,2026-09-05T11:04:24Z

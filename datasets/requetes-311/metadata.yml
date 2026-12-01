@@ -1,6 +1,10 @@
 id: "requetes-311"
 title: "Demandes de services citoyennes 311 à Montréal"
 short_title: "Requêtes 311"
+catalogue_feature_types:
+  Numériques: delai_statut_jours
+  Catégorielles: nature
+  Dates: date_creation
 theme: "Services municipaux"
 source_name: "Données Québec / Ville de Montréal"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/vmtl-requete-311"

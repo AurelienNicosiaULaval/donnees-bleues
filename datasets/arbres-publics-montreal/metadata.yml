@@ -1,6 +1,9 @@
 id: "arbres-publics-montreal"
 title: "Arbres publics sur le territoire de Montréal"
 short_title: "Arbres publics"
+catalogue_feature_types:
+  Numériques: dhp
+  Catégorielles: essence_fr
 theme: "Foresterie urbaine"
 source_name: "Données Québec / Ville de Montréal"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/vmtl-arbres"
@@ -136,3 +139,4 @@ observation_period: Inventaire de la trousse préparée en septembre 2026; dates
 
 source_authors:
 - Ville de Montréal
+catalogue_subjects: [Environnement et climat, Territoire et services publics]

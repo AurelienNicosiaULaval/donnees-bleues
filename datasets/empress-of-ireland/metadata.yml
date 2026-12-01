@@ -5,6 +5,9 @@ download_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/empress-of
 download_label: Télécharger les 24 cellules de passagers (CSV)
 preview_note: Les 24 cellules du tableau et cinq de ses sept variables. Une ligne représente un groupe classe ×
   sexe × âge × survie; additionner frequency pour compter les 1 057 passagers.
+catalogue_feature_types:
+  Numériques: frequency
+  Catégorielles: sex
 theme: Histoire maritime et données catégorielles
 source_name: Commission canadienne d’enquête (1914); transcription et activité par Aurélien Nicosia
 source_url: https://github.com/AurelienNicosiaULaval/empress-of-ireland-data/releases/tag/v1.0.0
@@ -167,3 +170,5 @@ data_version: 1.0.0
 table_overview:
   Passagers: "Naufrage du 29 mai 1914 sur le Saint-Laurent. 24 cellules de fréquences et 7 variables représentent 1 057 passagers, dont 217 survivants."
   Autres tables: "12 groupes décrivent ces mêmes passagers; 6 groupes décrivent séparément 420 membres d’équipage, dont 248 survivants. Une quatrième table compare les sources historiques."
+original_data_url: https://archive.org/details/1915v50i16p21b_1120
+readme_url: https://github.com/AurelienNicosiaULaval/empress-of-ireland-data/blob/v1.0.0/README.md

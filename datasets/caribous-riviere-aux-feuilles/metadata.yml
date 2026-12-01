@@ -4,6 +4,10 @@ short_title: Déplacements de caribous
 summary: "Positions GPS et segments sélectionnés autour de grands plans d'eau du nord du Québec : traversées sur glace, à la nage et contournements. Carte interactive et fichiers documentés."
 observation_period: "Du 20 avril 2007 au 19 mai 2014"
 source_authors: [Mathieu Leblond, Martin-Hugues St-Laurent, Steeve D. Côté]
+catalogue_feature_types:
+  Numériques: latitude
+  Catégorielles: type_deplacement
+  Dates: date_source
 theme: Environnement et faune
 source_name: "Leblond, St-Laurent et Côté; dépôt Dryad et copie publique Zenodo"
 source_url: https://datadryad.org/dataset/doi:10.5061/dryad.4k275
@@ -69,3 +73,6 @@ publication:
     files: [{"path": "data/processed/caribous-riviere-aux-feuilles/pas_caribous.csv", "columns": ["cle_segment", "segment_source", "id_individu_source", "type_deplacement", "rang_arrivee", "date_heure_depart", "date_heure_arrivee", "longitude_depart", "latitude_depart", "longitude_arrivee", "latitude_arrivee", "duree_h", "distance_ligne_droite_m", "vitesse_pas_m_h", "angle_rotation_abs_deg", "intervalle_sup_13_1h"]}, {"path": "data/processed/caribous-riviere-aux-feuilles/positions_caribous.csv", "columns": ["id_individu_source", "id_annee_source", "id_depuis_idyr", "id_coherent", "segment_source", "cle_segment", "type_deplacement", "latitude", "longitude", "annee_source", "date_source", "heure_source", "date_heure_source", "jour_annee_source", "periode_modis_source", "code_periode_source", "etat_source", "comportement_source", "type_plan_eau_source", "fichier_source", "ligne_excel", "rang_dans_segment", "x_lambert_m", "y_lambert_m"]}, {"path": "data/processed/caribous-riviere-aux-feuilles/segments_caribous.csv", "columns": ["cle_segment", "segment_source", "id_individu_source", "type_deplacement", "id_annees_source", "n_positions", "n_pas", "date_heure_debut", "date_heure_fin", "duree_totale_h", "distance_cumulee_lignes_droites_m", "vitesse_moyenne_des_pas_m_h", "intervalle_min_h", "intervalle_max_h", "contient_intervalle_sup_13_1h"]}]
 date_added: '2026-10-08'
 date_updated: '2026-10-08'
+feature_link:
+  label: Explorer la carte des déplacements
+  href: "#explorer-les-deplacements"

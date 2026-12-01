@@ -1,6 +1,7 @@
 id: "retards-transport-collectif"
 title: "Flux temps réel STM et ponctualité des bus"
 short_title: "Ponctualité STM"
+catalogue_feature_types: {} # Protocole de collecte STM, sans table observée.
 theme: "Mobilité et performance de service"
 source_name: "Société de transport de Montréal / Données Québec"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/vmtl-stm-bus-temps-reel-gtfs-realtime"
@@ -156,3 +157,5 @@ observation_period: Flux temps réel; aucune série historique fournie
 
 source_authors:
 - Société de transport de Montréal
+catalogue_reference:
+  label: "Flux temps réel. La trousse décrit le protocole de collecte et ne contient aucun historique de retards."

@@ -30,6 +30,8 @@ render_activity_resources()
 
 ## Contexte
 
+Les données vérifiées le 1er décembre 2026 couvrent 190 mois, de janvier 2011 à octobre 2026.
+
 Cette activité utilise la fiche [Emploi régional au Québec](fiche.qmd). Unité : Un indicateur mensuel pour un territoire, avec son unité et son indicateur de qualité.
 
 Source : [Institut de la statistique du Québec / Statistique Canada, Enquête sur la population active](https://statistique.quebec.ca/fr/document/population-active-emploi-et-chomage-regions-administratives-rmr-et-quebec). Les dates de préparation, les fichiers et les conditions de réutilisation sont indiqués dans la trousse.

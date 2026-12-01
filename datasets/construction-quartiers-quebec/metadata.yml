@@ -1,6 +1,9 @@
 id: construction-quartiers-quebec
 title: "Construction, bâtiments et quartiers à la Ville de Québec"
 short_title: "Construction et quartiers"
+catalogue_feature_types:
+  Numériques: nombre_permis
+  Catégorielles: nom_quartier
 theme: "Aménagement du territoire"
 source_name: "Ville de Québec, Données Québec"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/permis-delivres-ville-de-quebec"

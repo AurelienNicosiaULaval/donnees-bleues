@@ -28,7 +28,7 @@ Deux proportions peuvent différer dans un fichier. Un test ajoute une autre que
 
 ## Commencer par le dénominateur
 
-Le CSV SAAQ de 2022 comprend 82 168 rapports en semaine, dont 16 740 accidents avec victimes, et 26 018 rapports de fin de semaine, dont 5 758 avec victimes. Cela donne 20,37 % et 22,13 %, soit un écart de 1,76 point de pourcentage, calculé avant l’arrondi.
+En 2022, le [fichier des rapports d’accident de la SAAQ](../datasets/rapports-accident/fiche.qmd) comprend 82 168 rapports en semaine, dont 16 740 accidents avec victimes, et 26 018 rapports de fin de semaine, dont 5 758 avec victimes. Cela donne 20,37 % et 22,13 %, soit un écart de 1,76 point de pourcentage, calculé avant l’arrondi.
 
 Ces nombres décrivent les accidents rapportés. Ils ne donnent pas la fréquence des accidents parmi les trajets, puisque leur nombre n’est pas observé. Une proportion avec victimes parmi les accidents et un risque d’avoir un accident par trajet ont des dénominateurs différents. [SAAQ, ressource 2022 et documentation](https://www.donneesquebec.ca/recherche/dataset/rapports-d-accident), acquises le 3 octobre 2026; [méthode de l’adaptation](../datasets/rapports-accident/METHODE.md).
 

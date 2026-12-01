@@ -2,6 +2,9 @@
 title: "Construction, bâtiments et quartiers à la Ville de Québec"
 embed-resources: true
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Sources
 
@@ -45,25 +52,6 @@ Dans `batiments_quebec.csv`, une ligne représente une empreinte de bâtiment pu
 Dans `quartiers_quebec.csv`, une ligne représente un quartier officiel de la Ville de Québec.
 
 Dans `quebec_construction_quartiers.csv`, une ligne représente un quartier officiel avec des indicateurs agrégés calculés à partir des permis et des bâtiments qui ont pu être appariés spatialement.
-
-## Variables principales
-
-| Variable | Fichier | Description | Origine |
-|---|---|---|---|
-| `numero_permis` | permis | Numéro du permis | Variable officielle, nom nettoyé |
-| `date_delivrance` | permis | Date de délivrance du permis | Variable officielle, convertie en date ISO |
-| `domaine` | permis | Domaine de l'intervention du permis | Variable officielle |
-| `type_permis` | permis | Type de permis émis | Variable officielle |
-| `longitude`, `latitude` | permis | Coordonnées du permis | Variables officielles |
-| `type_batiment` | bâtiments | Type de bâtiment publié | Variable officielle |
-| `geometrie` | bâtiments, quartiers | Géométrie WKT | Variable officielle |
-| `id_quartier`, `nom_quartier` | agrégé | Identifiant et nom du quartier | Variables officielles du fichier quartiers |
-| `nombre_permis` | agrégé | Nombre de permis appariés au quartier | Compte dérivé par jointure spatiale |
-| `nombre_batiments` | agrégé | Nombre de bâtiments appariés au quartier | Compte dérivé par jointure spatiale |
-| `superficie_empreintes_batiments_m2` | agrégé | Somme des superficies des empreintes de bâtiments | Calcul dérivé des géométries officielles |
-| `part_superficie_batie` | agrégé | Part de la superficie du quartier occupée par les empreintes | Ratio dérivé |
-
-Le dictionnaire complet est écrit dans `data/processed/construction-quartiers-quebec/dictionnaire_variables.csv` par le script de préparation.
 
 ## Agrégat par quartier
 
@@ -122,12 +110,6 @@ construction_quartiers |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -140,9 +122,4 @@ render_dataset_minimal_result()
 - Les superficies de bâtiments sont calculées à partir des géométries publiées; elles ne remplacent pas une mesure cadastrale ou architecturale officielle.
 - Les données décrivent des objets et événements administratifs; elles ne permettent pas d'établir des effets causaux sur le développement urbain.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

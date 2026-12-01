@@ -1,5 +1,6 @@
 # Verify the generated artifact, including every internal link and download.
 source('R/utils_site_validation.R')
+source('R/utils_editorial.R')
 validate_rendered_headings('docs')
 root <- normalizePath('docs')
 pages <- list.files(root, pattern = '[.]html$', recursive = TRUE, full.names = TRUE)
@@ -8,6 +9,7 @@ errors <- character()
 search_index <- jsonlite::read_json(file.path(root, 'search.json'))
 indexed_pages <- unique(vapply(search_index, function(entry) sub('[?#].*$', '', entry$href), character(1)))
 relative_pages <- substring(pages, nchar(root) + 2L)
+stopifnot(all(site_page_is_published(c(relative_pages, indexed_pages))))
 if (!all(relative_pages %in% indexed_pages)) errors <- c(errors, 'Certaines pages sont absentes de la recherche générale.')
 for (page in pages) {
   doc <- documents[[page]]
@@ -60,13 +62,149 @@ cat(citation_pages, 'pages : références Données Québec contrôlées.\n')
 # Exact archive and receipt bytes must be the ones that passed the classroom checks.
 for (source in list.files('assets/classroom', pattern = '[.]zip([.]json)?$', full.names = TRUE)) {
   dest <- file.path('docs', source)
+  kit_id <- sub('[.].*$', '', basename(source))
+  if (!site_page_is_published(file.path("datasets", kit_id, "fiche.qmd"))) {
+    stopifnot(!file.exists(dest))
+    next
+  }
   if (!file.exists(dest) || digest::digest(file = source, algo = 'sha256') != digest::digest(file = dest, algo = 'sha256')) {
     errors <- c(errors, paste('Archive rendue différente :', source))
   }
 }
+# Une fiche par jeu. Les étiquettes, les dimensions et les filtres viennent de la même référence.
+source('R/utils_dataset_page.R')
+source('R/utils_dataset_sheet.R')
+metadata <- editorial_dataset_metadata()
+subjects <- yaml::read_yaml('data/metadata/navigation.yml')$subjects
+hub <- documents[[file.path(root, 'catalogue.html')]]
+cards <- xml2::xml_find_all(hub, '//article[@data-catalogue-card]')
+hrefs <- xml2::xml_attr(xml2::xml_find_first(cards, './/h2/a'), 'href')
+filter_names <- xml2::xml_attr(xml2::xml_find_all(hub, '//*[@data-facet]'), 'data-facet')
+stopifnot(identical(filter_names,c("keyword","attribute","theme","rows","columns","feature","added")))
+choices <- xml2::xml_find_all(hub, '//*[@data-facet]//option | //*[@data-facet]//label[input[@type="checkbox"]]')
+choice_labels <- trimws(c(xml2::xml_text(choices), xml2::xml_attr(choices, "value")))
+stopifnot(!any(grepl("^(non déterminé|indéterminé)(e?s?)$", choice_labels, ignore.case = TRUE)))
+for (key in c("rows","columns")) {
+  panel <- xml2::xml_find_first(hub, paste0('//*[@data-range="',key,'"]'))
+  stops <- as.numeric(strsplit(xml2::xml_attr(panel,"data-stops"),",",fixed=TRUE)[[1]])
+  sizes <- as.numeric(xml2::xml_attr(cards,paste0("data-",key,"-count")))
+  stopifnot(identical(stops,sort(unique(c(0,sizes)),na.last=NA)),
+    identical(xml2::xml_attr(xml2::xml_find_all(panel,'.//input[@type="range"]'),"data-thumb"),c("min","max")))
+}
+type_choices <- xml2::xml_attr(xml2::xml_find_all(hub,'//*[@data-facet="feature" and @open]//input[@data-feature-type and @type="checkbox"]'),"value")
+feature_group <- xml2::xml_find_first(hub,'//*[@data-facet="feature"]')
+stopifnot(identical(type_choices, c("Numériques","Catégorielles","Dates")),
+  identical(trimws(xml2::xml_text(xml2::xml_find_first(feature_group,'./summary'))), "Variables présentes dans le jeu de données"),
+  identical(trimws(xml2::xml_text(xml2::xml_find_all(feature_group,'.//label'))),c("Numériques","Catégoriques","Dates et temps")),
+  length(xml2::xml_find_all(feature_group,'.//select|.//input[@type="radio"]')) == 0L)
+suggestions <- function(field) xml2::xml_attr(xml2::xml_find_all(hub,
+  paste0('//datalist[@id="donnees-',field,'-suggestions"]/option')), 'value')
+keyword_choices <- suggestions("keyword")
+variable_choices <- suggestions("attribute")
+if (anyDuplicated(hrefs) || length(hrefs) != length(metadata)) stop('Nombre ou unicité des fiches du catalogue.')
+for (m in metadata) {
+  href <- paste0('datasets/', m$id, '/fiche.html')
+  card <- cards[match(href, hrefs)]
+  doc <- documents[[file.path(root,href)]]
+  stopifnot(!length(xml2::xml_find_all(doc,
+    '//main//details[starts-with(normalize-space(summary),"Fichiers de la trousse") or normalize-space(summary)="Sélection de l’aperçu"]')))
+  if (m$id == "tarifs-douaniers-quebec") {
+    stopifnot(!length(xml2::xml_find_all(doc, '//main//details[@id="documentation"]')))
+  }
+  ctx <- list(root = '.', dataset_dir = file.path('datasets',m$id), relative_root = '../..')
+  receipt <- dataset_kit_receipt(m,ctx)
+  table <- dataset_primary_kit_table(m,receipt)
+  entry <- dataset_index_entry(m,receipt,subjects)
+  tags <- xml2::xml_text(xml2::xml_find_all(doc, '//a[@class="dataset-topic"]'))
+  nums <- xml2::xml_text(xml2::xml_find_all(doc, '//dl[@class="dataset-key-numbers"]/div[position() < 3]/dd'))
+  if (nzchar(dataset_squish(m$dictionary_preview_file, ""))) {
+    dict <- xml2::xml_find_first(doc, '//section[@class="sheet-preview"]//button[@aria-controls="dictionnaire-variables"]')
+    dialog <- xml2::xml_find_first(doc, '//dialog[@id="dictionnaire-variables"]')
+    stopifnot(identical(xml2::xml_find_chr(dict, "normalize-space(.)"), paste("Dictionnaire des", entry$columns, "variables")),
+      identical(xml2::xml_text(xml2::xml_find_all(dialog, ".//summary//code")), unname(names(m$sheet$column_labels) %||% unlist(table$columns) %||% unlist(m$variables_principales))),
+      length(xml2::xml_find_all(dialog, ".//details/summary")) == entry$columns)
+    if (length(m$dictionary_page_url)) stopifnot(
+      identical(xml2::xml_attr(xml2::xml_find_first(dialog, ".//a"), "href"), m$dictionary_page_url))
+  } else if (nzchar(dataset_squish(m$dictionary_page_url, ""))) {
+    dict <- xml2::xml_find_first(doc, '//*[@id="apercu-interactif"]/*[@class="sheet-preview-title"]/a[@class="sheet-dictionary"]')
+    stopifnot(identical(xml2::xml_attr(dict, "href"), m$dictionary_page_url),
+      identical(xml2::xml_find_chr(dict, "normalize-space(.)"), paste("Dictionnaire des", entry$columns, "variables")))
+  } else {
+    opener <- xml2::xml_find_first(doc, '//section[@class="sheet-preview"]//button[@aria-controls="dictionnaire-variables"]')
+    dict <- xml2::xml_find_first(doc, '//dialog[@id="dictionnaire-variables"]//*[@class="sheet-variable-guide"]')
+    stopifnot(!inherits(opener, "xml_missing"), nzchar(xml2::xml_text(dict)))
+  }
+  stopifnot(length(xml2::xml_find_all(doc, '//section[contains(@class,"dataset-sheet")]')) == 1L,
+    identical(xml2::xml_attr(xml2::xml_find_first(doc, '//div[@class="sheet-actions"]/a[contains(.,"README")]'), 'href'),
+              dataset_sheet_readme(m, ctx)))
+  if (length(table) && !length(m$sheet$public_csv)) {
+    csv <- file.path("assets","tables",m$id,basename(table$path))
+    stopifnot(identical(xml2::xml_attr(xml2::xml_find_first(doc, '//a[@class="sheet-primary"]'), "href"),
+                        paste0("../../",csv)),
+      identical(digest::digest(file=file.path(root,csv),algo="sha256"),table$sha256))
+  }
+  if (isTRUE(m$publication$preview)) {
+    preview <- dataset_sheet_preview(m, ctx, table, receipt)
+    widget <- xml2::xml_find_first(doc,'//*[@id="apercu-interactif"]//script[@data-for="table-apercu"]')
+    stopifnot(!inherits(widget,"xml_missing"))
+    model <- jsonlite::fromJSON(xml2::xml_text(widget), simplifyVector=FALSE)$x
+    headers <- xml2::read_html(model$container)
+    stopifnot(identical(xml2::xml_text(xml2::xml_find_all(headers,"//th/span")),unname(preview$labels)),
+      length(model$data) == ncol(preview$data), all(lengths(model$data) == nrow(preview$data)))
+  }
+  facets <- c(theme = paste(entry$subjects,collapse='||'), added = entry$month)
+  stopifnot(identical(xml2::xml_attr(card,'data-feature'),paste(entry$feature,collapse='||')), all(entry$feature %in% type_choices))
+  for (name in names(facets)) {
+    values <- xml2::xml_attr(xml2::xml_find_all(hub, paste0('//select[@data-filter="',name,'"]/option')), 'value')
+    stopifnot(identical(xml2::xml_attr(card,paste0('data-',name)),unname(facets[name])),
+              all(strsplit(facets[[name]],'||',fixed=TRUE)[[1]] %in% values))
+  }
+  has_import <- length(xml2::xml_find_all(doc, '//section[h2[normalize-space(.)="Importer les données"]]//details[summary="Python"]')) > 0L
+  for (field in c("rows","columns")) {
+    value <- entry[[field]]
+    expected <- if (is.na(value)) "" else as.character(value)
+    stopifnot(identical(xml2::xml_attr(card,paste0("data-",field,"-count")), expected))
+  }
+  stopifnot(length(entry$attribute)>0L, length(entry$keyword)>0L,
+    all(entry$attribute %in% variable_choices), all(entry$keyword %in% keyword_choices),
+    identical(xml2::xml_attr(card,"data-attribute"),paste(entry$attribute,collapse="||")),
+    identical(xml2::xml_attr(card,"data-keyword"),paste(entry$keyword,collapse="||")),
+    identical(has_import, dataset_has_python_import(m, dataset_kit_receipt(m,list(root=".")))),
+    identical(tags,entry$subjects), identical(nums,c(dataset_number(entry$rows),dataset_number(entry$columns))),
+    xml2::xml_attr(xml2::xml_find_first(doc,'//dl[@class="dataset-key-numbers"]//time'),'datetime') == m$date_added,
+    !inherits(dict,'xml_missing'), nzchar(trimws(xml2::xml_text(dict))),
+    length(xml2::xml_find_all(doc,'//*[@id="apercu-interactif"]')) == as.integer(isTRUE(m$publication$preview)),
+    length(xml2::xml_find_all(doc,'//*[@id="limites-essentielles"]')) == 1L)
+}
+cat(length(metadata), 'fiches : catégories, filtres, dimensions, variables et aperçus concordants.\n')
+
 # Check the rendered identity on every canonical resource page.
 source('R/utils_resources.R')
-for (item in resource_catalogue()) {
+resources <- resource_catalogue()
+activities <- pedagogical_activities(resources)
+activity_hub <- documents[[file.path(root, 'activites.html')]]
+cards <- xml2::xml_find_all(activity_hub, '//article[@data-catalogue-card]')
+targets <- xml2::xml_attr(xml2::xml_find_first(cards, './/h2/a'), 'href')
+levels <- xml2::xml_attr(xml2::xml_find_all(activity_hub, '//select[@data-filter="level"]/option'), 'value')
+stopifnot(!anyDuplicated(targets), setequal(targets, vapply(activities, '[[', '', 'url')),
+          identical(levels[nzchar(levels)], names(school_levels)))
+site_url <- 'https://donneesbleues.ca/'
+page_links <- function(path, xpath) {
+  hrefs <- xml2::xml_attr(xml2::xml_find_all(documents[[file.path(root, path)]], xpath), 'href')
+  sub('[?#].*$', '', xml2::url_absolute(hrefs, paste0(site_url, path)))
+}
+for (item in activities) {
+  card <- cards[match(item$url, targets)]
+  stopifnot(identical(xml2::xml_attr(card, 'data-type'), item$activity_path),
+    identical(xml2::xml_attr(card, 'data-level'), paste(item$school_levels, collapse = '||')))
+  for (id in item$related_datasets) {
+    sheet <- file.path('datasets', id, 'fiche.html')
+    if (!paste0(site_url, sheet) %in% page_links(item$url, '//main//a[@href]') ||
+        !paste0(site_url, item$url) %in% page_links(sheet, '//*[@id="activites-pedagogiques"]//a[@href]'))
+      errors <- c(errors, paste('Lien manquant entre', item$url, 'et', sheet))
+  }
+}
+for (item in resources) {
   page <- file.path(root, item$url)
   doc <- documents[[page]]
   identity <- xml2::xml_find_all(doc, paste0('//*[@data-resource-type="', item$type, '"]'))

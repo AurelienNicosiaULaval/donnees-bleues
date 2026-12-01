@@ -1,17 +1,20 @@
 id: cohortes-diplomation
 title: "Cohortes de diplomation"
 short_title: "Diplomation"
+catalogue_feature_types:
+  Numériques: ecart_points_pourcentage
+  Catégorielles: cohorte_entree_secondaire
 theme: "Éducation"
 source_name: "Institut de la statistique du Québec"
 source_url: "https://statistique.quebec.ca/fr/produit/publication/indicateurs-progres-ecart-diplomation"
 source_data_url: "https://statistique.quebec.ca/api/fr/produit/graphique/ecart-diplomation-selon-milieu-socio-economique/export"
 license: "Reproduction de l'information du site de l'Institut de la statistique du Québec interdite sauf permission écrite."
-access_date: "2026-06-20"
+access_date: "2026-12-01"
 geography: "Québec"
 unit: "Année scolaire de fin de suivi d'une cohorte, avec taux par décile IMSE"
 data_type: "Tableau agrégé, indicateur, temporel"
 format: "XLSX téléchargeable depuis l'export du graphique ISQ"
-n_rows: "13 années scolaires de fin de suivi dans la table préparée; 30 lignes dans l'export XLSX incluant titres, notes et source"
+n_rows: "14 années scolaires de fin de suivi dans la table préparée; 30 lignes dans l'export XLSX incluant titres, notes et source"
 n_cols: "5 colonnes dans la table préparée; 4 colonnes de données dans l'export XLSX"
 update_frequency: "Annuelle"
 level: Introduction
@@ -21,7 +24,7 @@ processed_file: "data/processed/cohortes-diplomation/ecart_diplomation_imse.csv"
 embed_processed_preview: false
 organisme: "Institut de la statistique du Québec"
 territoire: "Québec"
-taille_approximative: "13 observations annuelles préparées à partir de l'export XLSX"
+taille_approximative: "14 observations annuelles préparées à partir de l'export XLSX"
 niveau_pedagogique_recommande: "Introduction"
 variables_principales:
   - annee_scolaire_fin_suivi
@@ -72,7 +75,7 @@ zero_waste:
 contributor_name: "Aurélien Nicosia"
 contributor_role: "Révision pédagogique et statistique"
 status: "source officielle vérifiée; export XLSX préparé localement"
-notes: "Page ISQ, droits de reproduction et export XLSX consultés le 2026-06-20. La table préparée couvre 2011-2012 à 2023-2024 et l'écart entre les déciles IMSE 1 et 10; elle ne contient pas les découpages par sexe, réseau ou région."
+notes: "Export XLSX de l’ISQ consulté le 2026-12-01. La table préparée couvre 2011-2012 à 2024-2025 et l'écart entre les déciles IMSE 1 et 10; elle ne contient pas les découpages par sexe, réseau ou région."
 
 publication:
   preview: false
@@ -85,12 +88,16 @@ publication:
       ses conditions.
     files: []
 date_added: "2026-06-18"
-date_updated: "2026-09-13"
+date_updated: "2026-12-01"
 
 summary: Taux de diplomation et de qualification après sept ans, comparés entre les déciles 1 et 10 de l’indice
   de milieu socioéconomique (IMSE).
 
-observation_period: Années de fin de suivi 2011-2012 à 2023-2024
+observation_period: Années de fin de suivi 2011-2012 à 2024-2025
 
 source_authors:
 - Institut de la statistique du Québec
+catalogue_reference:
+  rows: 14
+  columns: 5
+  label: "Années de fin de suivi de 2011-2012 à 2024-2025."

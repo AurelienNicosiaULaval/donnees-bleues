@@ -17,6 +17,9 @@ source_authors:
 - Centre communautaire Saint-Pierre
 - Ville de Drummondville
 - Municipalité de Tingwick
+catalogue_feature_types:
+  Numériques: montant_min
+  Catégorielles: composante
 theme: Loisirs et accès aux services
 source_name: Pages municipales et de gestionnaires; compilation par Données bleues
 source_url: https://github.com/AurelienNicosiaULaval/donnees-bleues/tree/main/datasets/camps-de-jour-quebec
@@ -252,3 +255,4 @@ preview_note: Les 108 lignes du fichier sont affichées avec neuf colonnes. Le g
   compte les lignes par unité et ne mesure ni le nombre de camps ni un prix moyen.
 date_added: '2026-10-05'
 date_updated: '2026-10-05'
+original_data_url: downloads/20261005T182735Z/sources.csv

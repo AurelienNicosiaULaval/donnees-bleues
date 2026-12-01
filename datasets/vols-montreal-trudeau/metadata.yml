@@ -1,6 +1,10 @@
 id: vols-montreal-trudeau
 title: "Trajectoires aériennes observées à Montréal-Trudeau (YUL)"
 short_title: "Vols observés à YUL"
+catalogue_feature_types:
+  Numériques: duree_observee_min
+  Catégorielles: sens
+  Dates: date_yul
 theme: "Transport aérien"
 summary: "491 786 trajectoires attribuées à Montréal-Trudeau entre janvier 2024 et juin 2026, avec un calendrier quotidien et des liaisons identifiées. Les observations ADS-B ne sont pas un décompte officiel des vols."
 observation_period: "Du 1er janvier 2024 au 30 juin 2026 inclus, en heure de Montréal"
@@ -18,9 +22,12 @@ data_type: "Trajectoires observées et séries quotidiennes dérivées"
 format: "RDS complet (48 colonnes) et trousse CSV à 11 colonnes, plus deux tables de synthèse"
 n_rows: "491 786 trajectoires; 912 jours du calendrier; 1 460 liaisons identifiées"
 n_cols: "48 colonnes dans l'archive complète; 11 dans le CSV de classe"
-processed_file: "data/processed/vols-montreal-trudeau/trafic_quotidien_yul.csv"
-preview_caption: "Aperçu de 120 jours du calendrier quotidien. Le téléchargement complet en haut de la fiche contient 491 786 trajectoires, pas seulement ces journées."
-preview_note: "L'aperçu sélectionne 120 jours espacés parmi les 912 jours du calendrier; il montre des comptes d'événements de départ et d'arrivée observés. Le fichier RDS complet contient les trajectoires retenues et deux tables de synthèse."
+processed_file: "data/processed/vols-montreal-trudeau/vols_yul.csv"
+preview_caption: "Aperçu de 1 000 trajectoires sur 491 786. Le CSV téléchargeable contient toutes les trajectoires."
+preview_note: "Sélection de lignes régulièrement espacées dans le CSV de classe, dans son ordre d’origine."
+sheet:
+  preview_unit: trajectoires
+  preview_context: Recherche et tri dans l’extrait
 update_frequency: "Instantané fixe préparé le 23 septembre 2026; aucune mise à jour quotidienne"
 level: "Introduction à intermédiaire"
 level_ids:
@@ -73,16 +80,26 @@ essential_limits:
   - "Cette fiche publique ne distribue pas les colonnes météo ECCC; la licence ODbL des trajectoires reste applicable."
 publication:
   preview: true
-  reason: "Les trajectoires MrAirspace sont sous ODbL; publication d'un aperçu quotidien et d'une trousse de trois tables sans météo, avec attribution et limites."
-  reviewed_on: "2026-09-23"
+  reason: "Les trajectoires MrAirspace sont sous ODbL; publication d'un extrait des trajectoires et d'une trousse de trois tables sans météo, avec attribution et limites."
+  reviewed_on: "2026-12-01"
   license_url: "https://github.com/MrAirspace/aircraft-flight-schedules/blob/main/LICENSE-ODbL.txt"
+  preview_max_rows: 1000
   preview_columns:
-    - date_locale
-    - n_departs_observes
-    - n_arrivees_observees
-    - n_evenements_observes
+    - source_period
+    - date_yul
+    - heure_yul_utc
+    - sens
+    - origine_icao
+    - destination_icao
+    - compagnie_icao
+    - type_appareil
+    - duree_observee_min
+    - n_origine_candidats
+    - n_destination_candidats
   classroom:
     mode: frozen
+    primary_file: data/processed/vols-montreal-trudeau/vols_yul.csv
+    primary_label: trajectoires de la trousse
     reason: "Toutes les trajectoires retenues avec 11 variables sélectionnées et deux tables de synthèse; aucune météo ni donnée de tiers ajoutée."
     notices:
       - datasets/vols-montreal-trudeau/DATA-LICENSE.md
@@ -116,12 +133,10 @@ publication:
           - premiere_date
           - derniere_date
 chart:
-  type: scatter
-  x_variable: date_locale
-  x_kind: date
-  y_variable: n_evenements_observes
-  x_label: "Jour à Montréal"
-  y_label: "Événements observés dans l'archive"
-  title: "Trajectoires observées à YUL au fil du temps"
+  type: count
+  x_variable: sens
+  x_label: Trajectoires dans l’aperçu (nombre)
+  y_label: Sens observé à Montréal-Trudeau
+  title: Départs, arrivées et trajets locaux dans l’extrait de 1 000 trajectoires
 date_added: "2026-09-23"
-date_updated: "2026-09-23"
+date_updated: "2026-12-01"

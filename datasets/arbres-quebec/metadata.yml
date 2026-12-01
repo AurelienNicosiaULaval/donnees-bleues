@@ -4,11 +4,57 @@ short_title: Arbres du Québec
 download_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/arbres_quebec/v1.0.0/data_clean/arbres_quebec_small.csv
 download_label: 'Télécharger les 200 arbres (CSV)'
 preview_note: 'Aperçu de 120 arbres et de huit variables du jeu pédagogique dérivé, version 1.0.0. Le téléchargement complet contient 200 arbres et 21 variables.'
+catalogue_feature_types:
+  Numériques: diameter_cm
+  Catégorielles: species_fr
 theme: Foresterie québécoise
 source_name: 'MRNF / PET5 ; sélection pédagogique par Aurélien Nicosia ; taxonomie VASCAN'
 source_url: https://github.com/AurelienNicosiaULaval/arbres_quebec/releases/tag/v1.0.0
+readme_url: https://github.com/AurelienNicosiaULaval/arbres_quebec/blob/v1.0.0/README.md
 source_csv_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/arbres_quebec/v1.0.0/data_clean/arbres_quebec_small.csv
 source_dictionary_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/arbres_quebec/v1.0.0/data_clean/arbres_quebec_small_dictionary.csv
+dictionary_page_url: https://github.com/AurelienNicosiaULaval/arbres_quebec/blob/v1.0.0/data_clean/arbres_quebec_small_dictionary.csv
+dictionary_preview_file: arbres_quebec_small_dictionary.csv
+sheet:
+  public_csv: applications/ggplot-builder-donnees-bleues/data/arbres_quebec.csv
+  text_columns: [plot_id, tree_id, record_id]
+  column_labels:
+    species_fr: Espèce
+    diameter_cm: Diamètre (cm)
+    height_m: Hauteur (m)
+    age_years: Âge (ans)
+    ecological_region: Région écologique
+    survey_year: Année du relevé
+    species: Espèce du jeu pédagogique
+    species_code: Code d’essence
+    species_latin: Nom scientifique
+    genus: Genre
+    family: Famille
+    basal_area_m2: Surface terrière (m²)
+    canopy_stratum: Étage de l’arbre
+    plot_id: Identifiant de placette
+    tree_id: Identifiant de l’arbre
+    record_id: Identifiant du relevé
+    data_quality_flag: Indicateurs de qualité
+    observation_quality: Qualité de l’observation
+    small_sampling_seed: Graine de tirage
+    small_n_per_species: Effectif par espèce
+    small_sampling_rule: Règle d’échantillonnage
+  api_import:
+    description: Ces exemples téléchargent l’inventaire du MRNF (environ 479 Mo) et lisent le code d’essence et le diamètre en millimètres de 100 arbres. Pour travailler avec les 200 arbres du jeu pédagogique, utilisez le CSV.
+    examples: {Exemple en R: importer-inventaire.R, Exemple en Python: importer-inventaire.py}
+source_credits:
+  - role: Noms scientifiques
+    reference: Brouillet et coll., VASCAN, version 37.16 (2025)
+    url: https://data.canadensys.net/ipt/resource?r=vascan&v=37.16
+    terms: CC0 1.0
+    terms_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - role: Jeu pédagogique
+    reference: Aurélien Nicosia, Arbres du Québec, version 1.0.0 (2026)
+    url: https://github.com/AurelienNicosiaULaval/arbres_quebec/releases/tag/v1.0.0
+    note: Sélection de 200 arbres à partir de l’extraction du 25 juin 2026.
+    terms: Données adaptées sous CC BY 4.0. Code et activité sous MIT.
+    terms_url: https://github.com/AurelienNicosiaULaval/arbres_quebec/blob/v1.0.0/DATA_LICENSES.md
 license: 'Données MRNF et adaptations : CC BY 4.0 ; taxonomie VASCAN : CC0 1.0 ; code et activité source : MIT'
 access_date: '2026-09-05'
 geography: Québec
@@ -107,3 +153,4 @@ source_authors:
 - VASCAN
 
 data_version: 1.0.0
+original_data_url: https://www.donneesquebec.ca/recherche/dataset/placettes-echantillons-temporaires-du-cinquieme-inventaire

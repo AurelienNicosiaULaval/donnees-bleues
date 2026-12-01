@@ -2,6 +2,9 @@
 title: "Interventions des pompiers de Montréal"
 embed-resources: true
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Source
 
@@ -33,21 +40,6 @@ render_dataset_detail_header()
 ## Ce que représente une ligne
 
 Une ligne représente une intervention réalisée par le Service de sécurité incendie de Montréal. Selon la description officielle, les données proviennent du système de répartition assisté par Poste de travail, un sous-système opérationnel utilisé pour la gestion en temps réel, la répartition des véhicules et le suivi des interventions.
-
-## Variables principales
-
-| Variable source | Rôle pédagogique | Remarque |
-|---|---|---|
-| `CREATION_DATE_TIME` | Date et heure de l'événement | Base pour les analyses par heure, jour, mois et saison |
-| `DESCRIPTION_GROUPE` | Groupe d'intervention | Regroupe les types d'interventions en grandes catégories |
-| `INCIDENT_TYPE_DESC` | Type d'incident | Niveau plus détaillé que `DESCRIPTION_GROUPE` |
-| `CASERNE` | Caserne responsable du territoire | Variable opérationnelle et territoriale |
-| `NOM_VILLE` | Ville où l'événement est survenu | Utile pour distinguer Montréal et les villes liées à l'agglomération |
-| `NOM_ARROND` | Arrondissement | Base pour les comparaisons territoriales |
-| `DIVISION` | Division du SIM | Découpage opérationnel |
-| `LATITUDE` | Latitude approximative | Position obfusquée, à utiliser avec prudence |
-| `LONGITUDE` | Longitude approximative | Position obfusquée, à utiliser avec prudence |
-| `NOMBRE_UNITES` | Nombre de véhicules déployés | Variable quantitative discrète, utile pour un indicateur de mobilisation |
 
 ## Taille et structure
 
@@ -102,12 +94,6 @@ ggplot(
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -118,9 +104,4 @@ render_dataset_minimal_result()
 - Les données peuvent être révisées et sont regroupées par année calendaire.
 - Les comparaisons entre arrondissements devraient tenir compte de la population, de la superficie, de l'activité urbaine et d'autres facteurs de contexte.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

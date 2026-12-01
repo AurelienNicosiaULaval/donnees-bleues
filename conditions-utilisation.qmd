@@ -1,0 +1,44 @@
+---
+title: "Conditions d’utilisation"
+toc: false
+body-classes: hub-page
+embed-resources: true
+description: "Licences, attribution des ressources et citation des versions de Données bleues."
+---
+
+# Conditions d’utilisation
+
+## Réutiliser une ressource {#licences-et-réutilisation}
+
+**Jeux de données.** Dans chaque fiche, ouvrez **Sources et licences** pour retrouver le producteur, la référence et les conditions applicables aux données. Si vous utilisez un extrait préparé pour la classe, indiquez aussi la version de cet extrait.
+
+**Textes, fiches et activités.** Sauf indication particulière, vous pouvez partager et adapter les contenus originaux de Données bleues, y compris à des fins commerciales. Nommez les auteurs, donnez le lien vers la ressource et sa licence, puis indiquez les modifications que vous avez apportées. [Licence CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)
+
+Les trois lectures d’Anne-Sophie Charest sont sous licence [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr). Leur partage et leur adaptation sont réservés aux usages non commerciaux, avec attribution. Les articles de presse cités conservent leurs propres conditions.
+
+- [Qui chante juste ?](resources/collecte-chant.qmd)
+- [Une seule marge d’erreur pour plusieurs proportions ?](resources/marge-erreur.qmd)
+- [La crème glacée au déjeuner rend-elle plus intelligent ?](resources/creme-glacee.qmd)
+
+**Code et images.** Le code original est distribué sous licence MIT. Conservez sa notice lorsque vous le redistribuez. Les crédits et les conditions des images figurent sur une page distincte. [Licence du code](LICENSE) · [Crédits des images](credits-images.qmd)
+
+## Citer la version utilisée {#version-et-citation}
+
+**Pour un jeu de données**, reprenez la référence du producteur. Pour une source de Données Québec, la rubrique **Sources et licences** reproduit la citation du portail avec sa date de consultation. Si vous avez analysé une version pédagogique, ajoutez sa référence. Voici celle de l’extrait sur les arbres.
+
+> Nicosia, A. (2026). *Arbres du Québec* (version 1.0.0) [jeu de données pédagogique]. [Version archivée](https://github.com/AurelienNicosiaULaval/arbres_quebec/releases/tag/v1.0.0)
+
+[Voir les références des données d’origine dans la fiche Arbres du Québec](datasets/arbres-quebec/fiche.qmd#sources-et-contributions)
+
+**Pour citer le site**, utilisez la référence de la version consultée. Voici celle de cette édition.
+
+```{r}
+#| include: false
+edition <- yaml::read_yaml("CITATION.cff")
+```
+
+> Nicosia, A. (`r substr(edition[["date-released"]], 1, 4)`). *Données bleues* (version `r edition$version`). <https://donneesbleues.ca/>
+
+[Fichier de citation](CITATION.cff) · [Versions du site sur GitHub](https://github.com/AurelienNicosiaULaval/donnees-bleues/releases)
+
+[Proposer une ressource](contribuer.qmd)

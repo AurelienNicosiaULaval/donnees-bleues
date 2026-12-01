@@ -1,7 +1,7 @@
 # Tendances de diplomation selon l'IMSE
 # Ouvrir le projet RStudio de l’archive, puis exécuter ce script.
 # Source : https://statistique.quebec.ca/fr/produit/publication/indicateurs-progres-ecart-diplomation
-# Les données de classe sont figées; ce script ne les télécharge pas.
+# Exécuter preparer-donnees.R une fois pour obtenir les données de l’ISQ sur son ordinateur.
 
 library(dplyr)
 library(readr)

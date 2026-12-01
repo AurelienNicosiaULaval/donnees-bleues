@@ -1,6 +1,9 @@
 id: "etablissements-enseignement"
 title: "Localisation des établissements d'enseignement au Québec"
 short_title: "Établissements scolaires"
+catalogue_feature_types:
+  Numériques: latitude
+  Catégorielles: network_category
 theme: "Éducation et territoire"
 source_name: "Données Québec / Ministère de l'Éducation et Ministère de l'Enseignement supérieur"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/localisation-des-etablissements-d-enseignement-du-reseau-scolaire-au-quebec"

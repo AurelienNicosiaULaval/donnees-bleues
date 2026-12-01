@@ -1,6 +1,9 @@
 ---
 title: "Condamnations des établissements alimentaires au Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -51,25 +58,6 @@ render_dataset_detail_header()
 Une ligne de la version pédagogique représente une condamnation publiée dans le jeu `UlavalSSD::listecondamnation`. La ligne décrit un exploitant, un établissement ou une raison sociale, une infraction, un lieu, des dates et un montant d'amende.
 
 L'unité statistique n'est pas un restaurant au sens général. C'est une condamnation publiée. Un même établissement peut apparaître plus d'une fois, et une fréquence élevée dans la table ne donne pas un taux de risque sans connaître le nombre total d'établissements comparables.
-
-## Variables principales
-
-| Variable | Type | Description | Exemple | Point de vigilance |
-|---|---|---|---|---|
-| `Nom_exploitant` | caractère | Nom légal ou administratif de l'exploitant | `EXPLOITANT EXEMPLE` | Donnée publique, mais nominative |
-| `Raison_sociale` | caractère | Nom commercial de l'établissement | `NOM COMMERCIAL` | Peut être absent ou différer du nom légal |
-| `Description_infraction` | caractère | Description textuelle de l'infraction | `LES LIEUX ... DOIVENT ETRE PROPRES` | Texte long, souvent en majuscules et sans accents |
-| `Adresse_lieu_infraction` | caractère | Adresse associée au lieu d'infraction | `123 RUE EXEMPLE MONTREAL` | À utiliser avec prudence dans les cartes et exemples publics |
-| `Type_etablissement` | caractère | Catégorie administrative de l'établissement | `RESTAURANT` | Catégories à nettoyer avant comparaison |
-| `Date_infraction` | date | Date de l'infraction | `2021-11-09` | Ne pas confondre avec la date de jugement |
-| `Date_jugement` | date | Date du jugement | `2023-03-13` | Peut être longtemps après l'infraction |
-| `Date_publication` | date | Date de publication dans le registre | `2023-03-13` | Sert souvent d'axe temporel public |
-| `Amende` | caractère | Montant d'amende tel qu'affiché | `5 000 $` | À convertir avant analyse numérique |
-| `SOC_NOM_ARTCL_INFRC` | caractère | Nature ou regroupement de l'infraction | `INSALUBRITE` | Des valeurs peuvent être manquantes |
-| `amende_num` | numérique | Montant d'amende après préparation locale | `5000` | Variable dérivée, non présente dans la version brute |
-| `ville_montreal` | logique | Détection simple de Montréal dans l'adresse | `TRUE` | Détection approximative par chaîne de caractères |
-| `delai_infraction_jugement_jours` | entier | Délai entre infraction et jugement | `489` | Mesure administrative, pas un délai sanitaire |
-| `delai_jugement_publication_jours` | entier | Délai entre jugement et publication | `0` | Peut varier selon les dossiers |
 
 ## Taille et structure
 
@@ -156,12 +144,6 @@ condamnations |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -172,9 +154,4 @@ render_dataset_minimal_result()
 - Les catégories textuelles peuvent changer entre la version pédagogique et la ressource officielle.
 - Les délais entre infraction, jugement et publication sont administratifs; ils ne mesurent pas directement un risque sanitaire.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

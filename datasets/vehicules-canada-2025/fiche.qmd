@@ -1,6 +1,9 @@
 ---
 title: "Véhicules : consommation au Canada et parc québécois"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 embed-resources: true
 execute:
@@ -14,8 +17,28 @@ body-classes: hub-page resource-page dataset-resource
 #| echo: false
 #| results: asis
 source(if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R")
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Variables et unités à distinguer
+
+| Variables | Sens | Précaution |
+|:--|:--|:--|
+| `engine_size_l`, `cylinders` | Cylindrée en litres et nombre de cylindres | Caractéristiques de la configuration sélectionnée |
+| `vehicle_class_group`, `transmission_type` | Classe et type de transmission décodés | Les classes ne sont pas équilibrées; manuelle et manuelle automatisée sont distinctes |
+| `city_l_per_100km`, `highway_l_per_100km`, `combined_l_per_100km` | Consommations d’essai en L/100 km | Les trois cotes sont liées; aucune ne décrit directement la conduite quotidienne au Québec |
+| `combined_mpg_imperial`, `combined_mpg_us` | Milles par gallon impérial publié et américain dérivé | Gallons différents; le mpg américain est calculé à partir de la cote combinée |
+| `co2_g_per_km`, `co2_rating`, `smog_rating` | Émissions et cotes publiées | CO2 à l’échappement, sans bilan du cycle de vie; les notes sont ordinales |
+| `vehicle_id`, `make`, `model`, `model_year` | Identité et année de la configuration | Conserver l’identifiant comme texte; toutes les années modèles valent 2025 |
+
+Un petit écart est conservé pour le Ford Maverick Hybrid : la cote combinée publiée vaut 6,2 L/100 km, alors que 55 % de 5,6 et 45 % de 6,7 donnent 6,095. L’écart de 0,105 dépasse légèrement la borne de 0,1 liée au simple arrondi des trois cotes au dixième. Sa cause n’est pas établie; aucune valeur n’est corrigée arbitrairement.
+
+
+
 
 ## Fichiers complémentaires et dictionnaires
 
@@ -40,25 +63,6 @@ La ressource RNCan de 2025 figée le 2 juillet 2026 contient 693 configurations.
 
 Le résultat comprend 19 automobiles, 16 VUS, 12 familiales, 9 camionnettes et 8 fourgonnettes. La règle vise la diversité pédagogique; elle ne fournit ni parts de marché ni pondérations du parc. Les véhicules électriques à batterie, hybrides rechargeables, diesel et E85 sont hors de ce petit jeu.
 
-## Variables et unités à distinguer
-
-| Variables | Sens | Précaution |
-|:--|:--|:--|
-| `engine_size_l`, `cylinders` | Cylindrée en litres et nombre de cylindres | Caractéristiques de la configuration sélectionnée |
-| `vehicle_class_group`, `transmission_type` | Classe et type de transmission décodés | Les classes ne sont pas équilibrées; manuelle et manuelle automatisée sont distinctes |
-| `city_l_per_100km`, `highway_l_per_100km`, `combined_l_per_100km` | Consommations d’essai en L/100 km | Les trois cotes sont liées; aucune ne décrit directement la conduite quotidienne au Québec |
-| `combined_mpg_imperial`, `combined_mpg_us` | Milles par gallon impérial publié et américain dérivé | Gallons différents; le mpg américain est calculé à partir de la cote combinée |
-| `co2_g_per_km`, `co2_rating`, `smog_rating` | Émissions et cotes publiées | CO2 à l’échappement, sans bilan du cycle de vie; les notes sont ordinales |
-| `vehicle_id`, `make`, `model`, `model_year` | Identité et année de la configuration | Conserver l’identifiant comme texte; toutes les années modèles valent 2025 |
-
-Un petit écart est conservé pour le Ford Maverick Hybrid : la cote combinée publiée vaut 6,2 L/100 km, alors que 55 % de 5,6 et 45 % de 6,7 donnent 6,095. L’écart de 0,105 dépasse légèrement la borne de 0,1 liée au simple arrondi des trois cotes au dixième. Sa cause n’est pas établie; aucune valeur n’est corrigée arbitrairement.
-
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
-
 ## Portée des analyses
 
 La masse, la puissance et le temps sur un quart de mille ne figurent pas dans ce jeu. La complétude des 19 colonnes résulte de la sélection. Les relations entre caractéristiques des véhicules et consommation sont descriptives; elles ne démontrent pas un effet causal.
@@ -69,8 +73,4 @@ La masse, la puissance et le temps sur un quart de mille ne figurent pas dans ce
 - SAAQ (2023), [Véhicules en circulation](https://www.donneesquebec.ca/recherche/dataset/vehicules-en-circulation), portrait 2022, CC BY 4.0.
 - Aurélien Nicosia (2026), [Véhicules, version 1.0.0](https://github.com/AurelienNicosiaULaval/vehicules-quebec/releases/tag/v1.0.0), sélection, code et activité source sous MIT. Les [attributions et transformations](https://github.com/AurelienNicosiaULaval/vehicules-quebec/blob/v1.0.0/DATA_LICENSES.md) sont aussi reprises dans la trousse adaptée.
 
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

@@ -32,6 +32,8 @@ resource_extra <- function(root = ".") {
 resource_catalogue <- function(root = ".") {
   d <- read_csv(file.path(root, "data/metadata/catalogue.csv"), show_col_types = FALSE)
   a <- read_csv(file.path(root, "data/metadata/catalogue_activites.csv"), show_col_types = FALSE)
+  d <- d[site_page_is_published(d$fiche, root), ]
+  a <- a[site_page_is_published(a$activity_url, root), ]
   dataset_metadata <- lapply(d$id, function(id) read_yaml(file.path(root, "datasets", id, "metadata.yml")))
   result <- lapply(seq_len(nrow(d)), function(i) list(
     id = paste0("donnees-", d$id[i]), type = "donnees", title = d$title[i],
@@ -49,6 +51,10 @@ resource_catalogue <- function(root = ".") {
       authors = d$contributor_name[j], author_label = "Contribution pédagogique",
       date_added = activity_metadata$date_added, date_updated = activity_metadata$date_updated,
       contributor = d$contributor_name[j], courses = activity_metadata$courses,
+      dataset_title = a$dataset_title[i], related_datasets = a$dataset_id[i],
+      context = a$context[i], duration = a$duration[i],
+      expected_output = activity_metadata$expected_output, prerequisites = activity_metadata$prerequisites,
+      pedagogical_status = a$pedagogical_status[i],
       url = sub("[.]qmd$", ".html", a$activity_url[i]))
   }))
   c(result, lapply(resource_extra(root), function(x) {
@@ -57,28 +63,54 @@ resource_catalogue <- function(root = ".") {
   }))
 }
 resource_labels <- c(donnees = "Données", activite = "Activités", document = "Documents", application = "Outils et tutoriels")
+activity_paths <- c(activite = "Analyser sur son ordinateur", application = "Explorer en ligne",
+                    document = "Lire et discuter")
+
+school_levels <- c(secondaire = "Secondaire", cegep = "Cégep", universite = "Université")
+
+pedagogical_activities <- function(catalogue, classifications = read_yaml("data/metadata/navigation.yml")$activities) {
+  items <- Filter(function(x) x$type != "donnees" && !startsWith(x$id, "billet-"), catalogue)
+  lapply(items, function(x) {
+    classification <- classifications[[x$id]]
+    x$activity_path <- classification$path
+    if (is.null(x$activity_path)) x$activity_path <- x$type
+    stopifnot(length(x$activity_path) == 1L, x$activity_path %in% names(activity_paths))
+    x$school_levels <- as.character(unlist(classification$school_levels))
+    stopifnot(all(x$school_levels %in% names(school_levels)))
+    x
+  })
+}
+
+home_resource_counts <- function(catalogue) {
+  paths <- vapply(pedagogical_activities(catalogue), "[[", character(1), "activity_path")
+  c(donnees = sum(vapply(catalogue, function(x) x$type == "donnees", logical(1))),
+    setNames(tabulate(match(paths, names(activity_paths)), nbins = length(activity_paths)), names(activity_paths)))
+}
+
+render_resource_card <- function(x, filterable) {
+  search <- resource_text(c(x$title, x$description, x$themes, x$concepts, x$search_aliases, x$authors, x$contributor, x$courses))
+  themes <- if (filterable) paste(catalogue_group(x$themes, 'subjects'), collapse = '||') else x$themes
+  concepts <- if (filterable) paste(catalogue_group(x$concepts, 'concepts'), collapse = '||') else x$concepts
+  authors <- if (filterable) paste(x$authors, collapse = '||') else x$authors
+  cat('<article class="resource-card"', if (filterable) ' data-catalogue-card' else '',
+    ' data-title="', resource_escape(x$title), '" data-type="', x$type, '" data-theme="',
+    resource_escape(themes), '" data-concept="', resource_escape(concepts), '" data-author="', resource_escape(authors),
+    '" data-course="', resource_escape(x$courses),
+    '" data-date-added="', x$date_added, '" data-date-updated="', x$date_updated,
+    '" data-search="', resource_escape(search), '">', resource_type_badge(x$type),
+    '<h2><a href="', resource_escape(x$url), '">', resource_escape(x$title), '</a></h2>',
+    '<p>', resource_escape(x$description), '</p>',
+    '<p class="resource-card-author">', resource_escape(x$authors), '</p>', sep = '')
+  if (length(x$courses)) cat('<p class="resource-card-courses">Utilisé dans ', resource_escape(editorial_course_label(x$courses)), '.</p>', sep = '')
+  cat('</article>')
+}
+
 render_resource_cards <- function(type = NULL, filterable = FALSE) {
   items <- resource_catalogue()
   if (!is.null(type)) items <- Filter(function(x) x$type %in% type, items)
   cat('<div class="resource-grid" id="resource-results"',
       if (filterable) ' data-catalogue-results' else '', '>')
-  for (x in items) {
-    search <- resource_text(c(x$title, x$description, x$themes, x$concepts, x$search_aliases, x$authors, x$contributor, x$courses))
-    themes <- if (filterable) paste(catalogue_group(x$themes, 'subjects'), collapse = '||') else x$themes
-    concepts <- if (filterable) paste(catalogue_group(x$concepts, 'concepts'), collapse = '||') else x$concepts
-    authors <- if (filterable) paste(x$authors, collapse = '||') else x$authors
-    cat('<article class="resource-card"', if (filterable) ' data-catalogue-card' else '',
-      ' data-title="', resource_escape(x$title), '" data-type="', x$type, '" data-theme="',
-      resource_escape(themes), '" data-concept="', resource_escape(concepts), '" data-author="', resource_escape(authors),
-      '" data-course="', resource_escape(x$courses),
-      '" data-date-added="', x$date_added, '" data-date-updated="', x$date_updated,
-      '" data-search="', resource_escape(search), '">', resource_type_badge(x$type),
-      '<h2><a href="', resource_escape(x$url), '">', resource_escape(x$title), '</a></h2>',
-      '<p>', resource_escape(x$description), '</p>',
-      '<p class="resource-card-author">', resource_escape(x$authors), '</p>', sep = '')
-    if (length(x$courses)) cat('<p class="resource-card-courses">Utilisé dans ', resource_escape(editorial_course_label(x$courses)), '.</p>', sep = '')
-    cat('</article>')
-  }
+  for (x in items) render_resource_card(x, filterable)
   cat('</div>')
 }
 

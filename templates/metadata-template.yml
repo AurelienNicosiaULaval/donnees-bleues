@@ -9,8 +9,26 @@ essential_limits: [] # Limites qui changent le comptage, l’analyse ou la réut
 # data_version: # Renseigner seulement si une version fixe existe.
 # reference_note: # Seulement si la documentation analyse une autre version.
 theme:
+tags: []
+variables_principales: [] # Noms documentés lorsque la table est hébergée ailleurs.
+catalogue_feature_types: {} # Une colonne témoin par type présent dans la table.
+# Exemple : {Numériques: effectif, Catégorielles: region, Dates: date_observation}
 source_name:
 source_url:
+# Fiche compacte pour le CSV de classe redistribuable
+readme_url: # Lien direct vers le README du jeu ou du projet.
+download_url: # URL publique du CSV. Pour un CSV dans un ZIP, utiliser sheet.archive_url.
+# original_data_url: # Si la page du producteur diffère de source_url.
+# dictionary_preview_file: dictionnaire.csv # Fichier du dossier du jeu, une ligne par colonne.
+# dictionary_page_url: # Lien facultatif vers le dictionnaire publié.
+sheet:
+  public_csv: # Chemin du CSV depuis la racine du site. L’inclure dans les ressources Quarto.
+  column_labels: {} # Nom exact de chaque colonne et libellé français, dans l’ordre d’affichage.
+  text_columns: [] # Identifiants et codes à lire comme du texte.
+  # archive_url: # URL de la trousse ZIP de cette version, si le CSV y est distribué.
+  # api_import:
+  #   description: # Préciser la version obtenue chez le producteur.
+  #   examples: {Exemple en R: importer.R, Exemple en Python: importer.py}
 license:
 access_date:
 geography:

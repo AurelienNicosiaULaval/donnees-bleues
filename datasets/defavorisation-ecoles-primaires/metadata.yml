@@ -1,6 +1,9 @@
 id: defavorisation-ecoles-primaires
 title: "Indices de défavorisation des écoles primaires du Québec"
 short_title: "Défavorisation écoles"
+catalogue_feature_types:
+  Numériques: Nbre_Eleves
+  Catégorielles: groupe_imse
 theme: "Éducation et équité"
 source_name: "Données Québec / Ministère de l'Éducation et Ministère de l'Enseignement supérieur"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/indices-de-defavorisation/resource/6c5d4a5d-ba3b-40a6-b570-916f43ab622c"

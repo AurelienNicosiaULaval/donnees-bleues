@@ -4,6 +4,9 @@ short_title: Véhicules 2025
 download_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/vehicules-quebec/v1.0.0/data_clean/vehicules_canada_2025.csv
 download_label: Télécharger les 64 configurations (CSV)
 preview_note: 'Les 64 configurations de la version 1.0.0, avec huit colonnes parmi les 19 du CSV complet. Cet aperçu décrit le marché canadien; la présence des configurations au Québec n’est pas confirmée.'
+catalogue_feature_types:
+  Numériques: engine_size_l
+  Catégorielles: fuel_type
 theme: Transport et consommation énergétique
 source_name: 'Ressources naturelles Canada ; SAAQ ; sélection pédagogique par Aurélien Nicosia'
 source_url: https://github.com/AurelienNicosiaULaval/vehicules-quebec/releases/tag/v1.0.0
@@ -103,3 +106,6 @@ data_version: 1.0.0
 table_overview:
   Configurations RNCan: "Canada, année-modèle 2025. Une ligne par configuration : 64 lignes et 19 variables."
   Parc SAAQ: "Québec, 31 décembre 2022. Une ligne par groupe région-carburant : 152 lignes et 5 variables, pour 5 507 330 véhicules dans le périmètre retenu."
+original_data_url: https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64
+catalogue_subjects: [Transport et mobilité, Environnement et climat]
+readme_url: https://github.com/AurelienNicosiaULaval/vehicules-quebec/blob/v1.0.0/README.md

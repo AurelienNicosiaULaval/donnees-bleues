@@ -1,3 +1,4 @@
+source(if (file.exists("R/utils_dataset_index.R")) "R/utils_dataset_index.R" else "../../R/utils_dataset_index.R")
 source(if (file.exists("R/utils_donnees_quebec.R")) "R/utils_donnees_quebec.R" else "../../R/utils_donnees_quebec.R")
 source(if (file.exists("R/utils_editorial.R")) "R/utils_editorial.R" else "../../R/utils_editorial.R")
 source(if (file.exists("R/utils_resource_identity.R")) "R/utils_resource_identity.R" else "../../R/utils_resource_identity.R")
@@ -187,37 +188,12 @@ dataset_activity_cards <- function(metadata, ctx) {
 
   cards <- vapply(activities, function(item) {
     href <- dataset_activity_href(item)
-    href_attr <- if (href == "") "" else paste0(' href="', dataset_html_escape(href), '"')
-    status_label <- dataset_activity_status_label(item)
-    status_html <- if (status_label == "") {
-      ""
-    } else {
-      paste0('<span class="dataset-activity-status">', dataset_html_escape(status_label), '</span>')
-    }
-    output <- dataset_squish(item$expected_output, "")
-    output_html <- if (output == "") {
-      ""
-    } else {
-      paste0('<p class="dataset-activity-output">À produire : ', dataset_html_escape(output), '</p>')
-    }
-
-    paste0(
-      '<article class="dataset-activity-card">',
-      resource_type_badge("activite"),
-      '<div class="dataset-activity-meta"><span>', dataset_html_escape(dataset_squish(item$duration, "Activité")), '</span>',
-      '<span>', dataset_html_escape(dataset_squish(item$level, dataset_squish(metadata$level))), '</span>',
-      status_html,
-      '</div>',
-      '<h3>', if (nzchar(href)) paste0('<a', href_attr, '>') else '',
-      dataset_html_escape(dataset_squish(item$title, "Activité pédagogique")),
-      if (nzchar(href)) '</a>' else '', '</h3>',
-      '<p>', dataset_html_escape(dataset_squish(item$question, "Question à préciser.")), '</p>',
-      '<p class="dataset-activity-prerequisites">Prérequis : ', dataset_html_escape(editorial_sentences(item$prerequisites)), '</p>',
-      output_html,
-      '</article>'
-    )
+    status <- dataset_activity_status_label(item)
+    meta <- c(item$duration, status[nzchar(status)])
+    paste0('<article class="dataset-activity-card"><h3><a href="', dataset_html_escape(href), '">',
+      dataset_html_escape(item$title), '</a></h3><p>', dataset_html_escape(paste(meta, collapse = " · ")),
+      '</p></article>')
   }, character(1))
-
   paste(cards, collapse = "\n")
 }
 
@@ -297,7 +273,8 @@ dataset_preview_table <- function(
   max_rows = 120L,
   max_cols = 12L,
   table_id = NULL,
-  interactive = FALSE
+  interactive = FALSE,
+  toolbar = TRUE
 ) {
   if (is.null(data) || nrow(data) == 0L || ncol(data) == 0L) {
     return('<p class="dataset-empty-result">Aucun aperçu tabulaire local disponible.</p>')
@@ -378,7 +355,7 @@ dataset_preview_table <- function(
 
   paste0(
     '<div class="dataset-datatable" id="', dataset_html_escape(table_id), '">',
-    '<div class="dataset-datatable-toolbar">',
+    if (toolbar) paste0('<div class="dataset-datatable-toolbar">',
     '<label><span>Recherche</span><input type="search" data-dataset-search placeholder="Filtrer"></label>',
     '<label><span>Lignes</span><select data-dataset-page-size>',
     '<option value="10">10</option>',
@@ -387,7 +364,7 @@ dataset_preview_table <- function(
     '<option value="100">100</option>',
     '</select></label>',
     '<span class="dataset-datatable-count" data-dataset-count role="status" aria-live="polite"></span>',
-    '</div>',
+    '</div>'),
     table_html,
     '<div class="dataset-datatable-pager">',
     '<button type="button" data-dataset-prev>Précédent</button>',
@@ -586,8 +563,12 @@ dataset_datatable_script <- function() {
     "        panel.open = true;",
     "        return;",
     "      }",
-    "      var target = document.getElementById(id);",
-    "      if (target && panel.contains(target)) panel.open = true;",
+    "      var target = document.getElementById(decodeURIComponent(id));",
+    "      if (!target) return;",
+    "      for (var parent = target.parentElement; parent; parent = parent.parentElement) {",
+    "        if (parent.tagName === 'DETAILS') parent.open = true;",
+    "      }",
+    "      target.scrollIntoView();",
     "    }",
     "    window.addEventListener('hashchange', openForHash);",
     "    openForHash();",
@@ -672,143 +653,169 @@ render_dataset_minimal_result <- function() {
   invisible(NULL)
 }
 
-# Read dimensions from the distributed archive receipt, never from an older
-# reference analysis or the truncated public preview.
-dataset_kit_receipt <- function(metadata, ctx) {
-  path <- file.path(ctx$root, 'assets', 'classroom', paste0(metadata$id, '.zip.json'))
-  if (file.exists(path)) jsonlite::read_json(path) else NULL
+dataset_access_example <- function(m, ctx, receipt) {
+  # L’API CKAN décrit les fichiers offerts par le producteur. Ceux-ci peuvent
+  # être des flux, des archives ou des CSV et demandent des lecteurs différents.
+  api <- m$source_api_url
+  sources <- Filter(function(x) identical(x$status, "verified"), dq_sources(m$id))
+  if (is.null(api) && length(sources)) {
+    api <- paste0("https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=", sources[[1]]$package_id)
+  }
+  code <- function(r, python) {
+    paste0('<details><summary>R</summary><pre><code>', dataset_html_escape(r),
+      '</code></pre></details><details><summary>Python</summary><pre><code>',
+      dataset_html_escape(python), '</code></pre></details>')
+  }
+  api_html <- ""
+  if (length(api)) {
+    r <- paste0('url <- "', api, '"\nfiche <- jsonlite::fromJSON(url)\nstopifnot(isTRUE(fiche$success))\nfiche$result$resources[c("name", "format", "url")]')
+    py <- paste0('import json\nfrom urllib.request import urlopen\n\nurl = "', api,
+      '"\nwith urlopen(url) as reponse:\n    fiche = json.load(reponse)\nfor fichier in fiche["result"]["resources"]:\n    print(fichier["name"], fichier["format"], fichier["url"])')
+    api_html <- paste0('<section class="dataset-code-access"><h2>Accès par API</h2><p>Consulter les fichiers et leurs adresses dans la notice Données Québec. Les résultats suivent les mises à jour de la source.</p>', code(r, py), '</section>')
+  }
+  if (!dataset_has_python_import(m, receipt)) return(api_html)
+  url <- m$download_url
+  if (identical(receipt$mode, "frozen")) {
+    table <- dataset_primary_kit_table(m, receipt)
+    path <- table$path
+    url <- paste0("https://donneesbleues.ca/assets/classroom/", m$id, ".zip")
+    r <- paste0('archive <- tempfile(fileext = ".zip")\ndownload.file("', url, '", archive, mode = "wb")\n',
+      'fichier <- unz(archive, "', path, '")\ndonnees <- read.csv(fichier, check.names = FALSE, colClasses = "character")\nhead(donnees)')
+    py <- paste0('import csv, io, zipfile\nfrom urllib.request import urlopen\n\nwith urlopen("', url,
+      '") as reponse:\n    archive = zipfile.ZipFile(io.BytesIO(reponse.read()))\nwith archive, archive.open("', path,
+      '") as fichier:\n    lignes = csv.DictReader(io.TextIOWrapper(fichier, encoding="utf-8-sig"))\n    print(next(lignes))')
+  } else {
+    r <- paste0('donnees <- read.csv("', url, '", check.names = FALSE, colClasses = "character")\nhead(donnees)')
+    py <- paste0('import csv, io\nfrom urllib.request import urlopen\n\nwith urlopen("', url,
+      '") as reponse:\n    lignes = csv.DictReader(io.TextIOWrapper(reponse, encoding="utf-8-sig"))\n    print(next(lignes))')
+  }
+  paste0('<section class="dataset-code-access"><h2>Importer les données</h2>', code(r, py), '</section>', api_html)
 }
 
-# Select the declared observation table independently of the archive entry order.
-dataset_primary_kit_table <- function(metadata, receipt) {
-  if (is.null(receipt) || !length(receipt$tables)) return(NULL)
-  primary_file <- dataset_squish(metadata$publication$classroom$primary_file, '')
-  if (!nzchar(primary_file)) return(receipt$tables[[1L]])
-  paths <- vapply(receipt$tables, function(table) table$path, character(1))
-  match <- which(paths == primary_file)
-  if (length(match) != 1L) {
-    stop('Table principale absente ou ambiguë dans la trousse : ', metadata$id,
-         call. = FALSE)
-  }
-  receipt$tables[[match]]
-}
-
-dataset_version_html <- function(metadata, receipt) {
-  escape <- dataset_html_escape
-  if (is.null(receipt)) return('')
-  parts <- character()
-  if (length(receipt$tables)) {
-    table <- dataset_primary_kit_table(metadata, receipt)
-    label <- if (receipt$mode == 'documentation') 'Document principal : ' else if (length(receipt$tables) > 1L) 'Table principale : ' else ''
-    table_label <- dataset_squish(metadata$publication$classroom$primary_label, '')
-    if (nzchar(table_label)) label <- paste0(label, table_label, ' · ')
-    parts <- c(parts, paste0(label, format(table$rows, big.mark = ' '), ' lignes, ', length(table$columns), ' variables'))
-  }
-  if (length(metadata$data_version)) parts <- c(parts, paste('Version fixe', metadata$data_version))
-  parts <- c(parts, paste('Trousse préparée le', resource_date_label(substr(receipt$prepared_at_utc, 1, 10))))
-  paste0('<p class="dataset-version">', escape(paste(parts, collapse = ' · ')), '</p>')
+dataset_related_links <- function(m, ctx) {
+  extra <- yaml::read_yaml(file.path(ctx$root, "data/metadata/ressources.yml"))
+  extra <- Filter(function(x) !startsWith(x$id, "billet-") && m$id %in% x$related_datasets, extra)
+  if (!length(extra)) return("")
+  paste0('<ul class="dataset-related-list">', paste(vapply(extra, function(x)
+    paste0('<li><a href="', ctx$relative_root, '/resources/', dataset_html_escape(x$id),
+      '.html">', dataset_html_escape(x$title), '</a></li>'), character(1)), collapse = ''), '</ul>')
 }
 
 render_dataset_detail_header <- function(related_resource = NULL) {
+  if (isTRUE(getOption("knitr.in.progress"))) {
+    cat("\n```{=html}\n")
+    on.exit(cat("\n```\n\n"))
+  }
   ctx <- dataset_current_context()
-  metadata <- dataset_read_metadata(ctx$dataset_dir)
-  escape <- dataset_html_escape
-  receipt <- dataset_kit_receipt(metadata, ctx)
-  preview <- dataset_read_preview(dataset_processed_csv(metadata, ctx),
-    col_classes = unlist(metadata$publication$preview_column_classes %||% NA))
-  activities <- dataset_activity_cards(metadata, ctx)
-  source_url <- dataset_squish(metadata$source_url, '')
-  conditions_url <- dataset_squish(metadata$publication$license_url, source_url)
-  license_label <- editorial_license(metadata$license)
-  if (license_label %in% c('Licences distinctes selon les fichiers', 'Conditions particulières', 'Réutilisation à valider')) {
-    conditions_url <- '#sources-et-contributions'
+  m <- dataset_read_metadata(ctx$dataset_dir)
+  receipt <- dataset_kit_receipt(m, ctx)
+  subjects <- yaml::read_yaml(file.path(ctx$root, 'data/metadata/navigation.yml'))$subjects
+  entry <- dataset_index_entry(m, receipt, subjects)
+  esc <- dataset_html_escape
+  activities <- dataset_activity_cards(m, ctx)
+  links <- dataset_related_links(m, ctx)
+  frozen <- identical(receipt$mode, "frozen")
+  source <- dataset_squish(m$original_data_url, m$source_url)
+  kit <- paste0(ctx$relative_root, '/assets/classroom/', m$id, '.zip')
+  download <- function(url, text, filename = NULL, primary = TRUE) {
+    paste0('<a class="dataset-button', if (!primary) ' secondary', '" href="', esc(url), '"',
+      if (length(filename)) paste0(' download="', esc(filename), '" data-download-file="', esc(filename), '"'),
+      '>', esc(text), '</a>')
   }
-  download_url <- dataset_squish(metadata$download_url, '')
-  download_filename <- dataset_squish(metadata$download_filename, '')
-  archive <- paste0(ctx$relative_root, '/assets/classroom/', metadata$id, '.zip')
-  actions <- character()
-  if (nzchar(download_url)) actions <- c(actions, paste0('<a class="dataset-button" href="', escape(download_url), '"',
-    if (nzchar(download_filename)) paste0(' download="', escape(download_filename), '" data-download-file="', escape(download_filename), '"') else '', '>',
-    escape(dataset_squish(metadata$download_label, 'Télécharger les données (CSV)')), '</a>'))
-  if (!is.null(receipt)) {
-    label <- switch(receipt$mode, frozen = 'Télécharger la trousse (ZIP)',
-      documentation = 'Télécharger la trousse documentaire (ZIP)',
-      source_required = 'Télécharger les scripts, sans les données (ZIP)')
-    actions <- c(actions, paste0('<a class="dataset-button', if (length(actions)) ' secondary' else '', '" href="',
-      escape(archive), '" download>', label, '</a>'))
-  } else if (!nzchar(download_url)) {
-    actions <- c(actions, paste0('<a class="dataset-button" href="', escape(source_url), '">Consulter la source</a>'))
+  cat('<section class="dataset-detail-shell dataset-editorial"><header class="dataset-teacher-hero resource-detail-header">',
+    '<nav class="dataset-breadcrumb" aria-label="Fil d’Ariane"><a href="', ctx$relative_root, '/catalogue.html">Données</a></nav>',
+    '<div class="dataset-intro-grid"><div class="dataset-intro-main">',
+    resource_identity_html(m, "donnees", show_dates = FALSE), '<h1>', esc(m$title), '</h1>',
+    '<p class="dataset-summary">', esc(m$summary), '</p><div class="dataset-topics" aria-label="Sujets">',
+    dataset_topic_links(entry, paste0(ctx$relative_root, '/catalogue.html')), '</div>',
+    '<dl class="dataset-key-numbers"><div><dt>Lignes</dt><dd>', dataset_number(entry$rows),
+    '</dd></div><div><dt>Colonnes</dt><dd>', dataset_number(entry$columns), '</dd></div><div><dt>Ajout au catalogue</dt><dd><time datetime="',
+    esc(m$date_added), '">', resource_date_label(m$date_added), '</time></dd></div></dl>',
+    '<p class="dataset-size-scope">', esc(entry$scope), '</p></div>', sep = '')
+  if (nzchar(activities) || nzchar(links)) cat('<section class="dataset-relations" id="activites-pedagogiques"><h2>Activités associées</h2>',
+    activities, links, '</section>', sep = '')
+  cat('</div><dl class="dataset-record-facts">', sep = '')
+  facts <- c('Une ligne' = m$unit, Territoire = m$geography, Période = m$observation_period)
+  cat(paste0('<div><dt>', esc(names(facts)), '</dt><dd>', esc(facts), '</dd></div>', collapse = ''), '</dl>', sep = '')
+  cat('<h2 class="dataset-access-title">Accès aux données</h2><div class="dataset-hero-actions">', sep = '')
+  if (frozen) {
+    if (length(m$download_url)) cat(download(m$download_url, m$download_label, m$download_filename))
+    cat('<a class="dataset-button', if (length(m$download_url)) ' secondary', '" href="', esc(kit),
+        '" download>Télécharger les données préparées (ZIP)</a>',
+        '<a class="dataset-text-action" href="', esc(source), '">Accéder aux données d’origine</a>', sep = '')
+  } else {
+    cat(download(if (length(m$download_url)) m$download_url else source, 'Accéder aux données', m$download_filename))
   }
-  if (!is.null(preview)) actions <- c(actions, '<a class="dataset-text-action" href="#apercu-interactif">Voir l’aperçu</a>')
-  if (nzchar(activities)) actions <- c(actions, '<a class="dataset-text-action" href="#activites-pedagogiques">Activités associées</a>')
-  limits <- dataset_list(metadata$essential_limits %||% metadata$notes)
-  facts <- c('Une ligne' = dataset_squish(metadata$unit), 'Territoire' = dataset_squish(metadata$geography),
-             'Période' = dataset_squish(metadata$observation_period, 'Non documentée'))
-  fact_html <- paste0('<div><dt>', escape(names(facts)), '</dt><dd>', escape(facts), '</dd></div>', collapse = '')
-  if (length(metadata$table_overview)) {
-    fact_html <- paste0('<div style="grid-column:1 / -1"><dt>', escape(names(metadata$table_overview)),
-      '</dt><dd>', escape(unlist(metadata$table_overview, use.names = FALSE)), '</dd></div>', collapse = '')
+  cat('</div>', sep = '')
+  if (frozen) {
+    cat('<p class="dataset-version">', if (length(m$data_version)) paste0('Version fixe ', esc(m$data_version), ' · '),
+      'Trousse préparée le ', resource_date_label(substr(receipt$prepared_at_utc, 1, 10)), '.</p>',
+      '<details class="dataset-preparation"><summary>Préparation des données</summary><p>', esc(receipt$selection),
+      '</p><p><a href="https://github.com/AurelienNicosiaULaval/donnees-bleues/tree/main/datasets/', esc(m$id),
+      '">Fichiers de préparation sur GitHub</a> · <a href="', esc(paste0(kit,'.json')), '">Contenu et provenance de la trousse</a></p></details>', sep='')
+  } else if (!is.null(receipt)) {
+    note <- if (receipt$mode == 'source_required') 'Les données doivent être obtenues auprès de la source.' else 'La trousse contient la documentation du jeu.'
+    cat('<p class="dataset-access-condition">', note, ' <a href="', esc(kit), '" download>',
+      if (receipt$mode == 'source_required') 'Télécharger les scripts d’acquisition (ZIP)' else 'Télécharger les documents (ZIP)', '</a></p>', sep='')
   }
-  cat('<section class="dataset-detail-shell dataset-editorial">',
-      '<header class="dataset-teacher-hero resource-detail-header">',
-      '<nav class="dataset-breadcrumb" aria-label="Fil d’Ariane"><a href="', ctx$relative_root, '/catalogue.html">Données</a></nav>',
-      resource_identity_html(metadata, 'donnees', show_dates = FALSE),
-      '<h1>', escape(metadata$title), '</h1>',
-      '<p class="dataset-summary">', escape(dataset_squish(metadata$summary, 'Description non documentée.')), '</p>',
-      dataset_version_html(metadata, receipt),
-      '<div class="dataset-hero-actions">', paste(actions, collapse = ''), '</div>',
-      '<dl class="dataset-record-facts">', fact_html, '</dl>',
-      '<p class="dataset-source-brief">Source : <a href="', escape(source_url), '">',
-      escape(paste(editorial_sources(metadata), collapse = '; ')), '</a>. ',
-      '<a href="', escape(conditions_url), '">', escape(license_label), '</a>.</p>',
-      '</header>', sep = '')
-  if (!is.null(receipt) && receipt$mode != 'frozen') {
-    note <- switch(receipt$mode,
-      documentation = 'Cette trousse contient des documents et un protocole. Elle ne fournit pas les données complètes de la source.',
-      source_required = 'Les données ne sont pas incluses. Les obtenir auprès de la source avec le script d’acquisition avant la séance; ses conditions de réutilisation restent applicables.')
-    cat('<p class="dataset-access-condition">', note, '</p>')
+  cat('</header>', sep='')
+  if (length(m$feature_link)) cat('<p class="dataset-feature-link"><a href="', esc(m$feature_link$href),
+    '">', esc(m$feature_link$label), '</a></p>', sep='')
+  if (!is.null(related_resource)) cat('<p id="ressource-complementaire">', esc(related_resource$prefix), '<a href="',
+    esc(related_resource$href), '">', esc(related_resource$label), '</a>', esc(related_resource$suffix), '</p>', sep='')
+  cat('<section class="dataset-variables-panel" aria-labelledby="fiche-variables"><h2 id="fiche-variables">Variables et fichiers</h2>', sep='')
+  if (length(m$table_overview)) cat('<details><summary>Tables du jeu</summary><dl>',
+    paste0('<dt>', esc(names(m$table_overview)), '</dt><dd>', esc(unlist(m$table_overview, use.names=FALSE)), '</dd>', collapse=''), '</dl></details>', sep='')
+  if (frozen) {
+    table <- dataset_primary_kit_table(m, receipt)
+    cat('<details><summary>Colonnes du fichier préparé</summary><p><code>', esc(basename(table$path)), '</code></p><ul class="dataset-column-list">',
+      paste0('<li><code>', esc(unlist(table$columns)), '</code></li>', collapse=''), '</ul></details>', sep='')
   }
-  if (length(limits)) cat('<section class="dataset-essential-limits" aria-labelledby="limites-essentielles">',
-    '<h2 id="limites-essentielles">À savoir avant l’analyse</h2><ul>',
-    paste0('<li>', escape(limits), '</li>', collapse = ''), '</ul></section>', sep = '')
-  if (!is.null(related_resource)) {
-    cat('<section class="dataset-activities-panel dataset-related-panel" aria-labelledby="ressource-complementaire">',
-      '<h2 id="ressource-complementaire">Ressource complémentaire</h2><p>',
-      escape(related_resource$prefix), '<a href="', escape(related_resource$href), '">',
-      escape(related_resource$label), '</a>', escape(related_resource$suffix), '</p></section>', sep = '')
+  cat('<details class="dataset-variable-definitions"><summary>Description des variables</summary><div class="dataset-variable-body">', sep='')
+  invisible(NULL)
+}
+
+render_dataset_after_variables <- function() {
+  if (isTRUE(getOption("knitr.in.progress"))) {
+    cat("\n```{=html}\n")
+    on.exit(cat("\n```\n\n"))
   }
+  ctx <- dataset_current_context()
+  m <- dataset_read_metadata(ctx$dataset_dir)
+  receipt <- dataset_kit_receipt(m, ctx)
+  esc <- dataset_html_escape
+  cat('</div></details></section>', sep='')
+  csv_path <- dataset_processed_csv(m, ctx)
+  preview <- dataset_read_preview(csv_path, col_classes = unlist(m$publication$preview_column_classes %||% NA))
+  if (isTRUE(m$publication$preview) && is.null(preview)) stop("Aperçu déclaré absent : ", m$id)
   if (!is.null(preview)) {
-    csv_path <- dataset_processed_csv(metadata, ctx)
-    cat('<section class="dataset-r-lab" id="apercu-interactif"><h2>Aperçu des données</h2>',
-      '<p class="dataset-preview-caption">', escape(dataset_squish(metadata$preview_caption,
-        paste0(nrow(preview), ' lignes affichées. Le fichier complet est accessible en haut de la fiche.'))), '</p>',
+    cat('<section class="dataset-r-lab" id="apercu-interactif"><h2>Aperçu des lignes</h2>',
+      '<p class="dataset-preview-caption">', esc(dataset_squish(m$preview_caption,
+        paste0(nrow(preview), ' lignes dans l’extrait publié.'))), '</p>',
       '<details class="dataset-preview-method"><summary>Colonnes et sélection de l’aperçu</summary><p>',
-      dataset_preview_note(metadata, csv_path, ctx$root), '</p></details>',
+      dataset_preview_note(m, csv_path, ctx$root), '</p></details>',
       '<p class="dataset-scroll-hint">Faire défiler le tableau horizontalement pour voir les autres colonnes.</p>',
-      dataset_preview_table(preview, max_rows = 120L, max_cols = 10L, table_id = 'dataset-header-result-table', interactive = TRUE),
-      '<details><summary>Graphique de l’aperçu</summary>', dataset_chart_svg(preview, metadata, ctx), '</details>',
-      '</section>', sep = '')
+      dataset_preview_table(preview, max_rows=120L, max_cols=10L, table_id='dataset-header-result-table', interactive=TRUE),
+      '<details><summary>Graphique de l’aperçu</summary>', dataset_chart_svg(preview, m, ctx), '</details></section>', sep='')
   }
-  if (nzchar(activities)) cat('<section class="dataset-activities-panel" id="activites-pedagogiques">',
-    '<h2>Activités associées</h2><div class="dataset-activity-grid">', activities, '</div></section>', sep = '')
-  cat('<details class="dataset-doc-panel" id="documentation"',
-      if (isTRUE(metadata$documentation_open)) ' open' else '',
-      '><summary>Variables, préparation et références détaillées</summary>',
-      '<div class="dataset-detail-content">', sep = '')
-  if (length(metadata$reference_note)) {
-    cat('<p class="dataset-reference-note">', escape(metadata$reference_note), '</p>', sep = '')
-  } else if (!is.null(receipt) && !length(metadata$data_version) &&
-             substr(receipt$prepared_at_utc, 1, 10) > metadata$access_date) {
-    cat('<p class="dataset-reference-note">La documentation ci-dessous décrit la source consultée le ',
-      escape(resource_date_label(metadata$access_date)),
-      '. Les dimensions affichées en haut concernent les fichiers de la trousse préparée le ',
-      escape(resource_date_label(substr(receipt$prepared_at_utc, 1, 10))),
-      '; cette sélection de fichiers et de colonnes est détaillée dans son relevé de provenance.</p>', sep = '')
-  }
+  limits <- dataset_list(m$essential_limits %||% m$notes)
+  if (length(limits)) cat('<section class="dataset-essential-limits" aria-labelledby="limites-essentielles"><h2 id="limites-essentielles">Remarques importantes sur le jeu de données</h2><ul>',
+    paste0('<li>', esc(limits), '</li>', collapse=''), '</ul></section>', sep='')
+  cat(dataset_access_example(m, ctx, receipt),
+    '<details class="dataset-doc-panel" id="documentation"', if (isTRUE(m$documentation_open)) ' open',
+    '><summary>Documentation et compléments</summary><div class="dataset-detail-content">', sep='')
+  if (length(m$reference_note)) cat('<p class="dataset-reference-note">', esc(m$reference_note), '</p>', sep='')
+  else if (!is.null(receipt) && !length(m$data_version) && substr(receipt$prepared_at_utc,1,10) > m$access_date)
+    cat('<p class="dataset-reference-note">Documentation de la source consultée le ', resource_date_label(m$access_date),
+      '. Trousse préparée le ', resource_date_label(substr(receipt$prepared_at_utc,1,10)), '.</p>', sep='')
   invisible(NULL)
 }
 
 render_dataset_detail_footer <- function() {
+  if (isTRUE(getOption("knitr.in.progress"))) {
+    cat("\n```{=html}\n")
+    on.exit(cat("\n```\n\n"))
+  }
   ctx <- dataset_current_context()
   metadata <- dataset_read_metadata(ctx$dataset_dir)
   escape <- dataset_html_escape
@@ -816,7 +823,8 @@ render_dataset_detail_footer <- function() {
   cat('</div></details><section class="resource-record" id="sources-et-contributions">',
       '<h2>Sources, contribution et réutilisation</h2>',
       '<p>Source : <a href="', escape(metadata$source_url), '">', escape(metadata$source_name), '</a>.</p>',
-      '<p>Conditions : ', escape(metadata$license), '</p>',
+      '<p>Conditions : ', escape(metadata$license),
+      if (length(metadata$publication$license_url)) paste0(' <a href="', escape(metadata$publication$license_url), '">Consulter les conditions de la source</a>'), '</p>',
       '<p>Contribution à la fiche : ', escape(dataset_squish(metadata$contributor_name, 'Non documentée')),
       '. ', escape(dataset_squish(metadata$contributor_role, '')), '.</p>',
       '<p>', escape(editorial_course_label(metadata$courses)), '.</p>',

@@ -57,7 +57,7 @@ Ce tutoriel s’adresse à une première exploration avec R et ggplot2. Les quat
 
 ## 1. Comprendre le fichier {#comprendre-le-fichier}
 
-Une ligne décrit une unité d’évaluation à un logement dans la ville de Québec. Le fichier contient 600 unités tirées sans remise parmi 99 072 unités admissibles, selon les critères de la [méthode](../datasets/maisons-quebec/METHODE.md).
+Une ligne décrit une unité d’évaluation à un logement dans la ville de Québec. Le [jeu de données sur les maisons de Québec](../datasets/maisons-quebec/fiche.qmd) contient 600 unités tirées sans remise parmi 99 072 unités admissibles, selon les critères de la [méthode](../datasets/maisons-quebec/METHODE.md).
 
 La valeur foncière est une évaluation administrative, sans prix de vente observé. L’aire d’étages est brute; elle peut inclure un garage intégré. Le rôle est entré en vigueur en 2025, avec une référence au marché le 1er juillet 2023. Le fichier a été extrait en 2026.
 

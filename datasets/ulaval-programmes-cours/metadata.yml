@@ -1,6 +1,9 @@
 id: "ulaval-programmes-cours"
 title: "Programmes et cours institutionnels ULaval"
 short_title: "ULaval programmes et cours"
+catalogue_feature_types:
+  Numériques: credits
+  Catégorielles: faculte
 theme: "Éducation supérieure"
 source_name: "Université Laval, Bureau de la qualité des programmes"
 source_url: "https://www.bqp.ulaval.ca/fichiers/ressources/gestion/codes-programmes-actifs.pdf"
@@ -123,3 +126,5 @@ observation_period: Périodes distinctes selon les fichiers institutionnels, dé
 
 source_authors:
 - Université Laval
+catalogue_reference:
+  label: "Les dimensions varient selon le tableau institutionnel. La trousse en fournit l’inventaire."

@@ -1,6 +1,9 @@
 id: "rapports-accident"
 title: "Rapports d'accident"
 short_title: "Accidents routiers"
+catalogue_feature_types:
+  Numériques: annee
+  Catégorielles: gravite
 theme: "Transport et sécurité routière"
 source_name: "Données Québec / Société de l'assurance automobile du Québec"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/rapports-d-accident"

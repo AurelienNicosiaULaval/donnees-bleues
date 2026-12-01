@@ -1,6 +1,9 @@
 id: "suivi-rivieres-fleuve"
 title: "Suivi de la qualité de l'eau du fleuve et des rivières"
 short_title: "Qualité de l'eau"
+catalogue_feature_types:
+  Numériques: iqbp_med
+  Catégorielles: type_suivi
 theme: "Qualité de l'eau"
 source_name: "Données Québec / MELCCFP"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/suivi-physicochimique-des-rivieres-et-du-fleuve"

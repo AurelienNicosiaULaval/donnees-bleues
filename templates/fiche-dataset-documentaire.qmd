@@ -1,0 +1,24 @@
+---
+title: "Nom du jeu de données"
+page-layout: full
+format:
+  html:
+    section-divs: false
+toc: false
+embed-resources: true
+execute:
+  freeze: false
+  warning: false
+  message: false
+body-classes: hub-page resource-page dataset-resource
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R")
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
+```
+
+<!-- Décrire les variables dans _variables.md ou DICTIONNAIRE.md à côté de la fiche. -->

@@ -1,6 +1,9 @@
 ---
 title: "Camps de jour au Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 embed-resources: true
 body-classes: hub-page resource-page dataset-resource
@@ -13,8 +16,27 @@ execute:
 #| echo: false
 #| results: asis
 source(if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R")
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Lire les tarifs
+
+| Champs | Lecture |
+|---|---|
+| `programme_id`, `variante`, `composante` | Programme couvert, variante et service facturé. Un programme peut avoir plusieurs lignes de prix. |
+| `montant_min`, `montant_max`, `devise` | Prix affiché ou bornes de la fourchette publiée, en dollars canadiens. |
+| `periode`, `base_facturation` | Semaine, saison, jour ou frais ponctuel; par enfant, famille ou inscription. |
+| `residence`, `rang_min`, `rang_max` | Catégorie de résidence et rang de l'enfant. Une borne maximale vide avec un rang minimal renseigné signifie « et suivants ». |
+| `famille_min`, `famille_max` | Taille de famille, distincte du rang d'enfant. |
+| `statut_unite`, `condition` | Unité explicite, contextualisée ou à confirmer; restriction d'application. |
+| `preuve_id` | Jointure vers la source, sa date de collecte et sa localisation dans l'instantané. |
+
+À Tingwick, les 300 CAD pour deux enfants sont le prix de la famille pour l'été. Au CCA de Victoriaville, les 15,50 CAD par jour s'appliquent à chaque enfant d'une famille de deux enfants. Ces deux catégories ne sont pas des tarifs du deuxième enfant. [Municipalité de Tingwick, formulaire 2026](https://www.tingwick.ca/fr/activites-loisirs-et-tourisme/camp-de-jour-53735/formulaire-camp-de-jour/), [Ville de Victoriaville, animation estivale 2026](https://victoriaville.ca/inscriptions-sports-loisirs-et-camps-de-jour/animation-estivale-de-la-ville), consultations du 5 octobre 2026.
+
 
 ## Tables de la compilation
 
@@ -34,20 +56,6 @@ cat(knitr::kable(tableaux), sep = "\n")
 ```
 
 La trousse proposée en haut de la fiche contient ces huit tables, le script d'activité, le dictionnaire et les notices de provenance. Les [empreintes des CSV](downloads/20261005T182735Z/empreintes.csv) et le [manifeste de la version](downloads/20261005T182735Z/manifest_publication.json) permettent de vérifier les fichiers. Les modalités de réutilisation sont décrites dans la [notice des droits](downloads/20261005T182735Z/DATA_LICENSE.md).
-
-## Lire les tarifs
-
-| Champs | Lecture |
-|---|---|
-| `programme_id`, `variante`, `composante` | Programme couvert, variante et service facturé. Un programme peut avoir plusieurs lignes de prix. |
-| `montant_min`, `montant_max`, `devise` | Prix affiché ou bornes de la fourchette publiée, en dollars canadiens. |
-| `periode`, `base_facturation` | Semaine, saison, jour ou frais ponctuel; par enfant, famille ou inscription. |
-| `residence`, `rang_min`, `rang_max` | Catégorie de résidence et rang de l'enfant. Une borne maximale vide avec un rang minimal renseigné signifie « et suivants ». |
-| `famille_min`, `famille_max` | Taille de famille, distincte du rang d'enfant. |
-| `statut_unite`, `condition` | Unité explicite, contextualisée ou à confirmer; restriction d'application. |
-| `preuve_id` | Jointure vers la source, sa date de collecte et sa localisation dans l'instantané. |
-
-À Tingwick, les 300 CAD pour deux enfants sont le prix de la famille pour l'été. Au CCA de Victoriaville, les 15,50 CAD par jour s'appliquent à chaque enfant d'une famille de deux enfants. Ces deux catégories ne sont pas des tarifs du deuxième enfant. [Municipalité de Tingwick, formulaire 2026](https://www.tingwick.ca/fr/activites-loisirs-et-tourisme/camp-de-jour-53735/formulaire-camp-de-jour/), [Ville de Victoriaville, animation estivale 2026](https://victoriaville.ca/inscriptions-sports-loisirs-et-camps-de-jour/animation-estivale-de-la-ville), consultations du 5 octobre 2026.
 
 ## Construction et contrôles
 
@@ -69,9 +77,4 @@ La sélection ne permet pas d'estimer un prix moyen provincial, une proportion d
 
 Les municipalités et organismes cités dans le [catalogue des sources](downloads/20261005T182735Z/sources.csv) produisent les informations d'origine. La compilation, la normalisation, les calculs et la documentation ont été préparés pour Données bleues. Les pages concernent l'été 2026; une date de consultation ne transforme pas ces prix en offres ou places disponibles aujourd'hui.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

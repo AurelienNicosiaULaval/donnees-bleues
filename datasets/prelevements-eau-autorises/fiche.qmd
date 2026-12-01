@@ -1,6 +1,9 @@
 ---
 title: "Registre des prélèvements d'eau autorisés"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -50,22 +57,6 @@ render_dataset_detail_header()
 Une ligne représente un site de prélèvement d'eau autorisé actif depuis l'entrée en vigueur du Règlement sur le prélèvement des eaux et leur protection, le 14 août 2014. Le PDF de métadonnées définit ces sites comme les points d'entrée de l'eau dans une installation aménagée afin d'effectuer un prélèvement d'eau, tant souterrain que de surface.
 
 Une ligne n'est pas un volume consommé, un débit mesuré, une déclaration annuelle, ni un impact environnemental observé.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `no_doc` | Numéro du document délivré | Un document peut regrouper plusieurs sites |
-| `site_id` | Identifiant du site dans le fichier | Clé technique |
-| `nombre_sites_document` | Nombre de sites liés au document | Utile pour repérer les documents multi-sites |
-| `nom_intervenant` | Destinataire de l'autorisation | Les noms peuvent demander une normalisation |
-| `volume_autorise_l_j` | Volume maximal autorisé en litres par jour | Ce n'est pas un volume réellement prélevé |
-| `volume_autorise_m3_j` | Conversion en mètres cubes par jour | Plus lisible pour les graphiques |
-| `precision_volume` | Condition ou précision relative au volume | Très souvent manquante |
-| `provenance_eau` | Souterraine, surface ou activités de dénoyage | Variable principale d'agrégation |
-| `longitude`, `latitude` | Coordonnées des sites | Toutes les lignes préparées ont des coordonnées |
-
-Les [métadonnées du MELCCFP (2025)](https://www.donneesquebec.ca/recherche/dataset/d9564fe0-6d50-4f89-b12e-47a461e1f68e/resource/24b357f1-fd58-44a7-8cd3-7098645ae907/download/md_prelevementseauautorises.pdf) décrivent des conditions communes à plusieurs sites. L’absence de texte dans `precision_volume` ne prouve pas l’absence de condition. Cette activité ne calcule pas de total autorisé.
 
 ## Taille et résultats R vérifiés
 
@@ -174,12 +165,6 @@ ggplot(resume_provenance, aes(x = reorder(provenance_eau, volume_median_m3_j), y
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -196,9 +181,4 @@ render_dataset_minimal_result()
 - MELCCFP. 2025. Métadonnées, prélèvements d'eau et volumes autorisés depuis l'entrée en vigueur du RPEP. <https://www.donneesquebec.ca/recherche/dataset/d9564fe0-6d50-4f89-b12e-47a461e1f68e/resource/24b357f1-fd58-44a7-8cd3-7098645ae907/download/md_prelevementseauautorises.pdf>
 - Gouvernement du Canada. 2026. Prélèvements d'eau et volumes autorisés par le MELCCFP, miroir ouvert.canada.ca. <https://open.canada.ca/data/fr/dataset/d9564fe0-6d50-4f89-b12e-47a461e1f68e>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

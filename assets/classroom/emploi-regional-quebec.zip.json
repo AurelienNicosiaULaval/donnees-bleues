@@ -2,7 +2,7 @@
   "dataset_id": "emploi-regional-quebec",
   "title": "Emploi régional au Québec",
   "mode": "source_required",
-  "prepared_at_utc": "2026-09-05T11:04:35Z",
+  "prepared_at_utc": "2026-12-01T18:38:36Z",
   "source_name": "Institut de la statistique du Québec / Statistique Canada, Enquête sur la population active",
   "source_url": "https://statistique.quebec.ca/fr/document/population-active-emploi-et-chomage-regions-administratives-rmr-et-quebec",
   "license_url": "https://statistique.quebec.ca/fr/institut/nous-joindre/droits-auteur-permission-reproduction",
@@ -13,6 +13,7 @@
   },
   "selection": "Données ISQ non redistribuées. Acquisition personnelle depuis la source avant la séance, selon ses conditions.",
   "tables": [],
-  "archive_sha256": "f9979b7ad5f60c4ac86e3e2340b325b2e9a91fcd44dc03be3c87bd18f68f8eda",
-  "archive_bytes": 11776
+  "donnees_quebec": [],
+  "archive_sha256": "d7852b208d368739cf0dfd7ac48df1b625ba11a87ce19dd5c42e1ea1364a96cf",
+  "archive_bytes": 12034
 }

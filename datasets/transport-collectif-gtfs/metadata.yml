@@ -1,6 +1,9 @@
 id: transport-collectif-gtfs
 title: "Horaires, arrêts et parcours GTFS du RTC"
 short_title: "GTFS RTC"
+catalogue_feature_types:
+  Numériques: latitude
+  Catégorielles: wheelchair_boarding_label
 theme: "Mobilité et transport collectif"
 source_name: "Données Québec / Réseau de transport de la Capitale"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/rtc-gtfs-arrets-et-les-parcours"

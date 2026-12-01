@@ -80,7 +80,7 @@ build_preview <- function(metadata_path) {
     )
     prepared_data |>
       select(all_of(unlist(metadata$publication$preview_columns))) |>
-      sample_preview_rows()
+      sample_preview_rows(n_max = preview_row_limit(metadata))
   }
 
   dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)
@@ -90,7 +90,7 @@ build_preview <- function(metadata_path) {
   receipt <- list(dataset_id = id, prepared_at_utc = prepared_manifest$prepared_at_utc,
     prepared_file = basename(input_path), prepared_sha256 = digest::digest(file = input_path, algo = "sha256"),
     preview_sha256 = digest::digest(file = output_path, algo = "sha256"), rows = nrow(preview), columns = names(preview),
-    selection = if (id == "qualite-air-horaire") "Radisson; PM2.5-T640; au moins 18 heures valides; au plus 120 positions régulièrement espacées dans l'ordre chronologique" else "Au plus 120 positions régulièrement espacées dans l'ordre de la table préparée; sélection déterministe non aléatoire",
+    selection = if (id == "qualite-air-horaire") "Radisson; PM2.5-T640; au moins 18 heures valides; au plus 120 positions régulièrement espacées dans l'ordre chronologique" else paste("Au plus", preview_row_limit(metadata), "lignes régulièrement espacées dans l’ordre de la table préparée."),
     source_name = metadata$source_name, source_url = metadata$source_url,
     license = metadata$license, license_url = metadata$publication$license_url,
     sources = prepared_manifest$sources)

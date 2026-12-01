@@ -1,6 +1,30 @@
 id: bixi
 title: "État des stations BIXI"
 short_title: "BIXI"
+readme_url: https://github.com/AurelienNicosiaULaval/donnees-bleues/blob/main/README.md
+dictionary_preview_file: dictionnaire-stations.csv
+sheet:
+  public_csv: assets/data/stations-bixi-20260905.csv
+  archive_url: https://raw.githubusercontent.com/AurelienNicosiaULaval/donnees-bleues/a83376d52a5cbc84d93f417a0b6168f7bed268b7/assets/classroom/bixi.zip
+  text_columns: [station_id]
+  column_labels:
+    name: Station
+    capacity: Capacité (bornes)
+    num_bikes_available: Vélos disponibles
+    num_docks_available: Bornes disponibles
+    taux_occupation: Taux d’occupation
+    etat_operationnel: État de la station
+    groupe_capacite: Groupe de capacité
+    station_id: Identifiant de station
+    last_reported_datetime: Dernier signalement (UTC)
+    snapshot_downloaded_at: Collecte (UTC)
+  api_import:
+    description: Ces exemples lisent le dernier état des stations publié par BIXI. Le CSV contient les valeurs enregistrées le 5 septembre 2026.
+    examples: {Exemple en R: importer-stations.R, Exemple en Python: importer-stations.py}
+catalogue_feature_types:
+  Numériques: capacity
+  Catégorielles: etat_operationnel
+  Dates: last_reported_datetime
 theme: "Mobilité urbaine"
 source_name: "BIXI Montréal / Données Québec"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/vmtl-bixi-etat-des-stations"
@@ -143,8 +167,7 @@ chart:
 date_added: "2026-06-01"
 date_updated: "2026-11-10"
 
-summary: 'État des stations BIXI à Montréal : capacité, vélos disponibles et statut opérationnel au moment de la
-  collecte.'
+summary: 'Le 5 septembre 2026 à 11 h 04 UTC, combien de vélos et de bornes étaient disponibles à chaque station BIXI de Montréal ? Chaque ligne décrit une station à ce moment-là.'
 
 observation_period: Instantané du 5 septembre 2026 à 11:04:24 UTC
 

@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: scripts/export_sheet_csv.R
   resources:
     - CITATION.cff
     - LICENSE
@@ -14,6 +15,8 @@ project:
     - assets/previews/*.json
     - assets/charts/*.svg
     - assets/data/maisons-quebec.csv
+    - assets/data/stations-bixi-20260905.csv
+    - applications/ggplot-builder-donnees-bleues/data/arbres_quebec.csv
     - assets/data/accidents-quebec-2022.csv
     - assets/data/accidents-quebec-2022.json
     - datasets/rapports-accident/*.md
@@ -44,6 +47,7 @@ project:
     - "lectures.qmd"
     - "applications.qmd"
     - "guide.qmd"
+    - "conditions-utilisation.qmd"
     - "charte-editoriale.qmd"
     - "resources/*.qmd"
     - "zero-waste.qmd"
@@ -54,9 +58,12 @@ project:
     - "sequences.qmd"
     - "references.qmd"
     - "credits-images.qmd"
-    - "donnees-ulaval.qmd"
     - "datasets/**/*.qmd"
     - "activities/**/*.qmd"
+    # Dossiers conservés dans le dépôt, temporairement retirés du site.
+    - "!datasets/retards-transport-collectif/**"
+    - "!datasets/ulaval-programmes-cours/**"
+    - "!donnees-ulaval.qmd"
     - "!templates/**/*.qmd"
 
 website:
@@ -82,24 +89,18 @@ website:
         href: index.qmd
       - text: "Données"
         href: catalogue.qmd
-      - text: "Activité"
+      - text: "Activités pédagogiques"
         href: activites.qmd
-      - text: "Lectures et documents"
-        href: lectures.qmd
-      - text: "Outils et tutoriels"
-        href: applications.qmd
       - text: "Actualités"
         href: actualites.qmd
-      - text: "Guide du site"
-        href: guide.qmd
+      - text: "Conditions d’utilisation"
+        href: conditions-utilisation.qmd
       - text: "À propos"
         href: about.qmd
     right:
       - icon: search
         text: "Rechercher"
         href: ressources.qmd
-      - text: "Contribuer"
-        href: contribuer.qmd
   page-footer:
     left: "Données bleues · version 0.2.0 · septembre 2026"
     right: "[Contributeurs](https://donneesbleues.ca/about.html#contributeurs) · [Nous contacter](mailto:info@donneesbleues.ca)"

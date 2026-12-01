@@ -1,6 +1,10 @@
 id: qualite-air
 title: "Stations du réseau de qualité de l'air du Québec"
 short_title: "Stations RSQAQ"
+catalogue_feature_types:
+  Numériques: latitude
+  Catégorielles: type_milieu
+  Dates: date_ouverture
 theme: "Environnement"
 source_name: "Données Québec / MELCCFP / RSQAQ"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/rsqaq-stations"

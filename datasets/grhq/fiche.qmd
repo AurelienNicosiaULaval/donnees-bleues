@@ -1,6 +1,9 @@
 ---
 title: "Géobase du réseau hydrographique du Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -61,29 +68,6 @@ Dans la table préparée, une ligne représente une unité de téléchargement d
 | `fgdb_url` | URL du fichier FGDB correspondant |
 
 Cette distinction est essentielle. L'index sert à décider quoi télécharger. Les analyses de longueur de cours d'eau, de surfaces hydrographiques ou de connectivité du réseau exigent ensuite de lire une géodatabase détaillée.
-
-## Structure des ressources
-
-| Format | Nombre de ressources CKAN |
-|---|---:|
-| PDF | 2 |
-| SHP | 2 |
-| WMS | 2 |
-| CSV | 1 |
-| FGDB | 1 |
-| HTML | 1 |
-
-| Ressource | Format | Rôle pédagogique |
-|---|---|---|
-| Index de téléchargement | CSV | Choisir une unité de téléchargement |
-| Index de téléchargement | SHP | Visualiser spatialement les unités de téléchargement |
-| Répertoire complet | FGDB | Accéder aux géodatabases détaillées |
-| Guide de l'utilisateur | PDF | Comprendre la structure du référentiel |
-| Carte de téléchargement des UDH | HTML | Sélectionner une unité par interface cartographique |
-| Inventaire des UDH disponibles | SHP | Documenter les unités disponibles |
-| Service WMS GRHQ simple | WMS | Visualisation légère |
-| Service WMS GRHQ détaillée | WMS | Visualisation complète |
-| Légendes GRHQ | PDF | Interpréter la symbologie |
 
 ## Taille et résultats R vérifiés
 
@@ -161,12 +145,6 @@ unite_choisie |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -182,9 +160,4 @@ render_dataset_minimal_result()
 - Ministère des Ressources naturelles et des Forêts. 2026. Réseau hydrographique, GRHQ. <https://mrnf.gouv.qc.ca/repertoire-geographique/reseau-hydrographique-grhq/>
 - Gouvernement du Canada. 2026. Géobase du réseau hydrographique du Québec (GRHQ), miroir ouvert.canada.ca. <https://open.canada.ca/data/fr/dataset/bfbdeb1d-8398-444b-ad78-ab81f9d14e60>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

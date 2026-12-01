@@ -44,11 +44,12 @@ seo_tool_notices <- c(
 seo_root_descriptions <- c(
   "index.html" = "Jeux de données québécois, activités pédagogiques, documents et tutoriels pour enseigner la statistique, R et la science des données au cégep et à l’université.",
   "actualites.html" = "Billets, annonces et pistes pédagogiques de Données bleues : nouveaux jeux de données, mises à jour et publications à découvrir.",
-  "catalogue.html" = "Explorez les jeux de données du Québec par thème, source et concept statistique. Consultez les fiches, les conditions de réutilisation et les ressources de classe.",
+  "catalogue.html" = "Parcourez les jeux de données québécois par sujet, nombre de lignes, nombre de colonnes et date d’ajout. Consultez les variables et les fichiers de chaque jeu.",
   "ressources.html" = "Recherchez les jeux de données, activités, documents, outils et tutoriels de Données bleues par thème, auteur ou source et cours d’utilisation.",
-  "activites.html" = "Choisissez une activité de statistique ou de programmation R avec des données québécoises selon les concepts, les prérequis et la durée de la séance.",
+  "activites.html" = "Trouvez une activité de statistique par niveau d’enseignement, sujet ou notion pour analyser dans R, explorer en ligne ou discuter d’une lecture en classe.",
   "lectures.html" = "Lectures et documents sur les données québécoises, la statistique et leur enseignement : articles, notes et démonstrations avec sources documentées.",
   "applications.html" = "Outils interactifs et tutoriels pour explorer des données québécoises et apprendre la statistique, la visualisation et la programmation R.",
+  "conditions-utilisation.html" = "Licences, attribution des ressources et citation des versions de Données bleues.",
   "guide.html" = "Découvrez comment utiliser les fiches de données, activités pédagogiques, documents, outils et trousses de classe du site Données bleues.",
   "about.html" = "Découvrez le projet Données bleues, ses contributeurs et son objectif : enseigner la statistique, R et la science des données avec des ressources québécoises.",
   "contribuer.html" = "Proposez un jeu de données, une activité, un document ou un outil à Données bleues. Consultez les exigences de provenance, de licence et de documentation.",
@@ -215,12 +216,14 @@ postprocess_site_seo <- function(output_dir = "docs", paths = NULL) {
   resources <- resource_catalogue()
   items <- setNames(resources, vapply(resources, `[[`, character(1), "url"))
   catalogue <- build_catalogue("datasets")
+  catalogue <- catalogue[site_page_is_published(catalogue$fiche), ]
   datasets <- setNames(lapply(catalogue$id, function(id) read_dataset_metadata(file.path("datasets", id))),
                        sub("[.]qmd$", ".html", catalogue$fiche))
   sitemap_path <- file.path(output_dir, "sitemap.xml")
   urls <- if (!is.null(paths) && file.exists(sitemap_path)) {
     xml_text(xml_find_all(read_xml(sitemap_path), '//*[local-name()="loc"]'))
   } else character()
+  urls <- urls[site_page_is_published(substring(urls, nchar(base_url) + 1L))]
   if (is.null(paths)) paths <- sort(list.files(output_dir, pattern = "[.]html$", recursive = TRUE))
   stopifnot(all(file.exists(file.path(output_dir, paths))))
   urls <- setdiff(urls, vapply(paths, seo_url, character(1), base_url = base_url))

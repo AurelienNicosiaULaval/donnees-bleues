@@ -5,6 +5,10 @@ summary: "Résultats du scrutin du 5 octobre 2026, candidatures, participation, 
 observation_period: "Élections générales de 2012, 2014, 2018, 2022 et 2026; élections partielles de 2013 à 2026"
 source_authors:
   - Élections Québec
+catalogue_feature_types:
+  Numériques: votes
+  Catégorielles: party_abbreviation
+  Dates: observed_at
 theme: "Vie démocratique"
 source_name: "Élections Québec; préparation et documentation par Aurélien Nicosia"
 source_url: "https://github.com/AurelienNicosiaULaval/donnees-bleues-elections-qc"
@@ -58,12 +62,23 @@ variables_principales:
   - election_id
   - district_id
   - candidate_id
+  - candidate_code
+  - last_name
+  - first_name
   - party_id
+  - party_code
+  - party_abbreviation
   - votes
+  - vote_share_source_pct
+  - lead_votes_source
   - vote_share_pct
+  - rank_descriptive
   - elected_source
-  - observed_at
+  - source_id
   - snapshot_id
+  - observed_at
+  - retrieved_at
+  - source_updated_at
   - data_status
 search_aliases:
   - élections québécoises
@@ -108,3 +123,11 @@ verification:
   latest_status: "final"
 date_added: "2026-10-03"
 date_updated: "2026-10-06"
+catalogue_reference:
+  rows: 2724
+  columns: 21
+  label: "CSV de référence du 6 octobre 2026, trois captures de 908 candidatures. Le CSV actualisé peut évoluer."
+catalogue_subjects: [Vie démocratique]
+readme_url: https://github.com/AurelienNicosiaULaval/donnees-bleues-elections-qc/blob/81ffa49eafd7de70c0abc4341d25c3d91e4535b9/README.md
+dictionary_preview_file: dictionnaire-candidatures.csv
+dictionary_page_url: https://github.com/AurelienNicosiaULaval/donnees-bleues-elections-qc/blob/81ffa49eafd7de70c0abc4341d25c3d91e4535b9/metadata/data_dictionary.csv

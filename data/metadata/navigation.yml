@@ -1,4 +1,17 @@
 # Regroupements de navigation. Les métadonnées détaillées restent inchangées.
+activities:
+  # Ces quatre parcours demandent de télécharger les fichiers et de travailler dans R.
+  tutoriel-maisons-quebec:
+    path: activite
+  demonstration-ilots-chaleur:
+    path: activite
+  demonstration-acp-quebec:
+    path: activite
+  demonstration-crues-saint-charles:
+    path: activite
+  tutoriel-bixi:
+    # Utilisation en STT-4230 et STT-6230 confirmée dans la notice.
+    school_levels: [universite]
 subjects:
   Environnement et climat:
     - Environnement

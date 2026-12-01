@@ -1,6 +1,10 @@
 id: condamnations-alimentaires-quebec
 title: "Condamnations des établissements alimentaires au Québec"
 short_title: "Condamnations alimentaires"
+catalogue_feature_types:
+  Numériques: amende_num
+  Catégorielles: Type_etablissement
+  Dates: Date_infraction
 theme: "Santé publique et alimentation"
 source_name: "Données Québec / MAPAQ; version pédagogique fixe dans UlavalSSD"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/condamnations-des-etablissements-alimentaires-et-condamnations-concernant-le-bien-etre-des-anim"

@@ -1,6 +1,9 @@
 id: prelevements-eau-autorises
 title: "Registre des prélèvements d'eau autorisés"
 short_title: "Prélèvements d'eau"
+catalogue_feature_types:
+  Numériques: volume_autorise_l_j
+  Catégorielles: provenance_eau
 theme: "Prélèvements d'eau"
 source_name: "Données Québec / Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/prelevements-eau"

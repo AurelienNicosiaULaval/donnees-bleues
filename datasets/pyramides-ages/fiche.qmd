@@ -1,6 +1,9 @@
 ---
 title: "Pyramides des âges au Canada et au Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -52,19 +59,6 @@ Dans la table brute, une ligne représente une estimation pour une combinaison d
 Dans le fichier préparé pour la pyramide, une ligne représente plutôt une combinaison année, géographie, genre et groupe d'âge quinquennal. La préparation conserve seulement `Canada` et `Quebec`, l'année 2025, les catégories `Men+` et `Women+`, les groupes quinquennaux de `0 to 4 years` à `100 years and older`, et `UOM == "Persons"`.
 
 Une ligne n'est pas une personne, une cohorte individuelle, une naissance, un décès ou une migration. C'est une estimation agrégée de population.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `year` | Année de référence | La table porte sur la population estimée au 1er juillet |
-| `geography` | Territoire | La fiche prépare Canada et Québec pour comparaison directe |
-| `gender` | Catégorie publiée par StatCan | Les modalités utilisées ici sont `Men+` et `Women+` |
-| `age_group` | Groupe d'âge quinquennal | Les âges simples, `All ages`, l'âge moyen et l'âge médian sont exclus |
-| `population` | Population estimée | Effectif positif réel dans la table préparée |
-| `population_plot` | Population signée pour le graphique | Valeur négative seulement pour placer `Men+` à gauche |
-| `proportion` | Part du groupe dans la population du territoire | Plus adaptée que les effectifs pour comparer Canada et Québec |
-| `proportion_plot` | Proportion signée pour le graphique | Convention d'affichage, pas une proportion négative |
 
 ## Taille et résultats R vérifiés
 
@@ -167,12 +161,6 @@ ggplot(
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -191,9 +179,4 @@ Statistique Canada. 2026. Catalogue 1710000501, Estimations de la population au 
 
 Statistique Canada. 2026. DOI du tableau 17-10-0005-01. <https://doi.org/10.25318/1710000501-fra>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

@@ -1,6 +1,9 @@
 ---
 title: "Actes criminels enregistrés à Montréal"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -50,18 +57,6 @@ La description officielle indique que le jeu contient une liste d'actes criminel
 Une ligne représente un acte criminel enregistré dans le jeu publié. Elle contient une catégorie, une date, un quart de journée, un poste de quartier et, lorsque disponible, une localisation.
 
 Une ligne n'est pas une personne, une accusation, une condamnation, une victimisation, une mesure de risque individuel, ni une statistique officielle complète de la criminalité.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `categorie` | Catégorie d'acte criminel | Catégorie administrative publiée |
-| `date` | Date de l'acte enregistré | Utile seulement après agrégation |
-| `annee`, `mois` | Variables temporelles préparées | 2026 est une année partielle dans le fichier |
-| `quart` | Jour, soir ou nuit | Catégorie temporelle grossière |
-| `pdq` | Poste de quartier | Découpage opérationnel, pas classement social |
-| `longitude`, `latitude` | Coordonnées publiées | 58 974 lignes n'ont pas de coordonnées |
-| `localisation_disponible` | Indicateur préparé | Ne pas interpréter comme qualité d'enquête |
 
 ## RÉSULTATS R
 
@@ -189,12 +184,6 @@ ggplot(resume_mois, aes(x = mois, y = n_actes, color = categorie, group = catego
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -213,9 +202,4 @@ render_dataset_minimal_result()
 - Ville de Montréal. 2026. Bilan mensuel de la criminalité. <https://donnees.montreal.ca/dataset/bilan-mensuel-criminalite>
 - Ville de Montréal. 2026. Vue sur la sécurité publique. <https://ville.montreal.qc.ca/vuesurlasecuritepublique/>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

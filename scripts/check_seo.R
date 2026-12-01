@@ -1,11 +1,13 @@
 # Contrôle du site distribué, exécuté aussi dans GitHub Actions.
 source("R/utils_seo.R")
 source("R/utils_catalogue.R")
+source("R/utils_editorial.R")
 config <- read_yaml("_quarto.yml")
 base_url <- config$website[["site-url"]]
 root <- normalizePath("docs")
 pages <- sort(list.files(root, pattern = "[.]html$", recursive = TRUE))
 catalogue <- build_catalogue("datasets")
+catalogue <- catalogue[site_page_is_published(catalogue$fiche), ]
 dataset_pages <- sub("[.]qmd$", ".html", catalogue$fiche)
 sitemap <- read_xml(file.path(root, "sitemap.xml"))
 urls <- xml_text(xml_find_all(sitemap, '//*[local-name()="loc"]'))

@@ -1,6 +1,10 @@
 id: "interventions-pompiers-montreal"
 title: "Interventions des pompiers de Montréal"
 short_title: "Interventions SIM"
+catalogue_feature_types:
+  Numériques: nombre_unites
+  Catégorielles: incident_type
+  Dates: creation_date_time
 theme: "Sécurité publique"
 source_name: "Données ouvertes de la Ville de Montréal / Service de sécurité incendie de Montréal"
 source_url: "https://donnees.montreal.ca/fr/dataset/interventions-service-securite-incendie-montreal"

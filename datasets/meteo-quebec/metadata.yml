@@ -1,6 +1,10 @@
 id: meteo-quebec
 title: "Météo quotidienne à Québec"
 short_title: "Météo Québec"
+catalogue_feature_types:
+  Numériques: total_precip
+  Catégorielles: saison
+  Dates: date
 theme: "Météorologie"
 source_name: "UlavalSSD::MeteoQuebec, construit avec weathercan à partir d'ECCC"
 source_url: "https://climate.weather.gc.ca/historical_data/search_historic_data_e.html"

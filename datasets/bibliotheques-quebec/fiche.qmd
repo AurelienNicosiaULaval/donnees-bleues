@@ -1,6 +1,9 @@
 ---
 title: "Statistiques des bibliothèques publiques du Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -51,24 +58,6 @@ La fiche officielle indique que les données proviennent de l'Enquête annuelle 
 Une ligne représente une bibliothèque publique ou un centre régional dans la ressource annuelle 2024.
 
 Une ligne n'est pas une personne, une succursale nécessairement comparable à toutes les autres, ni une mesure directe de la qualité du service. Les comparaisons doivent tenir compte de la population desservie et des pratiques de déclaration.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `bibliotheque` | Nom de la bibliothèque ou du centre régional | Identifiant lisible, pas une clé statistique parfaite |
-| `region_administrative` | Région administrative publiée | Une ligne sans région, soit Bibliothèque et Archives nationales du Québec |
-| `population_desservie` | Population associée au service | Dénominateur des ratios; une ligne sans population |
-| `categorie_bibliotheque` | Type institutionnel publié | 11 valeurs manquantes |
-| `modalites_abonnement` | Modalités d'abonnement publiées | 11 valeurs manquantes |
-| `visites_total` | Nombre total de visites | Volume à rapporter à la population pour comparer |
-| `prets_total` | Nombre total de prêts | Volume de service, sensible à la taille de la population |
-| `usagers_inscrits_total` | Nombre d'usagers inscrits | Peut être transformé en proportion par habitant |
-| `activites_total` | Nombre total d'activités | 4 valeurs manquantes |
-| `depenses_fonctionnement_total` | Dépenses de fonctionnement déclarées | Comparaison prudente requise |
-| `visites_par_habitant` | Ratio préparé | Calculé seulement si la population est disponible et positive |
-| `prets_par_habitant` | Ratio préparé | Même règle de dénominateur |
-| `depenses_par_habitant` | Ratio préparé | Dépend des dépenses déclarées et de la population desservie |
 
 ## RÉSULTATS R
 
@@ -187,12 +176,6 @@ bibliotheques |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -208,9 +191,4 @@ render_dataset_minimal_result()
 - Données Québec. 2025. API CKAN, paquet `statistiques_des_bibliotheques_publiques_du_quebec`. <https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=statistiques_des_bibliotheques_publiques_du_quebec>
 - Bibliothèque et Archives nationales du Québec. 2025. Ressource CSV 2024, Statistiques des bibliothèques publiques du Québec. <https://www.donneesquebec.ca/recherche/dataset/231a38a8-f28e-4bef-82ea-dc98a14c1b6f/resource/01183d3e-c79c-4d09-915c-f35ffe4dfda8/download/statistiques_bibliotheques_quebec_2024.csv>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

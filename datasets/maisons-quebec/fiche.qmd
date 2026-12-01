@@ -1,6 +1,9 @@
 ---
 title: 'Maisons du Québec : valeurs foncières à Québec'
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 embed-resources: true
 execute:
@@ -14,8 +17,21 @@ body-classes: hub-page resource-page dataset-resource
 #| echo: false
 #| results: asis
 source(if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R")
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Variables à interpréter avec soin
+
+- `aire_etages_m2` est une surface brute, pouvant inclure l’attique, un garage intégré ou une verrière intégrée. Ce n’est pas une superficie habitable nette.
+- `valeur_fonciere_cad` est la somme de `valeur_terrain_cad` et `valeur_batiment_cad`. Utiliser ces composantes pour prédire le total fournit directement la réponse.
+- `voisinage_code` permet une validation par groupes administratifs. Réserver des voisinages ne démontre pas l’indépendance spatiale.
+
+Le [dictionnaire](DICTIONNAIRE.md) définit les 19 variables. La [méthode](METHODE.md) décrit les filtres, les graines et les limites. Le [script de préparation](preparation.R) vérifie l’empreinte de la source avant de produire les données; une source modifiée exige une nouvelle version.
+
 
 ## Une première sélection à Québec
 
@@ -39,19 +55,6 @@ Aucun seuil de valeur, de superficie ou d’année n’est appliqué. Les 19 var
 
 L’aperçu montre 120 lignes régulièrement espacées et huit variables. Le CSV et la trousse conservent les 600 lignes et 19 variables. Ce sous-ensemble d’aperçu n’est pas un deuxième tirage aléatoire.
 
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
-
-## Variables à interpréter avec soin
-
-- `aire_etages_m2` est une surface brute, pouvant inclure l’attique, un garage intégré ou une verrière intégrée. Ce n’est pas une superficie habitable nette.
-- `valeur_fonciere_cad` est la somme de `valeur_terrain_cad` et `valeur_batiment_cad`. Utiliser ces composantes pour prédire le total fournit directement la réponse.
-- `voisinage_code` permet une validation par groupes administratifs. Réserver des voisinages ne démontre pas l’indépendance spatiale.
-
-Le [dictionnaire](DICTIONNAIRE.md) définit les 19 variables. La [méthode](METHODE.md) décrit les filtres, les graines et les limites. Le [script de préparation](preparation.R) vérifie l’empreinte de la source avant de produire les données; une source modifiée exige une nouvelle version.
 
 ## Explorer avec l’application et le tutoriel
 
@@ -71,8 +74,4 @@ MAMH (2026), [Rôles d’évaluation foncière du Québec](https://www.donneesqu
 
 Adaptation pédagogique par Aurélien Nicosia (2026). Les [attributions et transformations](DATA_LICENSES.md), le dictionnaire et la méthode sont inclus dans la trousse. Les scripts ont été exécutés techniquement; les activités n’ont pas été testées en classe.
 
-```{r}
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

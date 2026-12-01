@@ -7,6 +7,10 @@ observation_period: "Grille horaire du 1er janvier 2019 au 23 septembre 2026; de
 source_authors:
   - Hydro-Québec
   - Environnement et Changement climatique Canada
+catalogue_feature_types:
+  Numériques: demande_mw
+  Catégorielles: source_demande
+  Dates: date_locale
 theme: Environnement
 source_name: "Hydro-Québec et ECCC; assemblage par Julien Miron"
 source_url: "https://github.com/JulienMiron/Donnees-hydro"
@@ -39,11 +43,24 @@ concept_ids:
   - agregation
 variables_principales:
   - heure_fin_utc
+  - date_locale
+  - annee
+  - mois
+  - jour_semaine
+  - heure_locale
+  - est_ferie
+  - ferie
   - demande_mw
-  - temp_ponderee
-  - n_stations
   - source_demande
   - n_obs_15min
+  - temp_ponderee
+  - n_stations
+  - temp_montreal
+  - temp_quebec
+  - temp_gatineau
+  - temp_sherbrooke
+  - temp_trois_rivieres
+  - temp_saguenay
 zero_waste: null
 contributor_name: Julien Miron
 contributor_role: "Collecte, assemblage et documentation du jeu de données; proposition au catalogue Données bleues"
@@ -76,3 +93,8 @@ verification:
   complete_pairs: 52602
 date_added: "2026-09-23"
 date_updated: "2026-09-23"
+catalogue_reference:
+  rows: 67740
+  columns: 19
+  label: "CSV horaire vérifié le 23 septembre 2026."
+readme_url: https://github.com/JulienMiron/Donnees-hydro/blob/0b048c00002a57c968294a5e956792c4ec610e69/README.md

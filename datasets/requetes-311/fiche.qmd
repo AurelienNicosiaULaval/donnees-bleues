@@ -1,6 +1,9 @@
 ---
 title: "Demandes de services citoyennes 311 à Montréal"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -56,23 +63,6 @@ Une ligne n'est pas un problème municipal objectif, une intervention confirmée
 La ressource récente est trop volumineuse pour être intégrée telle quelle dans une activité d'introduction. Le script `preparation.R` lit donc le CSV complet en flux, compte les lignes et prépare un échantillon réservoir déterministe de 100 000 lignes non-Information avec la graine 311.
 
 Cette méthode rend l'activité légère tout en évitant de prendre seulement les premières lignes du fichier, qui sont uniquement des demandes d'information et ne conviennent pas aux analyses par arrondissement.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `id_unique` | Identifiant de demande | Non manquant dans l'échantillon préparé |
-| `nature` | Requête, plainte ou commentaire | Les lignes `Information` sont exclues |
-| `activite` | Type de demande | 618 activités distinctes dans l'échantillon |
-| `arrondissement` | Arrondissement administratif | 33 valeurs distinctes, incluant des regroupements administratifs |
-| `arrondissement_geo` | Arrondissement géographique | 32 valeurs distinctes non manquantes |
-| `date_creation` | Date et heure de création | Sert aux agrégations temporelles |
-| `annee_creation`, `mois_creation` | Variables temporelles préparées | Utiles pour les graphiques mensuels |
-| `provenance_originale` | Canal de provenance | Téléphone, mobile, personne, internet, courriel et autres |
-| `longitude`, `latitude` | Coordonnées publiées | 99,91 % des lignes préparées ont des coordonnées |
-| `coordonnees_disponibles` | Indicateur préparé | À filtrer avant cartographie |
-| `dernier_statut` | Statut le plus récent | Décrit le suivi administratif |
-| `delai_statut_jours` | Délai entre création et dernier statut | Variable exploratoire, sensible aux processus internes |
 
 ## RÉSULTATS R
 
@@ -238,12 +228,6 @@ ggplot(resume_activites, aes(x = reorder(activite, n), y = n)) +
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -260,9 +244,4 @@ render_dataset_minimal_result()
 - Données Québec. 2026. API CKAN, paquet `vmtl-requete-311`. <https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=vmtl-requete-311>
 - Ville de Montréal. 2026. Requêtes 3-1-1, 2022 à ce jour. <https://donnees.montreal.ca/dataset/5866f832-676d-4b07-be6a-e99c21eb17e4/resource/2cfa0e06-9be4-49a6-b7f1-ee9f2363a872/download/requetes311.csv>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

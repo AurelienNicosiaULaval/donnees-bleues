@@ -1,6 +1,9 @@
 ---
 title: "Rapports d'accident"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,32 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
+
+### Variables principales
+
+| Variable préparée | Rôle | Point de vigilance |
+|---|---|---|
+| `annee` | Année de l'accident | La fiche prépare 2022 |
+| `mois` | Mois recodé | Utile pour les séries descriptives |
+| `plage_horaire` | Intervalle de 4 heures | Pas une heure exacte |
+| `type_jour` | Semaine ou fin de semaine | Recodé à partir de `SEM` et `FDS` |
+| `gravite` | Gravité publiée | Quatre niveaux dans le fichier 2022 |
+| `accident_avec_victime` | Indicateur préparé | Vrai pour `Léger` et `Mortel ou grave` |
+| `accident_mortel_ou_grave` | Indicateur préparé | Variable de réponse possible |
+| `victimes_categorie` | Catégorie du nombre de victimes | Le code `9` signifie trois victimes ou plus |
+| `vehicules_categorie` | Catégorie du nombre de véhicules | Le code `9` signifie trois véhicules ou plus |
+| `region_administrative` | Région publiée | 17 régions dans le fichier 2022 |
+| `meteo` | Conditions météo recodées | Codes interprétés avec le PDF |
+| `surface` | État de la surface recodé | Codes interprétés avec le PDF |
+| `eclairement` | Éclairage recodé | Variable utile pour tableaux croisés |
+| `velo`, `pieton` | Indicateurs préparés | Ne mesurent pas l'exposition des cyclistes ou piétons |
+
 
 ## Ce qui a été vérifié
 
@@ -51,25 +78,6 @@ La description officielle indique que les données proviennent des rapports d'ac
 Une ligne représente un accident rapporté dans le fichier annuel 2022. La ligne contient des informations sur le moment, la gravité, le nombre codé de victimes, le nombre codé de véhicules impliqués, la région administrative et le contexte routier.
 
 Une ligne n'est pas un trajet, une personne, un véhicule-kilomètre, ni une mesure du risque d'accident. Pour parler de risque, il faudrait un dénominateur d'exposition, par exemple la circulation, la population, les trajets ou la distance parcourue.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `annee` | Année de l'accident | La fiche prépare 2022 |
-| `mois` | Mois recodé | Utile pour les séries descriptives |
-| `plage_horaire` | Intervalle de 4 heures | Pas une heure exacte |
-| `type_jour` | Semaine ou fin de semaine | Recodé à partir de `SEM` et `FDS` |
-| `gravite` | Gravité publiée | Quatre niveaux dans le fichier 2022 |
-| `accident_avec_victime` | Indicateur préparé | Vrai pour `Léger` et `Mortel ou grave` |
-| `accident_mortel_ou_grave` | Indicateur préparé | Variable de réponse possible |
-| `victimes_categorie` | Catégorie du nombre de victimes | Le code `9` signifie trois victimes ou plus |
-| `vehicules_categorie` | Catégorie du nombre de véhicules | Le code `9` signifie trois véhicules ou plus |
-| `region_administrative` | Région publiée | 17 régions dans le fichier 2022 |
-| `meteo` | Conditions météo recodées | Codes interprétés avec le PDF |
-| `surface` | État de la surface recodé | Codes interprétés avec le PDF |
-| `eclairement` | Éclairage recodé | Variable utile pour tableaux croisés |
-| `velo`, `pieton` | Indicateurs préparés | Ne mesurent pas l'exposition des cyclistes ou piétons |
 
 ## RÉSULTATS R
 
@@ -241,12 +249,6 @@ ggplot(resume_mois, aes(x = mois, y = pct_accidents_avec_victime)) +
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -264,9 +266,4 @@ render_dataset_minimal_result()
 - Société de l'assurance automobile du Québec. 2023. Rapports d'accident, CSV 2022. <https://dq-prd-bucket1.s3.ca-central-1.amazonaws.com/saaq/Rapport_Accident_2022.csv>
 - Société de l'assurance automobile du Québec. 2023. Documentation sur les variables. <https://www.donneesquebec.ca/recherche/dataset/8dd0ab9b-d45d-4526-9256-c598fbc4ff3a/resource/86cd3bcb-fe10-4ca5-992e-5bb80e5c534a/download/rapports-accident-documentation.pdf>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

@@ -1,6 +1,9 @@
 ---
 title: "Indices de défavorisation des écoles primaires du Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,13 +17,17 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header(related_resource = list(
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet(related_resource = list(
   prefix = "La ",
   href = "../ecoles-quebec/fiche.html",
   label = "fiche sur les établissements scolaires du Québec",
   suffix = " décrit les liens entre écoles publiques et immeubles scolaires. Les deux jeux ont des unités et des périmètres différents; leur rapprochement demande de vérifier les identifiants et les périodes."
 ))
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -68,24 +75,6 @@ Les indices des écoles sont ensuite classés en rang décile afin de situer cha
 Une ligne représente une école primaire publique du Québec pour l'année scolaire 2025-2026. La ligne contient le centre de services scolaire ou la commission scolaire, le code et le nom de l'école, les indices IMSE et SFR, leurs déciles, le nombre d'élèves, la variable `Diffusion` et l'année scolaire.
 
 Les lignes avec `Diffusion == "NON"` ne sont pas des observations numériques ordinaires. La description officielle indique que les écoles institutionnelles avec entente MEQ-MSSS ne sont pas diffusées et que les écoles de moins de 30 élèves présents au 30 septembre 2025 ne diffusent pas les indices. Ces lignes doivent donc être exclues d'un modèle numérique ou traitées dans une catégorie distincte.
-
-## Variables principales
-
-| Variable | Type | Description | Exemple | Point de vigilance |
-|---|---|---|---|---|
-| `Code_Cs` | numérique | Code du centre de services scolaire ou de la commission scolaire | `711000` | Identifiant administratif |
-| `Nom_Cs` | caractère | Nom du centre de services scolaire ou de la commission scolaire | `Centre de services scolaire exemple` | Ne pas utiliser pour comparer des personnes |
-| `Code_Org` | numérique | Code de l'école ou de l'organisme | `711002` | Identifiant administratif |
-| `Nom_Org` | caractère | Nom de l'école | `École primaire exemple` | Donnée publique, mais sensible en communication |
-| `IMSE` | numérique | Indice de milieu socioéconomique | `10.4` | Absent quand `Diffusion == "NON"` |
-| `Rang_Decile_IMSE` | numérique | Décile de l'IMSE | `9` | Rang relatif, pas mesure absolue |
-| `SFR` | numérique | Indice du seuil de faible revenu | `1.33` | Absent quand `Diffusion == "NON"` |
-| `Rang_Decile_SFR` | numérique | Décile du SFR | `2` | Rang relatif selon le SFR |
-| `Nbre_Eleves` | numérique | Nombre total d'élèves | `250` | Effectif de l'école, pas dénominateur de familles |
-| `Diffusion` | caractère | Indique si les indices sont diffusés | `OUI` | Définit l'échantillon analysable |
-| `Annee_Scol` | caractère | Année scolaire | `2025-2026` | Une seule année dans ce CSV |
-| `diffusion_indices` | logique | Variable locale indiquant si les indices sont diffusés | `TRUE` | Variable dérivée |
-| `groupe_imse` | caractère | Regroupement pédagogique des déciles IMSE | `Déciles 8 à 10` | Variable dérivée |
 
 ## Taille et structure
 
@@ -203,12 +192,6 @@ predictions |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -219,9 +202,4 @@ render_dataset_minimal_result()
 - Les rangs déciles sont des positions relatives; ils ne sont pas des mesures à intervalles constants.
 - Les conclusions doivent séparer performance statistique, interprétation sociale et prudence éthique.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

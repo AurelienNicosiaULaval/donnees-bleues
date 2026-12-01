@@ -2,6 +2,7 @@ source("R/utils_catalogue.R")
 source("R/utils_activities.R")
 source("R/utils_card_images.R")
 source("R/utils_site_validation.R")
+source("R/utils_editorial.R")
 
 run_quarto <- function(args) {
   status <- system2("quarto", args, stdout = TRUE, stderr = TRUE)
@@ -31,6 +32,7 @@ site_inputs <- function() {
     "lectures.qmd",
     "applications.qmd",
     "guide.qmd",
+    "conditions-utilisation.qmd",
     "charte-editoriale.qmd",
     "zero-waste.qmd",
     "activites.qmd",
@@ -49,7 +51,8 @@ site_inputs <- function() {
     list.files("datasets", pattern = "[.]qmd$", recursive = TRUE, full.names = TRUE)
   )
 
-  c(root_pages[file.exists(root_pages)], sort(nested_pages))
+  pages <- c(root_pages[file.exists(root_pages)], sort(nested_pages))
+  pages[site_page_is_published(pages)]
 }
 
 catalogue <- build_catalogue("datasets")
@@ -72,6 +75,7 @@ for (input in site_inputs()) {
 
 source("scripts/build_demonstrations.R", local = TRUE)
 source("scripts/build_news_feed.R", local = TRUE)
+prune_unpublished_site("docs", catalogue)
 postprocess_site_headings("docs")
 source("R/utils_seo.R")
 postprocess_site_seo("docs")

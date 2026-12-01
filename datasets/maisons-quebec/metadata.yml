@@ -5,6 +5,10 @@ download_url: ../../assets/data/maisons-quebec.csv
 download_filename: maisons-quebec.csv
 download_label: Télécharger les 600 maisons (CSV)
 preview_note: '120 lignes régulièrement espacées dans le CSV de 600 maisons, avec huit colonnes parmi les 19. Cet aperçu n’est pas un second échantillon aléatoire.'
+catalogue_feature_types:
+  Numériques: valeur_fonciere_cad
+  Catégorielles: lien_physique
+  Dates: date_reference_marche
 theme: Habitation et évaluation foncière
 source_name: 'Ministère des Affaires municipales et de l’Habitation (MAMH), rôle de Québec; sélection pédagogique par Aurélien Nicosia'
 source_url: https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec

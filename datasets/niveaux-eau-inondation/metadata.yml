@@ -1,6 +1,10 @@
 id: "niveaux-eau-inondation"
 title: "Niveaux d'eau lors d'une inondation"
 short_title: "Niveaux d'eau"
+catalogue_feature_types:
+  Numériques: alt_m_cgvd
+  Catégorielles: type_observation
+  Dates: date_obs
 theme: "Inondations et sécurité civile"
 source_name: "Données Québec / Ministère de la Sécurité intérieure"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/niveaux-deau-inondation-msp"

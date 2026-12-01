@@ -1,6 +1,10 @@
 id: qualite-air-horaire
 title: "Qualité de l'air au Québec"
 short_title: "Air Québec"
+catalogue_feature_types:
+  Numériques: moyenne
+  Catégorielles: contaminant
+  Dates: date
 theme: "Environnement"
 source_name: "Données Québec / MELCCFP / RSQAQ"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/rsqaq-donnees-horaires-continues"
@@ -16,7 +20,9 @@ n_rows: "457 686 lignes horaires dans le CSV 2025; 65 306 résumés journaliers 
 n_cols: "13 colonnes dans le CSV 2025; 10 colonnes dans le résumé journalier préparé"
 processed_file: "data/processed/qualite-air-horaire/resume_journalier_contaminants_2025.csv"
 preview_file: "assets/previews/qualite-air-horaire-pm25-radisson-2025.csv"
-preview_note: "Extrait public de 120 résumés journaliers de PM2.5 à la station Radisson, échantillonnés sur 2025 depuis la ressource officielle. Il sert à explorer la structure et une série temporelle; la ressource complète reste disponible à la source."
+preview_note: "Extrait public de 120 résumés journaliers de PM2.5 à la station Radisson, échantillonnés sur 2025 depuis la ressource officielle. La moyenne, la médiane, le 95e centile et le maximum y sont arrondis à trois décimales. Le CSV de la trousse conserve la précision des calculs."
+sheet:
+  preview_context: PM2,5 à la station Radisson en 2025
 contaminant_summary_file: "data/processed/qualite-air-horaire/resume_contaminants_2025.csv"
 station_summary_file: "data/processed/qualite-air-horaire/resume_stations_2025.csv"
 update_frequency: "Annuelle par ressource publiée; paquet CKAN modifié le 2026-06-19"

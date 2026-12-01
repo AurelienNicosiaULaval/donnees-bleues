@@ -40,11 +40,22 @@ editorial_duration <- function(value) {
   sub(" minutes.*$", " minutes", value)
 }
 
+site_page_is_published <- function(paths, root = ".") {
+  rules <- yaml::read_yaml(file.path(root, "_quarto.yml"))$project$render
+  paths <- sub("[.]html$", ".qmd", paths)
+  published <- rep(TRUE, length(paths))
+  for (rule in substring(rules[startsWith(rules, "!")], 2L)) {
+    published <- published & !grepl(utils::glob2rx(rule), paths)
+  }
+  published
+}
+
 editorial_dataset_metadata <- function(root = ".") {
   paths <- list.files(file.path(root, "datasets"), pattern = "^metadata[.]yml$",
                      recursive = TRUE, full.names = TRUE)
   items <- lapply(paths, yaml::read_yaml)
-  setNames(items, vapply(items, function(item) item$id, character(1)))
+  names(items) <- vapply(items, function(item) item$id, character(1))
+  items[site_page_is_published(file.path("datasets", names(items), "fiche.qmd"), root)]
 }
 
 editorial_sources <- function(metadata) {

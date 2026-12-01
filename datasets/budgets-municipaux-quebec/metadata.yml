@@ -1,6 +1,10 @@
 id: budgets-municipaux-quebec
 title: "Profil financier des municipalités locales du Québec"
 short_title: "Profil financier"
+catalogue_feature_types:
+  Numériques: population
+  Catégorielles: type_organisme
+  Dates: access_date
 theme: "Finances et fiscalité municipales"
 source_name: "Données Québec / Ministère des Affaires municipales et de l'Habitation"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/profil-financier-des-municipalites-locales"

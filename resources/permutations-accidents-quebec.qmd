@@ -26,7 +26,7 @@ render_resource_notice_identity("permutations-accidents-quebec")
 
 # Deux proportions, un écart à comprendre
 
-Comparer la présence de victimes parmi les accidents rapportés en semaine et la fin de semaine. Mélanger les statuts, observer les écarts et discuter ce qu’une p-valeur permet de conclure.
+Comparer la présence de victimes parmi les [accidents rapportés en semaine et la fin de semaine](../datasets/rapports-accident/fiche.qmd). Mélanger les statuts, observer les écarts et discuter ce qu’une p-valeur permet de conclure.
 
 ::: {.tool-actions}
 [Ouvrir l’application](https://donneesbleues.ca/outils/permutations-accidents/){.dataset-button}

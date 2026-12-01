@@ -1,6 +1,9 @@
 id: pyramides-ages
 title: "Pyramides des âges au Canada et au Québec"
 short_title: "Pyramides des âges"
+catalogue_feature_types:
+  Numériques: population
+  Catégorielles: gender
 theme: "Démographie"
 source_name: "Statistique Canada"
 source_url: "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1710000501"

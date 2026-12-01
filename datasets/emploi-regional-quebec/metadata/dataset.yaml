@@ -5,9 +5,9 @@ source_url: "https://statistique.quebec.ca/fr/document/population-active-emploi-
 source_resource_url: "https://statistique.quebec.ca/fr/produit/tableau/caracteristiques-du-marche-du-travail-donnees-mensuelles-desaisonnalisees-regions-administratives-et-ensemble-du-quebec"
 source_data_url: "https://statistique.quebec.ca/docs-ken/multimedia/Fichier_complet_916.xlsx"
 license: "Reproduction de l'information du site de l'Institut de la statistique du Québec interdite sauf permission écrite."
-update_frequency: "Mensuelle; tableau officiel mis à jour le 5 juin 2026"
+update_frequency: "Mensuelle"
 geographic_coverage: "Régions administratives et ensemble du Québec"
-temporal_coverage: "Janvier 2011 à mai 2026 dans le fichier vérifié le 2026-06-20"
+temporal_coverage: "Janvier 2011 à octobre 2026 dans le fichier vérifié le 2026-12-01"
 unit: "Combinaison indicateur, territoire et mois"
 variables:
   - name: "indicateur"

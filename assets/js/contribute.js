@@ -6,6 +6,17 @@
   const emailLink = document.getElementById('contribution-email');
   const endpoint = form.dataset.endpoint;
   const submit = form.querySelector('[type=submit]');
+  const subjects = form.elements.namedItem('themes');
+  const newSubject = form.elements.namedItem('new_subject');
+  function showSubjectField() {
+    const proposing = subjects.value === '__new__';
+    document.getElementById('contribution-new-subject').hidden = !proposing;
+    newSubject.disabled = !proposing;
+    newSubject.required = proposing;
+  }
+  subjects.addEventListener('change', showSubjectField);
+  window.addEventListener('pageshow', showSubjectField);
+  showSubjectField();
   if (endpoint) {
     submit.textContent = 'Envoyer la proposition';
     status.textContent = 'Votre proposition sera envoyée à info@donneesbleues.ca lorsque vous cliquerez sur Envoyer.';
@@ -14,8 +25,10 @@
     event.preventDefault();
     if (!form.reportValidity()) return;
     const values = Object.fromEntries(new FormData(form));
+    if (subjects.value === '__new__') values.themes = newSubject.value.trim() + ' (nouveau sujet proposé)';
+    delete values.new_subject;
     const displayValues = {...values, type: form.elements.namedItem('type').selectedOptions[0].textContent};
-    const labels = {name:'Nom', email:'Courriel', type:'Type', title:'Titre', url:'Lien', author:'Auteur ou organisme', themes:'Thèmes', courses:'Cours et établissement', message:'Description'};
+    const labels = {name:'Nom', email:'Courriel', type:'Type', title:'Titre', url:'Lien', author:'Auteur ou organisme', themes:'Sujet', courses:'Cours et établissement', message:'Description'};
     const body = Object.entries(labels).map(([key,label]) => `${label} : ${displayValues[key] || 'Non renseigné'}`).join('\n\n');
     output.value = body;
     document.getElementById('contribution-draft').hidden = false;

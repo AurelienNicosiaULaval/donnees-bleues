@@ -1,6 +1,9 @@
 ---
 title: "Suivi de la qualité de l'eau du fleuve et des rivières"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -52,26 +59,6 @@ La description officielle indique que les réseaux de suivi visent à caractéri
 Dans la table préparée `stations_qualite_eau_aires.csv`, une ligne représente une station de suivi pour une année de fin de période, enrichie par les variables disponibles de l'aire de drainage.
 
 Une ligne n'est pas une mesure brute prise une journée donnée. Les variables comme `ptot_med_mgl`, `ntot_med_mgl`, `nox_med_mgl`, `chla_med_ugl`, `cf_med_ufc` et `iqbp_med` sont des indicateurs agrégés. Les interprétations doivent donc rester descriptives, surtout lorsque les stations n'ont pas les mêmes périodes d'observation.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `no_bqma` | Identifiant de station | Clé principale pour regrouper les observations |
-| `hydronyme` | Nom du cours d'eau | 16 valeurs manquantes dans la table préparée |
-| `type_station` | Type de station | Trois codes observés : RR, AU et RF |
-| `type_suivi` | Durée ou forme du suivi | 12 mois, 8 mois, 6 mois ou autre |
-| `annee` | Année de fin de suivi | Période couverte de 2000 à 2024 |
-| `iqbp_med` | Indice médian IQBP | Score de 0 à 98 dans la table préparée |
-| `ptot_med_mgl` | Phosphore total médian en mg/l | 12 valeurs manquantes, distribution très asymétrique |
-| `ntot_med_mgl` | Azote total médian en mg/l | 237 valeurs manquantes |
-| `nox_med_mgl` | Nitrites et nitrates médians en mg/l | Aucune valeur manquante dans la table préparée |
-| `chla_med_ugl` | Chlorophylle a médiane en microgrammes/l | 86 valeurs manquantes |
-| `cf_med_ufc` | Coliformes fécaux médians en UFC/100 ml | Variable très asymétrique |
-| `latitude`, `longitude` | Coordonnées de station | Coordonnées complètes dans les 6 990 lignes préparées |
-| `bv_n1m` | Bassin versant de niveau 1 | 887 valeurs non renseignées |
-| `superf_tot_km2` | Superficie totale drainée | Disponible après jointure avec `ad_s.csv` |
-| `pc_agricole` | Pourcentage agricole de l'aire de drainage | Variable de contexte, pas une preuve causale |
 
 ## RÉSULTATS R
 
@@ -229,12 +216,6 @@ stations |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -251,9 +232,4 @@ render_dataset_minimal_result()
 - Données Québec. API CKAN `package_show` pour le paquet `suivi-physicochimique-des-rivieres-et-du-fleuve`. Consulté le 2026-06-21. <https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=suivi-physicochimique-des-rivieres-et-du-fleuve>
 - MELCCFP. ZIP CSV IQBP publié dans Données Québec. Consulté le 2026-06-21. <https://stqc380donopppdtce01.blob.core.windows.net/donnees-ouvertes/IQBP/DQ/IQBP_csv.zip>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

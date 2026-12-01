@@ -4,6 +4,8 @@ toc: false
 body-classes: hub-page
 page-layout: full
 embed-resources: true
+execute:
+  freeze: false
 ---
 
 ```{r}
@@ -14,37 +16,54 @@ library(yaml)
 library(htmltools)
 source("R/utils_catalogue_ui.R")
 source("R/utils_card_images.R")
+source("R/utils_dataset_index.R")
 catalogue <- read_csv("data/metadata/catalogue.csv", show_col_types = FALSE)
 metadata <- editorial_dataset_metadata()
-subjects <- lapply(catalogue$theme, catalogue_group, field = "subjects")
-concepts <- lapply(catalogue$concepts, catalogue_group, field = "concepts")
-levels <- lapply(catalogue$level_ids, catalogue_level)
+catalogue <- catalogue[catalogue$id %in% names(metadata), ]
+navigation <- catalogue_navigation()
+entries <- lapply(metadata, function(m) dataset_index_entry(m, dataset_kit_receipt(m, list(root = ".")), navigation$subjects))
+months <- sort(unique(vapply(entries, "[[", character(1), "month")), decreasing = TRUE)
+unique_terms <- function(field) sort(unique(unlist(lapply(entries, "[[", field), use.names = FALSE)))
+filters <- list(
+  list(name = "keyword", label = "Mots-clés", type = "search", values = unique_terms("keyword"), hint = "Ex. : cartographie"),
+  list(name = "attribute", label = "Nom de variable", type = "search", values = unique_terms("attribute"), hint = "Ex. : latitude"),
+  list(name = "theme", label = "Sujet", values = sort(unique(unlist(lapply(entries, "[[", "subjects"), use.names = FALSE)))),
+  list(name = "rows", label = "Nombre de lignes", type = "range", values = unique_terms("rows")),
+  list(name = "columns", label = "Nombre de colonnes", type = "range", values = unique_terms("columns")),
+  list(name = "feature", label = "Variables présentes dans le jeu de données", type = "features", values = dataset_feature_choices),
+  list(name = "added", label = "Date d’ajout", values = setNames(months,
+    vapply(paste0(months, "-01"), function(date) sub("^1 ", "", resource_date_label(date)), character(1)))))
 cat('<section class="catalogue-page catalogue-editorial" data-resource-catalogue="donnees">',
-    '<header><h1>Jeux de données</h1><p>Trouver des données par sujet, notion et niveau, puis choisir leur ordre d’affichage.</p></header>')
-catalogue_controls('donnees', nrow(catalogue), catalogue_filter_definitions(
-  unlist(subjects), unlist(concepts), unlist(levels)))
+    '<header><h1>Jeux de données</h1></header><div class="dataset-browser">')
+catalogue_controls("donnees", nrow(catalogue), filters)
 cat('<div class="dataset-grid" data-catalogue-results>')
 for (i in seq_len(nrow(catalogue))) {
-  row <- catalogue[i, ]; item <- metadata[[row$id]]
+  row <- catalogue[i, ]; item <- metadata[[row$id]]; entry <- entries[[row$id]]
   href <- sub('[.]qmd$', '.html', row$fiche)
   image <- card_image_path(row$id)
   if (is.na(image)) image <- 'assets/cards/catalogue.png'
   image_style <- if (identical(item$card_image_fit, 'contain')) ' style="object-fit: contain"' else ''
-  attrs <- catalogue_attributes(c(title=row$title, theme=paste(subjects[[i]],collapse='||'), level=paste(levels[[i]],collapse='||'),
-    concept=paste(concepts[[i]],collapse='||'), 'date-added'=item$date_added, 'date-updated'=item$date_updated,
+  attrs <- catalogue_attributes(c(title=row$title, theme=paste(entry$subjects,collapse='||'),
+    keyword=paste(entry$keyword, collapse='||'), attribute=paste(entry$attribute, collapse='||'),
+    feature=paste(entry$feature, collapse='||'),
+    'rows-count'=if (is.na(entry$rows)) '' else as.character(entry$rows),
+    'columns-count'=if (is.na(entry$columns)) '' else as.character(entry$columns), added=entry$month, 'date-added'=item$date_added, 'date-updated'=item$date_updated,
     search=paste(row$title,row$short_title,item$summary,row$theme,row$source_name,row$geography,
-                 row$unit,row$concepts,row$search_aliases,row$license,row$contributor_name)))
+                 paste(entry$subjects, collapse=" "),row$unit,row$concepts,row$search_aliases,row$license,row$contributor_name,
+                 paste(c(entry$keyword, entry$attribute), collapse=" "))))
   cat('<article class="dataset-card" data-catalogue-card', attrs, '>',
       '<a class="dataset-media" href="',catalogue_escape(href),'" aria-label="',catalogue_escape(row$title),'"><img src="',catalogue_escape(image),
       '" alt="" loading="lazy" width="640" height="360"',image_style,'></a><div class="dataset-card-body">',
-      resource_type_badge('donnees'),
+      '<div class="dataset-topics">', dataset_topic_links(entry, 'catalogue.html'), '</div>',
       '<h2><a href="',catalogue_escape(href),'">',catalogue_escape(row$title),'</a></h2>',
       '<p class="dataset-card-description">',catalogue_escape(item$summary),'</p>',
-      '<p class="dataset-card-context">',catalogue_escape(row$geography),' · ',catalogue_escape(row$level),'</p>',
+      if (is.na(entry$rows) || is.na(entry$columns)) paste0('<p class="dataset-card-context">', catalogue_escape(entry$scope), '</p>') else
+        paste0('<p class="dataset-card-context">', dataset_number(entry$rows), ' lignes · ', dataset_number(entry$columns), ' colonnes</p>'),
+      '<p class="dataset-card-context">Ajouté le ', resource_date_label(item$date_added), '</p>',
       '<p class="dataset-card-source">Source : ',catalogue_escape(paste(editorial_sources(item),collapse='; ')),'</p>',
       '<a class="dataset-action" href="',catalogue_escape(href),'">Consulter la fiche</a></div></article>',sep='')
 }
-cat('</div><p class="catalogue-empty" data-empty-catalogue hidden>Aucune fiche ne correspond aux filtres actuels.</p></section>')
+cat('</div><p class="catalogue-empty" data-empty-catalogue hidden>Aucune fiche ne correspond aux filtres actuels.</p></div></div></section>')
 ```
 
 [Crédits des images](credits-images.qmd)

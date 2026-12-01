@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     status.className = 'dataset-download-status';
     status.setAttribute('role', 'status');
     status.hidden = true;
-    link.closest('.dataset-hero-actions').after(status);
+    link.closest('.dataset-hero-actions, .sheet-actions').after(status);
     let pending = false;
 
     link.addEventListener('click', async event => {
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link.setAttribute('aria-busy', 'true');
       link.textContent = 'Téléchargement en cours…';
       status.hidden = false;
-      status.textContent = 'Préparation du fichier CSV…';
+      status.textContent = 'Préparation du fichier…';
       try {
         // L’attribut download seul est ignoré pour les fichiers d’un autre domaine.
         // Le fichier est récupéré sans transformation, puis enregistré depuis une URL locale.

@@ -1,3 +1,11 @@
+preview_row_limit <- function(metadata) {
+  limit <- metadata$publication$preview_max_rows
+  if (is.null(limit)) return(120L)
+  if (length(limit) != 1L || !is.numeric(limit) || !is.finite(limit) || limit < 2 || limit != floor(limit))
+    stop("Nombre de lignes d’aperçu invalide pour ", metadata$id, call. = FALSE)
+  limit
+}
+
 # La publication est déclarée dans chaque fiche; aucun droit n'est inféré d'un nom de licence.
 validate_publication_policy <- function(metadata) {
   policy <- metadata$publication
@@ -27,7 +35,7 @@ validate_public_preview <- function(metadata, file = preview_path(metadata)) {
   }
   if (!file.exists(file)) stop("Extrait absent : ", metadata$id, call. = FALSE)
   data <- readr::read_csv(file, show_col_types = FALSE)
-  if (nrow(data) < 2L || nrow(data) > 120L ||
+  if (nrow(data) < 2L || nrow(data) > preview_row_limit(metadata) ||
       !identical(names(data), unlist(metadata$publication$preview_columns, use.names = FALSE))) {
     stop("L'extrait ne respecte pas les colonnes et la taille déclarées : ", metadata$id, call. = FALSE)
   }

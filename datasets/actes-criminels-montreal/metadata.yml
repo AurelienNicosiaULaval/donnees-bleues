@@ -1,6 +1,10 @@
 id: "actes-criminels-montreal"
 title: "Actes criminels enregistrés à Montréal"
 short_title: "Actes criminels"
+catalogue_feature_types:
+  Numériques: annee
+  Catégorielles: categorie
+  Dates: date
 theme: "Sécurité publique"
 source_name: "Données Québec / Ville de Montréal / SPVM"
 source_url: "https://www.donneesquebec.ca/recherche/dataset/vmtl-actes-criminels"

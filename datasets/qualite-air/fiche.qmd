@@ -1,6 +1,9 @@
 ---
 title: "Stations du réseau de qualité de l'air du Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -52,21 +59,6 @@ La page du MELCCFP indique que le réseau produit des données sur la qualité d
 Une ligne représente une station de mesure incluse dans le répertoire public RSQAQ. La ligne contient un identifiant, un nom, une région administrative codée, une municipalité, un type de milieu, des dates d'ouverture et de fermeture, puis des coordonnées.
 
 Une ligne n'est pas une observation de pollution, une mesure horaire, un indice de qualité de l'air, ni une estimation d'exposition de la population.
-
-## Variables principales
-
-| Variable préparée | Rôle | Point de vigilance |
-|---|---|---|
-| `station_id` | Identifiant numérique de la station | Clé de référence |
-| `station_name` | Nom de la station | Variable descriptive |
-| `region_code` | Code de région administrative | 16 régions sont représentées dans le CSV |
-| `region_administrative` | Nom ajouté dans la préparation | Dérivé du code officiel |
-| `municipalite` | Municipalité publiée | Une valeur manquante |
-| `type_milieu` | Agricole, forêt ou urbain | Catégorie principale pour les résumés |
-| `date_ouverture` | Date d'ouverture | Première date observée : 1975-01-01 |
-| `date_fermeture` | Date de fermeture | Manquante pour 51 stations |
-| `station_sans_date_fermeture` | Indicateur préparé | Règle de travail, pas preuve administrative indépendante |
-| `latitude`, `longitude` | Coordonnées | Utiles pour une carte de points |
 
 ## RÉSULTATS R
 
@@ -189,12 +181,6 @@ ggplot(
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -211,9 +197,4 @@ render_dataset_minimal_result()
 - Données Québec. 2026. API CKAN du paquet RSQAQ - Stations de la qualité de l'air. <https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=rsqaq-stations>
 - Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs. 2026. Réseau de surveillance de la qualité de l'air du Québec. <https://www.environnement.gouv.qc.ca/air/reseau-surveillance/Carte.asp>
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

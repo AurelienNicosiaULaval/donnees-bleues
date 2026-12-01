@@ -32,6 +32,8 @@ render_activity_resources()
 
 Cette activité utilise la fiche [Cohortes de diplomation](fiche.qmd). Unité : Une cohorte suivie jusqu’à une année scolaire de fin de suivi, avec deux taux de diplomation.
 
+La version vérifiée le 1er décembre 2026 couvre 14 cohortes, jusqu’à l’année de fin de suivi 2024-2025.
+
 Source : [Institut de la statistique du Québec](https://statistique.quebec.ca/fr/produit/publication/indicateurs-progres-ecart-diplomation). Les dates de préparation, les fichiers et les conditions de réutilisation sont indiqués dans la trousse.
 
 ## Consignes

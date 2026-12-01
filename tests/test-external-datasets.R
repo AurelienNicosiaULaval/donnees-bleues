@@ -24,7 +24,7 @@ local({
   on.exit(assign("dataset_current_context", original_context, envir = .GlobalEnv))
   assign("dataset_current_context", function() list(root = ".", relative_root = "../..",
     dataset_dir = "datasets/hydro-quebec-temperature"), envir = .GlobalEnv)
-  html <- paste(capture.output({render_dataset_detail_header(); render_dataset_detail_footer()}), collapse = "\n")
+  html <- paste(capture.output({render_dataset_detail_header(); render_dataset_after_variables(); render_dataset_detail_footer()}), collapse = "\n")
   doc <- xml2::read_html(html)
   links <- xml2::xml_attr(xml2::xml_find_all(doc, "//a"), "href")
   stopifnot(metadata$download_url %in% links,

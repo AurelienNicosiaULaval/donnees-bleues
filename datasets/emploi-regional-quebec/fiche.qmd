@@ -1,6 +1,9 @@
 ---
 title: "Emploi régional au Québec"
 page-layout: full
+format:
+  html:
+    section-divs: false
 toc: false
 execute:
   freeze: false
@@ -14,8 +17,12 @@ body-classes: hub-page resource-page dataset-resource
 #| results: asis
 source_path <- if (file.exists("R/utils_dataset_page.R")) "R/utils_dataset_page.R" else "../../R/utils_dataset_page.R"
 source(source_path)
-render_dataset_detail_header()
+source(file.path(dataset_current_context()$root, "R/utils_dataset_sheet.R"))
+render_dataset_sheet()
 ```
+
+<details id="documentation">
+<summary>Documentation et analyses</summary>
 
 ## Ce qui a été vérifié
 
@@ -25,12 +32,10 @@ render_dataset_detail_header()
 | Tableau retenu | Tableau 916, données mensuelles désaisonnalisées, régions administratives et ensemble du Québec |
 | Fichier officiel | `Fichier_complet_916.xlsx` |
 | Producteur statistique | Statistique Canada, Enquête sur la population active; adaptation par l'Institut de la statistique du Québec |
-| Mise à jour du tableau | 5 juin 2026 |
-| Dernière modification du XLSX observée | 8 juin 2026 |
-| Taille officielle observée | 213 855 octets |
+| Taille officielle observée | 218 441 octets |
 | Feuilles d'indicateurs | 8 |
 | Feuille de notes | 1 |
-| Préparation locale | 25 160 observations, 12 colonnes, format long |
+| Préparation locale | 25 840 observations, 12 colonnes, format long |
 
 ## Source et conditions
 
@@ -42,7 +47,7 @@ render_dataset_detail_header()
 | XLSX officiel | <https://statistique.quebec.ca/docs-ken/multimedia/Fichier_complet_916.xlsx> |
 | Conditions de reproduction | Reproduction de l'information du site de l'ISQ interdite sauf permission écrite. Voir la page droits d'auteur de l'ISQ. |
 | Redistribution locale | Le XLSX brut et le CSV préparé sont utilisés localement; ils ne sont pas suivis par Git. |
-| Date d'accès | 2026-06-20 |
+| Date d'accès | 2026-12-01 |
 | Statut | source officielle vérifiée; fichier XLSX complet du tableau 916 préparé localement |
 
 ## Ce que représente une ligne
@@ -55,36 +60,19 @@ Dans la table préparée, une ligne représente une combinaison de trois éléme
 
 La table n'est donc pas une table de personnes. Elle contient des estimations agrégées issues de l'Enquête sur la population active. L'interprétation doit rester descriptive, surtout pour les régions où les estimations du chômage sont moins stables.
 
-Le fichier officiel contient 185 mois, de janvier 2011 à mai 2026. Pour chaque mois, il donne les valeurs du Québec et de 16 territoires régionaux, dont un territoire combiné `Côte-Nord et Nord-du-Québec`.
-
-## Variables principales
-
-| Variable | Type | Description | Exemple | Point de vigilance |
-|---|---|---|---|---|
-| `indicateur` | caractère | Feuille d'origine du XLSX | `Taux de chômage` | Huit indicateurs distincts |
-| `date` | date | Premier jour du mois de référence | `2026-05-01` | Sert à ordonner les séries |
-| `periode_source` | caractère | Libellé source de la période | `Mai 20263` | Peut inclure un appel de note |
-| `annee` | entier | Année extraite du libellé source | `2026` | Variable dérivée |
-| `mois` | entier | Mois extrait du libellé source | `5` | Variable dérivée |
-| `mois_nom` | caractère | Mois en français | `Mai` | Utile pour l'affichage |
-| `appel_note_periode` | caractère | Appel de note accolé à la période, si présent | `3` | Signale une note méthodologique |
-| `territoire` | caractère | Québec ou région administrative | `Montréal` | `Côte-Nord et Nord-du-Québec` est combiné |
-| `unite` | caractère | Unité de mesure | `k`, `%` | `k` signifie milliers de personnes |
-| `valeur_brute` | caractère | Valeur telle que lue dans le XLSX | `3,2*` | Conserve les marques de qualité |
-| `indicateur_qualite` | caractère | Code de qualité extrait de la valeur | `*`, `F` | `F` devient une valeur numérique manquante |
-| `valeur` | numérique | Valeur analysable en R | `3.2` | À interpréter avec `unite` |
+Le fichier officiel contient 190 mois, de janvier 2011 à octobre 2026. Pour chaque mois, il donne les valeurs du Québec et de 16 territoires régionaux, dont un territoire combiné `Côte-Nord et Nord-du-Québec`.
 
 ## Taille et structure
 
 | Élément | Information |
 |---|---|
-| Nombre de lignes préparées | 25 160 observations |
+| Nombre de lignes préparées | 25 840 observations |
 | Nombre de colonnes préparées | 12 |
 | Indicateurs | 8 |
 | Territoires | 17 |
-| Périodes mensuelles | 185 |
+| Périodes mensuelles | 190 |
 | Première période | Janvier 2011 |
-| Dernière période | Mai 2026 |
+| Dernière période | Octobre 2026 |
 | Structure | Table longue : indicateur, territoire, période, valeur |
 | Format officiel | XLSX |
 | Format préparé local | CSV ignoré par Git dans `data/processed/emploi-regional-quebec/` |
@@ -102,42 +90,41 @@ Les codes de qualité sont essentiels : `F` indique une estimation trop peu fiab
 
 | Contrôle | Résultat calculé sur le XLSX officiel |
 |---|---:|
-| Lignes préparées | 25 160 |
+| Lignes préparées | 25 840 |
 | Colonnes préparées | 12 |
 | Indicateurs | 8 |
 | Territoires | 17 |
-| Mois | 185 |
+| Mois | 190 |
 | Première date | 2011-01-01 |
-| Dernière date | 2026-05-01 |
+| Dernière date | 2026-10-01 |
 | Valeurs avec code `*` | 130 |
-| Valeurs avec code `F` | 12 |
-| Valeurs numériques manquantes après préparation | 12 |
+| Valeurs avec code `F` | 16 |
+| Valeurs numériques manquantes après préparation | 16 |
 
-## Valeurs du Québec en mai 2026
+## Valeurs du Québec en octobre 2026
 
 | Indicateur | Valeur | Unité |
 |---|---:|---|
-| Population active | 4 878,0 | k |
-| Emploi | 4 597,8 | k |
-| Emploi à temps plein | 3 692,3 | k |
-| Emploi à temps partiel | 905,5 | k |
-| Chômage | 280,2 | k |
-| Taux d'activité | 64,3 | % |
-| Taux d'emploi | 60,6 | % |
+| Population active | 4 836,2 | k |
+| Emploi | 4 558,3 | k |
+| Emploi à temps plein | 3 686,7 | k |
+| Emploi à temps partiel | 871,6 | k |
+| Chômage | 278,0 | k |
+| Taux d'activité | 63,8 | % |
+| Taux d'emploi | 60,2 | % |
 | Taux de chômage | 5,7 | % |
 
-## Taux de chômage les plus élevés en mai 2026
+## Taux de chômage les plus élevés en octobre 2026
 
 | Territoire | Taux de chômage |
 |---|---:|
-| Montréal | 8,2 % |
-| Gaspésie-Îles-de-la-Madeleine | 8,1 % |
-| Outaouais | 6,7 % |
-| Mauricie | 6,4 % |
-| Laurentides | 6,1 % |
-| Québec | 5,7 % |
+| Gaspésie–Îles-de-la-Madeleine | 12,1 % |
+| Montréal | 8,9 % |
+| Laval | 7,9 % |
+| Outaouais | 6,0 % |
+| Bas-Saint-Laurent | 5,3 % |
 
-Ces valeurs décrivent le mois de mai 2026 dans le tableau préparé. Elles ne démontrent pas une cause économique et ne doivent pas être comparées sans tenir compte de la précision des estimations.
+Ces valeurs décrivent le mois d’octobre 2026 dans le tableau préparé. Elles ne démontrent pas une cause économique et ne doivent pas être comparées sans tenir compte de la précision des estimations.
 
 ## Code R minimal
 
@@ -177,12 +164,6 @@ emploi |>
 ```
 
 
-```{r}
-#| label: dataset-minimal-result
-#| echo: false
-#| results: asis
-render_dataset_minimal_result()
-```
 
 ## Limites et précautions
 
@@ -193,9 +174,4 @@ render_dataset_minimal_result()
 - Les données ne suffisent pas à expliquer les causes des différences régionales.
 - Le fichier préparé est une aide pédagogique locale; la reproduction de l'information de l'ISQ demande une permission écrite.
 
-```{r}
-#| label: dataset-detail-footer
-#| echo: false
-#| results: asis
-render_dataset_detail_footer()
-```
+</details>

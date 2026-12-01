@@ -1,3 +1,19 @@
+prune_unpublished_site <- function(output_dir, catalogue) {
+  retired <- catalogue$id[!site_page_is_published(catalogue$fiche)]
+  files <- list.files(output_dir, recursive = TRUE)
+  # Seules les copies du rendu sont retirées. Les trousses sources restent dans le dépôt.
+  retired_asset <- sub("[.].*$", "", basename(files)) %in% retired
+  drop <- !site_page_is_published(files) | retired_asset
+  if (any(drop)) stopifnot(all(file.remove(file.path(output_dir, files[drop]))))
+  index <- file.path(output_dir, "search.json")
+  if (file.exists(index)) {
+    entries <- jsonlite::read_json(index)
+    paths <- vapply(entries, function(x) sub("[?#].*$", "", x$href), character(1))
+    keep <- site_page_is_published(paths)
+    if (any(!keep)) jsonlite::write_json(entries[keep], index, auto_unbox = TRUE, pretty = TRUE)
+  }
+}
+
 site_documented_paths <- function(path) {
   if (!file.exists(path)) stop("Document introuvable : ", path, call. = FALSE)
 
