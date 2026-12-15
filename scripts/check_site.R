@@ -191,7 +191,12 @@ stopifnot(!anyDuplicated(targets), setequal(targets, vapply(activities, '[[', ''
 for (doc in documents) stopifnot(!length(xml2::xml_find_all(doc, '//*[@data-sort]')))
 for (field in c("level", "theme", "concept")) {
   group <- xml2::xml_find_first(activity_hub, sprintf('//fieldset[@data-choices="%s"]', field))
-  stopifnot(identical(xml2::xml_attr(group, 'data-match'), if (field == 'concept') 'all' else 'any'),
+  toggle <- xml2::xml_find_first(group, '../button')
+  stopifnot(!is.na(xml2::xml_attr(group, 'hidden')),
+            identical(xml2::xml_attr(toggle, 'aria-expanded'), 'false'),
+            identical(xml2::xml_attr(toggle, 'aria-controls'), xml2::xml_attr(group, 'id')),
+            identical(xml2::xml_text(toggle), 'Tous'),
+            identical(xml2::xml_attr(group, 'data-match'), if (field == 'concept') 'all' else 'any'),
             length(xml2::xml_find_all(group, './/input[@type="checkbox"]')) > 1L)
 }
 source('R/utils_contribution_models.R')

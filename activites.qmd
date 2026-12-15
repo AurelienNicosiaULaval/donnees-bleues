@@ -23,7 +23,6 @@ filters <- c(list(
   list(name = "type", label = "Type d’activité", values = setNames(names(activity_paths), activity_paths)),
   list(name = "level", label = "Niveau d’enseignement", values = setNames(names(school_levels), school_levels))),
   catalogue_filter_definitions(unlist(subjects), unlist(concepts)))
-filters[[3]]$values <- sort(unique(unlist(subjects)))
 cat('<section class="activities-page catalogue-editorial" id="catalogue-activites" data-resource-catalogue="activite">',
     '<header><h1>Activités pédagogiques</h1></header><div class="activity-browser">')
 catalogue_controls("activite", length(items), filters)

@@ -77,18 +77,22 @@ dataset_catalogue_filter <- function(filter) {
 
 activity_choices <- function(filter) {
   key <- filter$name
+  id <- paste0("activite-", key)
   all <- identical(key, "concept")
   options <- filter$values
   if (is.null(names(options))) names(options) <- options
-  cat('<fieldset class="activity-choices" data-choices="', key, '" data-match="', if (all) 'all' else 'any',
-      '"><legend>', catalogue_escape(filter$label), '</legend>', sep = '')
+  cat('<div class="activity-dropdown"><label for="', id, '">', catalogue_escape(filter$label), '</label>',
+      '<button id="', id, '" type="button" aria-expanded="false" aria-controls="', id, '-choices">Tous</button>',
+      '<fieldset hidden id="', id, '-choices" class="activity-choices" data-choices="', key,
+      '" data-match="', if (all) 'all' else 'any', '"><legend class="visually-hidden">',
+      catalogue_escape(filter$label), '</legend>', sep = '')
   if (all) cat('<p>Toutes les notions cochées doivent être présentes.</p>')
   if (key == "level") cat('<p>Les niveaux suggérés servent à orienter la recherche.</p>')
   for (name in names(options)) {
     cat('<label><input type="checkbox" name="', key, '" value="',
         catalogue_escape(options[[name]]), '">', catalogue_escape(name), '</label>', sep = '')
   }
-  cat('</fieldset>')
+  cat('</fieldset></div>')
 }
 
 catalogue_controls <- function(kind, count, filters) {

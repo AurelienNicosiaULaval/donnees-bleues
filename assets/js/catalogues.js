@@ -86,11 +86,45 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
   const filters = [...root.querySelectorAll('[data-filter]')];
   const cards = [...root.querySelectorAll('[data-catalogue-card]')];
   const groups = [...root.querySelectorAll('[data-choices]')].map(panel => ({
+    panel, button: panel.parentElement.querySelector('button'),
     key: panel.dataset.choices,
     all: panel.dataset.match === 'all',
     choices: [...panel.querySelectorAll('input[type="checkbox"]')]
   }));
   const choices = groups.flatMap(group => group.choices);
+  function closeChoices() {
+    for (const {panel, button} of groups) {
+      panel.hidden = true;
+      button.setAttribute('aria-expanded', 'false');
+    }
+  }
+  for (const {panel, button} of groups) {
+    button.addEventListener('click', () => {
+      const open = panel.hidden;
+      closeChoices();
+      if (!open) return;
+      panel.hidden = false;
+      button.setAttribute('aria-expanded', 'true');
+      const rect = button.getBoundingClientRect();
+      const below = window.innerHeight - rect.bottom;
+      panel.classList.toggle('above', below < panel.offsetHeight + 5 && rect.top - 85 > below);
+      button.focus({preventScroll: true});
+    });
+    panel.parentElement.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !panel.hidden) {
+        event.preventDefault();
+        closeChoices();
+        button.focus();
+      }
+    });
+  }
+  if (groups.length) {
+    for (const event of ['pointerdown', 'focusin']) {
+      document.addEventListener(event, e => {
+        if (!groups.some(({panel}) => !panel.hidden && panel.parentElement.contains(e.target))) closeChoices();
+      });
+    }
+  }
   const count = root.querySelector('[data-result-count]');
   const empty = root.querySelector('[data-empty-catalogue]');
   const active = root.querySelector('[data-active-filters]');
@@ -181,9 +215,12 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
   function update() {
     const words = normalize(query.value).split(/\s+/).filter(Boolean);
     const selectedTypes = typeChoices.filter(field => field.checked);
-    const applied = groups.map(({key, all, choices}) => ({
-      key, all, selected: choices.filter(field => field.checked)
-    })).filter(group => group.selected.length);
+    const applied = groups.map(({key, all, choices, button}) => {
+      const selected = choices.filter(field => field.checked);
+      button.textContent = selected.length === 0 ? 'Tous' : selected.length === 1
+        ? selected[0].labels[0].textContent.trim() : `${selected.length} choix`;
+      return {key, all, selected};
+    }).filter(group => group.selected.length);
     let visible = 0;
     for (const card of cards) {
       const present = tokens(card.dataset.feature);
@@ -213,7 +250,7 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
       field.checked = false;
       update();
       field.closest('details').open = true;
-      field.focus();
+      (field.closest('.activity-dropdown')?.querySelector('button') || field).focus();
     }));
     ranges.forEach(range => range.chip(addChip));
     Object.entries(legacy).forEach(([key, value]) => {
