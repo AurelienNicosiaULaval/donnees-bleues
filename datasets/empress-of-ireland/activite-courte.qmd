@@ -20,7 +20,7 @@ render_activity_header()
 
 ## Préparation enseignante
 
-Explorer la survie selon la classe et les catégories historiques d'âge et de sexe, en utilisant correctement des effectifs regroupés. Durée indicative : 60 à 90 minutes; le prolongement de régression est facultatif. L'activité est exécutée techniquement, mais n'a pas été testée en classe.
+Explorer la survie selon la classe et les catégories historiques d'âge et de sexe, en utilisant correctement des effectifs regroupés. Le prolongement de régression est facultatif. L'activité est exécutée techniquement, mais n'a pas été testée en classe.
 
 1. Extraire entièrement la trousse et ouvrir `Donnees-bleues.Rproj` dans RStudio.
 2. Avant la séance, ouvrir `installer-packages.R` et cliquer sur Source avec Internet.

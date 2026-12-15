@@ -9,24 +9,14 @@ embed-resources: true
 body-classes: hub-page resource-page document-resource
 ---
 
-[Lectures et documents](../lectures.qmd) / Crème glacée
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("creme-glacee")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("creme-glacee")
 ```
 
-# La crème glacée au déjeuner rend-elle plus intelligent?
-
-Comment vérifier cette affirmation?
-
-[Télécharger le document Quarto](../assets/documents/creme-glacee/creme-glacee.qmd){.dataset-button .secondary download="creme-glacee.qmd"}
-:::
-
-## Une lecture pour amorcer la discussion
+## La lecture à faire {#lecture}
 
 Une nouvelle publiée dans La Presse le 23 novembre 2016 offre une occasion de discuter du choix des groupes de comparaison et de l'interprétation des résultats. Il s'agit d'un article publié au Québec qui rapporte des recherches réalisées au Japon.
 
@@ -36,14 +26,14 @@ Selon la nouvelle, des participants ont mangé de la crème glacée dès leur r�
 
 L'accès à l'article peut être limité. Le résumé ci-dessus permet d'utiliser les questions sans accéder au texte complet.
 
-## Questions à discuter en classe
+## Les questions à se poser
 
 1. Que faudrait-il mesurer pour vérifier si la crème glacée « rend plus intelligent »? Les mesures rapportées dans l'article répondent-elles à cette question?
 2. Pourquoi le chercheur a-t-il repris les tests avec de l'eau froide? Qu'est-ce que cette comparaison permet de vérifier et quelles autres explications restent possibles?
 3. Le titre correspond-il à ce qui a été mesuré? Proposez un titre plus prudent.
 4. Comment feriez-vous une expérience pour mieux tester cette affirmation?
 
-## Pistes de solution
+## Les pistes de réponse
 
 ### 1. Préciser la question et choisir les mesures
 
@@ -83,10 +73,10 @@ Enfin, on examinerait **l'ampleur de la différence et l'incertitude qui l'entou
 
 Cette expérience répondrait à une question sur des performances précises à court terme. Conclure que la crème glacée « rend plus intelligent » demanderait une définition et des mesures beaucoup plus ambitieuses.
 
-## Limites de la source
+### Limites de la source
 
 La nouvelle constitue le point de départ de la discussion. Elle ne fournit pas tous les détails nécessaires pour évaluer le protocole. La publication scientifique originale n'a pas été retrouvée lors de la préparation de cette ressource; les critiques portent donc sur les comparaisons et les conclusions rapportées dans la nouvelle.
 
-## Attribution et réutilisation
+### Attribution et réutilisation
 
 Contexte reformulé, questions et pistes de solution proposés par **Anne-Sophie Charest, Université Laval**, sous licence [Creative Commons Attribution, Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr). Cette licence ne s'applique pas à l'article de La Presse, qui reste hébergé sur le site du journal.

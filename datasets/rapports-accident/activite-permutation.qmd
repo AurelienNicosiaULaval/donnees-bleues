@@ -20,7 +20,7 @@ render_activity_header()
 
 ## Préparation enseignante
 
-Prévoir 60 à 90 minutes, durée indicative. Extraire la trousse entière, ouvrir `Donnees-bleues.Rproj`, puis exécuter `installer-packages.R` avant la séance avec Internet. Les rapports 2022 sont inclus; le script fonctionne ensuite hors ligne. L’utilisation en classe n’est pas documentée.
+Extraire la trousse entière, ouvrir `Donnees-bleues.Rproj`, puis exécuter `installer-packages.R` avant la séance avec Internet. Les rapports 2022 sont inclus; le script fonctionne ensuite hors ligne. L’utilisation en classe n’est pas documentée.
 
 Sans programmation, suivre l’[outil interactif](../../resources/permutations-accidents-quebec.qmd). La [lecture courte](../../resources/comprendre-p-valeur.qmd) prépare l’interprétation d’une p-valeur.
 

@@ -33,6 +33,7 @@ Imports:
     tibble,
     tidyr,
     UlavalSSD,
+    writexl,
     xml2,
     yaml,
     zip

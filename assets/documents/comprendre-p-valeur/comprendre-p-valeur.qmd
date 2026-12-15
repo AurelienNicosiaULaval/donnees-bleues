@@ -1,0 +1,21 @@
+---
+title: "Que mesure une p-valeur ?"
+lang: fr
+format: html
+---
+
+## La lecture à faire
+
+[Lire l’article](https://donneesbleues.ca/resources/comprendre-p-valeur.html)
+
+## Les questions à se poser
+
+« Avec 20 000 permutations, on démontre que la fin de semaine cause davantage d’accidents. » Identifier trois problèmes dans cette affirmation.
+
+## Les pistes de réponse
+
+B ajoute des calculs, sans ajouter de données. La comparaison concerne la présence de victimes parmi les accidents rapportés, sans mesurer le risque par trajet. Enfin, ni le mélange informatique ni une faible p-valeur ne créent une affectation aléatoire des jours ou ne contrôlent les différences de contexte. La conclusion doit rester conditionnelle au modèle.
+
+[Expérimenter avec les permutations](https://donneesbleues.ca/resources/permutations-accidents-quebec.html) · [Faire l’activité](https://donneesbleues.ca/datasets/rapports-accident/activite-permutation.html)
+
+Texte original : Aurélien Nicosia (2026), Université Laval, CC BY 4.0. [Attribution des données](https://donneesbleues.ca/datasets/rapports-accident/DATA_LICENSES.md). Utilisation en classe non documentée. Les références sont proposées pour approfondir, sans reproduction de leurs exemples.

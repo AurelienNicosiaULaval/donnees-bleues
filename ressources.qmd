@@ -20,11 +20,12 @@ Données québécoises, activités, documents, outils et tutoriels : trouvez une
 source("R/utils_resources.R")
 source("R/utils_catalogue_ui.R")
 items <- resource_catalogue()
-subjects <- unlist(lapply(items, function(x) catalogue_group(x$themes, "subjects")))
+subjects <- unlist(lapply(items, "[[", "subjects"))
 concepts <- unlist(lapply(items, function(x) catalogue_group(x$concepts, "concepts")))
 filters <- c(list(list(name = "type", label = "Type de ressource", values = setNames(names(resource_labels), unname(resource_labels)),
                        help = "Données, activité, document, outil ou tutoriel.")),
              catalogue_filter_definitions(subjects, concepts))
+filters[[2]]$values <- sort(unique(subjects))
 cat('<section class="catalogue-editorial" data-resource-catalogue="ressource">')
 catalogue_controls("ressource", length(items), filters)
 render_resource_cards(filterable = TRUE)

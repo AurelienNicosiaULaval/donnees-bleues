@@ -1,0 +1,297 @@
+actes-criminels-rapport-long:
+- task: Regrouper les actes par année et catégorie
+  result: Un tableau d’effectifs annuels.
+- task: Comparer les quarts de journée
+  result: Une répartition par quart qui signale la dernière période incomplète.
+actes-criminels-ethique-court:
+- task: Dénombrer les actes par catégorie
+  result: Un diagramme des catégories enregistrées.
+- task: Relever les deux dates extrêmes
+  result: La période à indiquer dans la légende.
+arbres-publics-carte-long:
+- task: Regrouper les arbres par arrondissement
+  result: Un bilan des arbres et des essences.
+- task: Calculer le diamètre médian
+  result: Une comparaison accompagnée du nombre de mesures disponibles.
+arbres-publics-essences-court:
+- task: Limiter la comparaison aux arrondissements comptant au moins 10 000 arbres
+  result: L’arrondissement le plus représenté.
+- task: Compter les arbres de chaque essence
+  result: Un classement des dix essences les plus fréquentes.
+arbres-quebec-premiers-pas:
+- task: Importer les identifiants en texte et vérifier les mesures
+  result: Un décompte des âges manquants par espèce.
+- task: Comparer les quatre espèces
+  result: Les diamètres et hauteurs moyens et un nuage de points.
+bibliotheques-portrait-regional-long:
+- task: Calculer les ratios par catégorie de bibliothèque
+  result: Un tableau de médianes comparables.
+- task: Compter les valeurs manquantes avant de tracer les points
+  result: Un graphique des visites selon la population desservie.
+bibliotheques-visites-ratios-court:
+- task: Écarter les populations nulles du calcul
+  result: Un ratio de visites par personne pour chaque bibliothèque admissible.
+- task: Comparer les valeurs élevées à la distribution
+  result: Un histogramme et les huit ratios les plus élevés.
+bixi-rapport-stations-long:
+- task: Regrouper les stations selon leur statut
+  result: Les médianes d’occupation et les proportions de stations sans vélo.
+- task: Comparer la dispersion et les heures des rapports
+  result: Des boîtes à moustaches et la plage horaire couverte.
+bixi-disponibilite-stations-court:
+- task: Diviser le nombre de vélos disponibles par la capacité lorsqu’elle est positive
+  result: Un taux d’occupation par station admissible.
+- task: Repérer les stations peu occupées
+  result: Un histogramme et la proportion de stations sous le seuil de 25 %.
+profil-financier-portrait-long:
+- task: Séparer les cinq postes financiers et leurs unités
+  result: Un portrait par région et par poste.
+- task: Comparer l’indice FIALX02097 selon la taille des municipalités
+  result: Une distribution par classe de population.
+profil-financier-classes-court:
+- task: Retrouver FIALX02005 dans le dictionnaire
+  result: Le sens du poste et son unité.
+- task: Comparer les classes de population
+  result: Un tableau de quartiles et des boîtes à moustaches.
+camps-de-jour-quebec-comparer-couts:
+- task: Vérifier les clés de jointure
+  result: Une correspondance entre chaque tarif étudié et sa source.
+- task: Préciser la composition de la famille et la période facturée
+  result: Une liste des coûts comparables et des renseignements manquants.
+caribous-riviere-aux-feuilles-intervalles:
+- task: Repérer les intervalles irréguliers entre positions
+  result: Un bilan des durées par segment.
+- task: Comparer deux méthodes de calcul de la vitesse
+  result: Une moyenne des vitesses par pas et un rapport distance totale sur durée totale.
+diplomation-tendances-cohortes-long:
+- task: Aligner les cohortes sur un même axe temporel
+  result: Deux séries de taux de diplomation.
+- task: Calculer la différence entre les taux
+  result: Une série d’écarts en points de pourcentage.
+diplomation-comparaison-imse-court:
+- task: Soustraire les deux taux pour chaque cohorte
+  result: Une vérification des écarts publiés.
+- task: Isoler les trois dernières cohortes
+  result: Un tableau comparatif en points de pourcentage.
+condamnations-alimentaires-quebec-long:
+- task: Regrouper les condamnations par type d’établissement
+  result: Les effectifs et les médianes des amendes et des délais.
+- task: Mesurer le temps écoulé entre infraction et jugement
+  result: Un histogramme des délais en jours.
+condamnations-alimentaires-quebec-court:
+- task: Compter les condamnations par type d’établissement
+  result: Un tableau de fréquences.
+- task: Résumer la distribution des amendes
+  result: La médiane et le maximum en dollars.
+construction-quartiers-quebec-forme-batie-long:
+- task: Rapporter les permis et les bâtiments à la superficie
+  result: Des densités comparables entre quartiers.
+- task: Tracer une densité en fonction de l’autre
+  result: Un nuage de points et une description de l’association.
+construction-quartiers-quebec-densite-court:
+- task: Diviser le nombre de permis par la superficie du quartier
+  result: Une densité de permis par km².
+- task: Classer les quartiers selon leur densité
+  result: Les dix premières valeurs accompagnées de leur dénominateur.
+defavorisation-ecoles-primaires-long:
+- task: Ajuster le modèle avec le SFR et le logarithme de l’effectif
+  result: Une estimation des coefficients de régression.
+- task: Examiner les résidus
+  result: Un diagnostic des écarts entre valeurs observées et ajustées.
+defavorisation-ecoles-primaires-court:
+- task: Retenir les écoles dont les deux indices sont diffusés
+  result: Un effectif exploitable et un coefficient de corrélation.
+- task: Comparer les deux indices
+  result: Un nuage de points qui montre la forme de leur association.
+ecoles-quebec-long:
+- task: Compter les immeubles distincts par région
+  result: Un décompte sans répétition d’identifiants.
+- task: Examiner les liens par organisme scolaire
+  result: Une distribution du nombre de liens.
+ecoles-quebec-court:
+- task: Comparer les nombres de liens, d’écoles et d’immeubles
+  result: Trois décomptes par région.
+- task: Dédupliquer les immeubles avant la cartographie
+  result: Une carte où chaque immeuble n’apparaît qu’une fois.
+emploi-regional-quebec-long:
+- task: Aligner les deux indicateurs et leurs unités
+  result: Des séries par territoire.
+- task: Décrire les variations observées
+  result: Une comparaison datée qui distingue évolution et causalité.
+emploi-regional-quebec-court:
+- task: Comparer le Québec, Montréal et la Capitale-Nationale
+  result: Trois séries exprimées dans la même unité pour chaque indicateur.
+- task: Vérifier les indicateurs de qualité
+  result: Une interprétation nuancée des écarts.
+empress-of-ireland-exploration:
+- task: Additionner les effectifs des cellules
+  result: Un tableau de contingence pondéré par le nombre de personnes.
+- task: Comparer la survie entre groupes
+  result: Des proportions accompagnées de leurs dénominateurs.
+etablissements-acces-long:
+- task: Vérifier les unités et les régions manquantes
+  result: Un bilan de couverture par ressource.
+- task: Comparer les décomptes et les localisations
+  result: Un portrait régional et une carte de Montréal.
+etablissements-carte-court:
+- task: Définir ce que représente une ligne dans chaque fichier
+  result: Les effectifs par ressource et leur unité.
+- task: Isoler la ressource public_ecole
+  result: Une carte des liens entre écoles et immeubles.
+grhq-jointure-long:
+- task: Localiser le bloc 08 dans l’index
+  result: Son type et son adresse officielle.
+- task: Inventorier les formats et les opérations nécessaires
+  result: Un protocole d’acquisition de la géodatabase.
+grhq-carte-court:
+- task: Compter les unités de téléchargement par type
+  result: Un tableau des ressources disponibles.
+- task: Rechercher le code 08 en conservant le zéro initial
+  result: Le lien vers la géodatabase du bloc.
+interventions-pompiers-montreal-saisonnalite-long:
+- task: Dénombrer les interventions par mois et par groupe
+  result: Des séries indiquant les mois incomplets.
+- task: Comparer les arrondissements
+  result: Des décomptes à interpréter sans mesure d’exposition.
+interventions-pompiers-montreal-portrait-court:
+- task: Regrouper les interventions par catégorie
+  result: Un tableau des effectifs.
+- task: Vérifier les dates de début et de fin
+  result: Une répartition assortie de sa période de référence.
+maisons-quebec-regression:
+- task: Séparer les voisinages entre apprentissage et test
+  result: Deux ensembles sans voisinage commun.
+- task: Ajuster les modèles et comparer leurs prédictions aux références
+  result: Les erreurs MAE et RMSE en dollars et des graphiques de diagnostic.
+maisons-quebec-bootstrap:
+- task: Rééchantillonner les maisons avec remise
+  result: Des distributions bootstrap de la moyenne et de la médiane.
+- task: Extraire les quantiles et modifier le nombre de tirages
+  result: Deux intervalles percentiles et un bilan de stabilité numérique.
+maisons-quebec-exploration:
+- task: Regrouper les maisons par type
+  result: Un tableau des moyennes, des médianes et de la dispersion.
+- task: Changer l’échelle des axes
+  result: Deux représentations de la même association.
+meteo-quebec-long:
+- task: Tracer les températures depuis 2020
+  result: Une série accompagnée du bilan des données manquantes.
+- task: Comparer les précipitations saisonnières
+  result: Un graphique qui distingue la fenêtre affichée des observations utilisées.
+meteo-quebec-court:
+- task: Vérifier les températures disponibles par saison
+  result: Un tableau des moyennes, écarts-types et effectifs manquants.
+- task: Comparer les distributions saisonnières
+  result: Une représentation des températures quotidiennes en degrés Celsius.
+niveaux-eau-rapport-long:
+- task: Vérifier les dates, les altitudes et les types de relevé
+  result: Un bilan des mesures disponibles et manquantes.
+- task: Comparer les localisations d’une année à l’autre
+  result: Des cartes de la couverture des relevés.
+niveaux-eau-carte-court:
+- task: Dénombrer les observations par type
+  result: Un tableau distinguant les coordonnées complètes.
+- task: Localiser les observations valides
+  result: Une carte précisant ce que représente chaque point.
+prelevements-eau-territoires-long:
+- task: Relier les sites aux documents et aux conditions d’autorisation
+  result: Un relevé des plafonds élevés et de leurs conditions.
+- task: Localiser les sites par provenance
+  result: Une carte des autorisations de prélèvement.
+prelevements-eau-provenance-court:
+- task: Regrouper les sites par provenance
+  result: Le nombre de sites de chaque groupe.
+- task: Calculer les médianes des plafonds inscrits
+  result: Une comparaison des autorisations en m³ par jour.
+pyramides-ages-comparaison-long:
+- task: Construire les pyramides à échelle commune
+  result: Des profils d’âge directement comparables.
+- task: Calculer la part des personnes de 65 ans et plus
+  result: Une évolution en pourcentage de la population.
+pyramides-ages-quebec-court:
+- task: Vérifier le genre, l’année et l’ordre des groupes d’âge
+  result: Une table ordonnée par âge.
+- task: Calculer et représenter les parts
+  result: Une pyramide graduée en pourcentage.
+rsqaq-couverture-stations-long:
+- task: Regrouper les stations par région et décennie d’ouverture
+  result: Un tableau sur le déploiement du réseau.
+- task: Localiser les stations
+  result: Une carte de couverture du réseau de mesure.
+rsqaq-stations-types-court:
+- task: Croiser milieu et présence d’une date de fermeture
+  result: Un décompte par catégorie de station.
+- task: Comparer les groupes de stations
+  result: Un diagramme des statuts consignés.
+qualite-air-dashboard-long:
+- task: Compter séparément les mesures et les stations par contaminant
+  result: Un bilan de couverture par contaminant.
+- task: Examiner les journées de forte concentration de PM2,5
+  result: Des séries et des résumés avec le nombre d’heures valides.
+qualite-air-pm25-court:
+- task: Isoler PM2.5-T640 et retenir les jours ayant au moins 18 heures valides
+  result: Les journées admissibles par station.
+- task: Calculer les moyennes et repérer les valeurs élevées
+  result: Un tableau des journées les plus chargées en particules.
+rapports-accident-modele-long:
+- task: Compter les accidents par région et par gravité
+  result: Un tableau croisé de dénombrements.
+- task: Diviser chaque effectif par le total de sa région
+  result: Un diagramme à barres de 100 % qui compare la composition des accidents.
+rapports-accident-gravite-court:
+- task: Compter les rapports selon la gravité
+  result: Un tableau des effectifs de chaque catégorie.
+- task: Rapporter les effectifs au total et lire le diagramme
+  result: La part de chaque catégorie parmi les accidents déclarés en 2022.
+rapports-accident-permutation:
+- task: Séparer la semaine de la fin de semaine
+  result: Deux proportions et leur différence en points de pourcentage.
+- task: Mélanger les statuts de victime à marges fixes
+  result: Un histogramme des écarts sous le modèle nul.
+- task: Compter les écarts au moins aussi extrêmes
+  result: Une p-valeur de Monte-Carlo à comparer à la référence exacte.
+requetes-311-saisonnalite-long:
+- task: Regrouper les demandes par mois et par nature
+  result: Des séries de dénombrements mensuels.
+- task: Comparer les changements de statut entre arrondissements
+  result: Des délais médians avec le nombre de délais connus.
+requetes-311-categories-court:
+- task: Croiser activité et nature des demandes
+  result: Un tableau des demandes de l’échantillon.
+- task: Classer les activités par effectif
+  result: Les dix activités les plus représentées.
+qualite-eau-bassins-long:
+- task: Sélectionner un bassin et comparer ses stations
+  result: Les séries de phosphore du bassin.
+- task: Examiner la localisation et la part agricole
+  result: Une description des associations observées sur le territoire.
+qualite-eau-phosphore-court:
+- task: Vérifier la durée du suivi dans chaque station
+  result: Une station avec au moins vingt années renseignées.
+- task: Tracer les médianes annuelles
+  result: Une série de concentrations en mg/L sur une période précisée.
+tarifs-douaniers-quebec-lire-tarifs:
+- task: Vérifier les clés et les unités de chaque table
+  result: Un inventaire des séries comparables.
+- task: Reconstituer les changements successifs
+  result: Des trajectoires en escalier et un indice par série.
+transport-collectif-gtfs-long:
+- task: Calculer les proportions des catégories du code GTFS
+  result: Une répartition qui isole les informations absentes.
+- task: Cartographier les coordonnées valides
+  result: Une carte de l’accessibilité déclarée.
+transport-collectif-gtfs-court:
+- task: Compter les arrêts par libellé GTFS
+  result: Une distribution des codes d’accessibilité.
+- task: Vérifier les identifiants et les valeurs absentes
+  result: Le nombre d’arrêts distincts et celui des renseignements manquants.
+vehicules-canada-2025-exploration:
+- task: Vérifier l’unité de chaque ligne et regrouper les configurations
+  result: Les médianes et dispersions par classe de véhicule.
+- task: Comparer les variables à l’aide de graphiques
+  result: Une description de leur association dans les cinq classes.
+yul-trajectoires-exploration:
+- task: Distinguer trajectoires et événements à l’aéroport
+  result: Des nombres de départs et d’arrivées avec leur dénominateur.
+- task: Rapporter les effectifs mensuels au nombre de jours
+  result: Une série de moyennes quotidiennes par mois.

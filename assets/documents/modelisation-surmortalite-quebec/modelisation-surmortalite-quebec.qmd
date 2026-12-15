@@ -1,0 +1,31 @@
+---
+title: "Modéliser la surmortalité au Québec"
+lang: fr
+format: html
+---
+
+## La lecture à faire
+
+[Lire l’article](https://statistique.quebec.ca/fr/produit/publication/methodologie-modele-estimation-surmortalite-institut-statistique-quebec)
+
+## Les questions à se poser
+
+- Pourquoi modéliser des taux plutôt que les seuls nombres de décès lorsque la population change?
+- Quel rôle jouent la tendance et la saisonnalité dans la définition d’une mortalité attendue?
+- Pourquoi le choix de la période de référence et l’exclusion d’observations atypiques influencent-ils les résultats?
+- Comment l’incertitude évolue-t-elle lorsque la projection s’éloigne de la période de référence?
+
+## Les pistes de réponse
+
+1. À taux constant, une population plus nombreuse peut enregistrer davantage de décès. Comparer les taux permet de tenir compte de la taille des groupes. La structure par âge compte aussi.
+2. La tendance décrit les changements de fond. La saisonnalité tient compte des variations qui se répètent au fil des semaines de l’année.
+3. La période retenue et les observations exclues déterminent les données qui servent à ajuster la référence. Modifier cette référence peut changer le nombre de décès attendus, donc l’écart avec les décès observés.
+4. Plus on projette loin, plus le résultat dépend du maintien de la tendance. Les intervalles de prévision renseignent sur l’incertitude sous les hypothèses choisies.
+
+L’estimation repose sur des hypothèses, notamment la poursuite de la tendance prépandémique. Les décès attendus constituent une prévision issue du modèle.
+
+### Attribution et utilisation
+
+Ressource proposée au répertoire par Aurélien Nicosia. Aucun usage dans un cours n’est documenté pour le moment.
+
+Le document demeure hébergé par l’ISQ. Consulter les conditions de la source pour sa réutilisation; les licences de Données bleues ne s’appliquent pas à ce document externe.

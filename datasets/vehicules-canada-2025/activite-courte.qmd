@@ -18,7 +18,7 @@ source(if (file.exists("R/utils_activity_contract.R")) "R/utils_activity_contrac
 render_activity_header()
 ```
 
-Activité adaptée par Aurélien Nicosia de la [version 1.0.0 de Véhicules](https://github.com/AurelienNicosiaULaval/vehicules-quebec/releases/tag/v1.0.0). La durée de 60 à 90 minutes est indicative, hors prolongements. Le script est exécuté techniquement; l’activité n’a pas été testée en classe.
+Activité adaptée par Aurélien Nicosia de la [version 1.0.0 de Véhicules](https://github.com/AurelienNicosiaULaval/vehicules-quebec/releases/tag/v1.0.0). Le script est exécuté techniquement; l’activité n’a pas été testée en classe.
 
 ## Préparation enseignante
 

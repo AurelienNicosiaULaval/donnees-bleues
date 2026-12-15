@@ -6,57 +6,17 @@ toc: false
 embed-resources: true
 ---
 
-::: {.tool-page}
-[Outils et tutoriels](../applications.qmd) / Titre de l’outil ou du tutoriel
-
-::: {.tool-hero}
-::: {.tool-hero-copy .resource-detail-header}
-::: {.resource-kind}
-LIEU · THÈME · ENVIRONNEMENT
-:::
-
 ```{r}
-#| label: resource-notice-identity
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("identifiant-unique")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("identifiant-unique")
 ```
 
-# Titre de l’outil ou du tutoriel
+## Source
 
-Présenter la question statistique illustrée avec des données québécoises.
+Préciser le producteur, la version des données, les transformations et les conditions d’utilisation.
 
-::: {.tool-actions}
-[Ouvrir la ressource](https://exemple.ca/ressource){.dataset-button}
-[Consulter le code source](https://exemple.ca/code){.dataset-button .secondary}
-:::
+## Guide pour l’enseignement {#guide-enseignement}
 
-::: {.tool-author}
-Créé par [Nom de l’auteur](../about.qmd#contributeurs) · Établissement
-
-Indiquer le format ou un usage en cours documenté.
-:::
-:::
-
-::: {.tool-visual}
-![Description de l’image](../assets/illustrations/datasets/identifiant-du-jeu.webp){fig-alt="Décrire le sujet représenté par l’image."}
-
-Indiquer la provenance et la licence de l’image.
-:::
-:::
-
-::: {.tool-content}
-## Le parcours pédagogique
-
-Décrire les concepts, les préalables et la démarche proposée.
-
-## Résultats et limites
-
-Expliquer ce que la ressource permet de comprendre et les limites d’interprétation.
-
-## Auteur, sources et réutilisation
-
-Nommer l’auteur, la contribution au répertoire et les conditions de réutilisation. Indiquer seulement les usages en cours documentés. Relier les sources et, lorsqu’il existe, le code.
-:::
-:::
+Décrire une première manipulation, une question à poser au groupe et une limite de l’interprétation. Fournir un lien vers le guide complet s’il existe.

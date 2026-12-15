@@ -6,31 +6,27 @@ toc: false
 embed-resources: true
 ---
 
-[Retour au catalogue](../lectures.qmd)
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("identifiant-unique")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("identifiant-unique")
 ```
 
-# Titre du document
+## La lecture à faire {#lecture}
 
-Présenter la question statistique illustrée avec des données québécoises.
+Référencer le texte, son auteur, sa date et les passages à lire. Signaler toute restriction d’accès.
 
-[Lire le document](https://exemple.ca/ressource){.dataset-button}
-:::
+## Les questions à se poser
 
-## Le parcours pédagogique
+1. Formuler une question précise.
+2. Inviter à confronter deux explications.
 
-Décrire les concepts, les préalables et la démarche proposée.
+## Les pistes de réponse
 
-## Résultats et limites
+1. Indiquer le passage ou le calcul qui permet de répondre à la première question.
+2. Expliquer les éléments à considérer pour la seconde.
 
-Expliquer ce que la ressource permet de comprendre et les limites d’interprétation.
+### Attribution et réutilisation
 
-## Auteur, sources et réutilisation
-
-Nommer l’auteur, la contribution au répertoire et les conditions de réutilisation. Indiquer seulement les usages en cours documentés. Relier les sources et, lorsqu’il existe, le code.
+Distinguer les droits de l’article de ceux du document de discussion.

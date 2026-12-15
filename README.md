@@ -4,7 +4,7 @@ Données bleues rassemble des sources québécoises et canadiennes pour enseigne
 
 ## Utiliser une activité en classe
 
-1. Choisir une activité dans [Planifier](https://donneesbleues.ca/activites.html).
+1. Choisir une activité dans [Activités pédagogiques](https://donneesbleues.ca/activites.html).
 2. Télécharger sa trousse ZIP et l’extraire entièrement.
 3. Ouvrir `Donnees-bleues.Rproj` dans RStudio.
 4. Avant la séance, ouvrir `installer-packages.R` et cliquer sur Source avec Internet.
@@ -87,6 +87,17 @@ Un jeu peut aussi être référencé avec ses fichiers hébergés chez la person
 
 La disponibilité technique d’une trousse n’établit pas son efficacité pédagogique. La [fiche de retour de classe](templates/retour-classe-template.md) permet de documenter les usages et difficultés sans données personnelles étudiantes.
 
+### Fiches modèles et activités
+
+La page Contribuer ouvre quatre exemples avec le fragment `#modele`. Le bandeau et les liens vers les gabarits sont définis dans `R/utils_contribution_models.R`. Les modèles téléchargeables sont les quatre fichiers Markdown dont le nom commence par « modele- » dans le dossier templates.
+
+Dans `data/metadata/navigation.yml`, réserver `activities` aux parcours et niveaux renseignés et `suggested_levels` aux suggestions éditoriales. Les niveaux renseignés ont priorité. Les sujets d’une activité proviennent des jeux associés. Sans jeu, les thèmes de la notice servent de référence. Utiliser `personal_note` uniquement pour un texte fourni par son auteur. Le champ `activity_authors` distingue au besoin les créateurs d’une discussion des auteurs du texte.
+
+- Pour une analyse R, inscrire sous son identifiant dans `data/metadata/etapes.yml` une liste de tâches (`task`) et de résultats attendus (`result`). Le script `scripts/build_activity_kits.R` régénère les dossiers de démarrage Python et Excel dans le site à partir des seules tables distribuées en mode `frozen`. Les scripts d’analyse complets restent dans la trousse R.
+- Pour une exploration en ligne, indiquer le lien de l’outil dans `url` et conserver l’ancre `guide-enseignement` du modèle.
+- Pour une lecture, fournir le document de discussion dans assets/documents/identifiant/identifiant.qmd. Utiliser `article_url` si le lien de l’article diffère de la source de la notice. Pour une lecture intégrée à la fiche, utiliser `internal: true` dans `data/metadata/fiches-activites.yml`.
+- Le fichier `data/metadata/fiches-activites.yml` complète les notices des explorations, des lectures et des analyses hors catalogue R. Il contient notamment les résumés, les notes pédagogiques et les liens vers les dossiers des démonstrations.
+
 ## Billets et actualités
 
 La page `actualites.qmd` rassemble les billets `resources/billet-*.qmd`, du plus récent au plus ancien, dans des encadrés distincts avec une recherche par mots-clés. Elle accueille aussi les annonces et les publications particulières du projet; les catégories restent libres. L’accueil affiche automatiquement le dernier billet. Un flux RSS est généré dans `actualites.xml`.
@@ -133,7 +144,7 @@ Les quatre types de ressources partagent des badges avec icône, couleur et libe
 
 Les dates initiales ont été reconstituées à partir des premières additions et des derniers changements enregistrés dans Git. Elles ne prétendent pas dater la première mise en ligne publique. Le tableau `data/metadata/resource_dates_initialization.csv` conserve cette initialisation ; `scripts/initialize_resource_dates.R` documente la méthode et ne remplace pas les dates déjà renseignées. Pour les documents, outils et tutoriels, seuls les changements de l’entrée concernée dans le registre sont retenus.
 
-Les modèles Quarto du dossier `templates/` utilisent les fonctions communes de rendu. Le modèle de fiche appelle `render_dataset_sheet()`, les activités `render_activity_header()` et les notices de documents, d’outils ou de tutoriels `render_resource_notice_identity()`. Les tests vérifient les dates et les en-têtes de chaque fiche rendue, ainsi que leur présence dans les résultats de recherche.
+Les modèles Quarto du dossier `templates/` utilisent les fonctions communes de rendu. Le modèle de fiche appelle `render_dataset_sheet()`, les activités R `render_activity_header()` et les autres activités `render_notice_activity()`. Les tests vérifient les dates et les en-têtes de chaque fiche rendue, ainsi que leur présence dans les résultats de recherche.
 
 Les liens externes n’accordent aucun droit supplémentaire de redistribution. Les ressources restent hébergées à leur source. Pour une nouvelle notice, copier le modèle de document, d’outil ou de tutoriel dans `resources/` ; le rendu complet l’inclut dans la recherche générale. Lancer `Rscript tests/test_resources.R`, puis `Rscript scripts/render_site.R` et `Rscript scripts/check_site.R`.
 
@@ -143,7 +154,7 @@ Le formulaire de contribution fonctionne avec un brouillon courriel sans compte 
 
 La [charte éditoriale](charte-editoriale.qmd) précise le contenu des fiches et des activités. Les résumés, périodes, limites essentielles et producteurs sont renseignés dans `metadata.yml`. Les composants communs affichent les accès et les crédits; ne pas les recopier dans les textes.
 
-Les filtres des catalogues utilisent les regroupements explicites de `data/metadata/navigation.yml`, appliqués par `R/utils_catalogue_filters.R`. Les sujets et notions détaillés restent dans leurs métadonnées d’origine et dans le texte recherché. Lors d’un ajout, vérifier que son sujet est classé et que ses notions rejoignent les familles pertinentes; les termes de contexte sont déclarés dans `search_tags`. Les niveaux utilisent les identifiants de la taxonomie existante. Les dates de tri viennent des notices; une modification de la navigation ne les actualise pas.
+Les filtres des catalogues utilisent les regroupements explicites de `data/metadata/navigation.yml`, appliqués par `R/utils_catalogue_filters.R`. Les sujets et notions détaillés restent dans leurs métadonnées d’origine et dans le texte recherché. Lors d’un ajout, vérifier que son sujet est classé et que ses notions rejoignent les familles pertinentes; les termes de contexte sont déclarés dans `search_tags`. Les niveaux utilisent les identifiants de la taxonomie existante. Les filtres conservent l’ordre du catalogue. Les niveaux et les sujets acceptent plusieurs choix. Chaque notion cochée doit être présente.
 
 
 ## Citations et acquisitions Données Québec

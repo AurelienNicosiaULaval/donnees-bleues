@@ -22,10 +22,15 @@ dataset_has_python_import <- function(m, receipt) {
 }
 
 dataset_feature_choices <- c("Numériques" = "Numériques", "Catégoriques" = "Catégorielles", "Dates et temps" = "Dates")
-dataset_index_entry <- function(m, receipt, subjects) {
+dataset_subjects <- function(m, subjects) {
   topic <- names(subjects)[vapply(subjects, function(terms) any(m$theme %in% terms), logical(1))]
   if (length(m$catalogue_subjects)) topic <- unique(as.character(unlist(m$catalogue_subjects)))
   if (!length(topic)) stop("Sujet à classer pour ", m$id, " : ", m$theme)
+  topic
+}
+
+dataset_index_entry <- function(m, receipt, subjects) {
+  topic <- dataset_subjects(m, subjects)
   table <- NULL
   ref <- m$catalogue_reference
   if (identical(receipt$mode, "frozen") || isTRUE(ref$use_kit_table)) {

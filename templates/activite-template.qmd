@@ -30,7 +30,7 @@ render_activity_resources()
 
 Nommer le fichier utilisé et relier sa fiche. Ne reprendre que les précisions nécessaires aux consignes.
 
-<!-- La question, la production attendue et les prérequis viennent du fichier YAML.
+<!-- La question et les objectifs viennent du fichier YAML. Ajouter les étapes et les résultats dans data/metadata/etapes.yml.
 Les consignes donnent les étapes; les critères décrivent comment vérifier le résultat. -->
 
 ## Consignes

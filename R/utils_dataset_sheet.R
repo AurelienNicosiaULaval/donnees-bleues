@@ -242,7 +242,9 @@ render_dataset_sheet <- function(related_resource = NULL) {
     if (length(m$courses)) h$div(h$dt("Utilisation en cours"), h$dd(editorial_course_label(m$courses))))
   sources <- h$section(class = "sheet-sources", id = "sources-et-contributions", h$h2("Sources et licences"),
     h$dl(class = "sheet-credits", official, credits), if (length(m$reference_note)) h$p(m$reference_note), raw(resource_dates_html(m, compact = TRUE)))
+  source(file.path(ctx$root, "R/utils_contribution_models.R"))
   content <- htmltools::renderTags(h$section(class = "dataset-editorial dataset-sheet",
+    model_banner("donnees", m$id, ctx$relative_root),
     hero, access, overview, notes, imports, sources))
   knitr::asis_output(paste0("\n```{=html}\n", content$html, "\n```\n\n"), meta = content$dependencies)
 }
@@ -323,8 +325,7 @@ dataset_sheet_table <- function(data, labels) {
     info = "_START_ à _END_ sur _TOTAL_", infoEmpty = "0 ligne",
     infoFiltered = "(sur _MAX_ au total)", zeroRecords = "Aucune ligne ne correspond à la recherche.",
     emptyTable = "Aucune ligne", thousands = " ",
-    paginate = list(previous = "Précédent", `next` = "Suivant"),
-    aria = list(sortAscending = " : trier par ordre croissant", sortDescending = " : trier par ordre décroissant"))
+    paginate = list(previous = "Précédent", `next` = "Suivant"))
   navigation <- DT::JS("
     const wrapper = table.table().container();
     const scroller = wrapper.querySelector('.dataTables_scrollBody');
@@ -349,7 +350,7 @@ dataset_sheet_table <- function(data, labels) {
       select.selectedIndex = 0;
     });
   ")
-  options <- list(scrollX = TRUE, searchDelay = 0L, pageLength = 10L, order = list(), pagingType = "simple",
+  options <- list(scrollX = TRUE, searchDelay = 0L, pageLength = 10L, ordering = FALSE, pagingType = "simple",
     dom = "<'sheet-table-tools'<'sheet-column-jump'>f>t<'sheet-table-footer'ip>",
     language = language,
     columnDefs = list(list(targets = "_all", defaultContent = "Non disponible",

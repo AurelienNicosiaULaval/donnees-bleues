@@ -8,48 +8,22 @@ execute:
 body-classes: hub-page resource-page application-resource
 ---
 
-::: {.tool-page}
-[Outils et tutoriels](../applications.qmd) / Explorer les maisons à Québec
-
-::: {.tool-hero}
-::: {.tool-hero-copy .resource-detail-header}
-::: {.resource-kind}
-QUÉBEC · HABITATION · SHINY
-:::
-
 ```{r}
-#| label: resource-notice-identity
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("explorer-maisons-quebec")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("explorer-maisons-quebec")
 ```
 
-# Explorer les maisons à Québec
+## Source
 
-Choisir un graphique, filtrer les maisons et comparer les échelles. L’application utilise les 600 maisons de la version figée 1.0.0.
+Le [rôle d’évaluation foncière du MAMH](https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec) fournit les valeurs de 600 unités à un logement de Québec. Le rôle est entré en vigueur en 2025 et la date de référence est le 1er juillet 2023.
 
-::: {.tool-actions}
-[Ouvrir l’application](https://donneesbleues.ca/outils/maisons-quebec/){.dataset-button}
-[Suivre le tutoriel](tutoriel-maisons-quebec.qmd){.dataset-button .secondary}
-:::
+## Guide pour l’enseignement {#guide-enseignement}
 
-::: {.tool-author}
-Créé par [Aurélien Nicosia](../about.qmd#aurélien-nicosia) · Université Laval
+Faites choisir deux types de maison. Conservez les mêmes années de construction et comparez les distributions. Demandez quelle partie du graphique change avec l’échelle. Le [tutoriel dans R](tutoriel-maisons-quebec.qmd) reprend ces manipulations.
 
-Application Shiny · Exécution dans le navigateur.
-:::
-:::
-
-::: {.tool-visual}
-![Maisons dans une rue résidentielle de Québec](../assets/illustrations/datasets/maisons-quebec.webp){fig-alt="Illustration de maisons dans une rue résidentielle de Québec, dans les couleurs du catalogue."}
-
-Illustration créée pour Données bleues. [Crédits et provenance](../credits-images.qmd).
-:::
-:::
-
-::: {.tool-content}
-## Ce que l’on peut faire
+### Ce que l’on peut faire
 
 - Construire un nuage de points, un histogramme ou des boîtes à moustaches.
 - Retenir des types de maisons et une période de construction.
@@ -59,13 +33,13 @@ Illustration créée pour Données bleues. [Crédits et provenance](../credits-i
 
 Le graphique indique les observations inutilisables dans l’échelle choisie. Les résumés et le CSV portent sur toutes les maisons retenues par les filtres, dans les unités originales.
 
-## Utilisation
+### Utilisation
 
 L’application est exécutée dans le navigateur avec [Shinylive, par Posit et ses contributeurs](https://posit-dev.github.io/r-shinylive/). Le premier chargement télécharge R et les bibliothèques nécessaires et peut prendre un moment. Une connexion est nécessaire au chargement; le CSV figé est inclus dans l’application.
 
 Pour travailler avec R sur son ordinateur, télécharger [l’application complète](../assets/tools/explorer-maisons-quebec.zip). Le dossier comprend le code, les données, les notices et les instructions de lancement.
 
-## Interpréter avec soin
+### Interpréter avec soin
 
 Les valeurs sont des évaluations foncières au rôle, sans prix de vente observés. L’aire d’étages est brute et peut inclure un garage intégré. Une association entre deux variables ne démontre pas une relation causale.
 
@@ -73,15 +47,13 @@ Le tirage décrit les unités admissibles de cet instantané de la ville de Qué
 
 La [fiche des données](../datasets/maisons-quebec/fiche.qmd) documente les critères, les 19 variables, les sources et les limites.
 
-## Sources et réutilisation
+### Sources et réutilisation
 
 MAMH (2026), [Rôles d’évaluation foncière du Québec](https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec), extraction 2026 de Québec, rôle entré en vigueur en 2025, référence au marché le 1er juillet 2023. Adaptation pédagogique et application par Aurélien Nicosia, Université Laval (2026).
 
 Données et contenus pédagogiques : CC BY 4.0. Code original : MIT. [Attributions détaillées](../datasets/maisons-quebec/DATA_LICENSES.md). L’illustration reprend celle de la fiche; sa provenance figure dans les [crédits des images](../credits-images.qmd).
 
 Les calculs, filtres et scripts exportés ont été contrôlés techniquement. L’utilisation en classe n’est pas documentée.
-:::
-:::
 
 ```{r}
 #| label: dq-citations

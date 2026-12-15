@@ -15,7 +15,6 @@ required_activity_fields <- function() {
     "script_file",
     "classroom_archive",
     "access_mode",
-    "duration",
     "level",
     "activity_type",
     "concepts",
@@ -28,7 +27,6 @@ required_activity_fields <- function() {
     "teacher_preparation",
     "expected_output",
     "learning_objectives",
-    "prerequisites",
     "success_criteria",
     "adaptations",
     "requires_prepared_data",
@@ -42,7 +40,6 @@ required_activity_fields <- function() {
 required_activity_contract_fields <- function() {
   c(
     "learning_objectives",
-    "prerequisites",
     "teacher_preparation",
     "expected_output",
     "success_criteria",
@@ -102,7 +99,7 @@ activity_metadata_row <- function(metadata, metadata_path) {
     script_file = metadata$script_file,
     classroom_archive = metadata$classroom_archive,
     access_mode = metadata$access_mode,
-    duration = metadata$duration,
+    duration = metadata$duration %||% "",
     level = metadata$level,
     activity_type = collapse_activity_field(metadata$activity_type),
     concepts = collapse_activity_field(metadata$concepts),

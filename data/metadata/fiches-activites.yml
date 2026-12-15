@@ -1,0 +1,91 @@
+permutations-accidents-quebec:
+  summary: Les accidents déclarés la fin de semaine comptent-ils plus souvent des victimes ? Comparez les deux proportions, puis mélangez les statuts de victime pour voir quels écarts apparaissent lorsque les groupes sont traités comme échangeables.
+  note: Avant de lancer les permutations, demandez à la classe de nommer le dénominateur de chaque proportion. Le fichier recense des accidents déclarés et ne permet pas de calculer un risque par trajet.
+bootstrap-maisons-quebec:
+  summary: À quel point la moyenne et la médiane changent-elles si on tire à nouveau 600 maisons avec remise ? Observez la distribution des estimations et comparez les intervalles obtenus en faisant varier le nombre de tirages.
+  note: Le tirage initial se fait sans remise. Le bootstrap ordinaire utilisé ici en donne une approximation dont la couverture exacte reste inconnue.
+explorer-maisons-quebec:
+  summary: Sélectionnez des maisons de Québec par type et par année de construction. Comparez les distributions des valeurs au rôle et observez comment le passage à une échelle logarithmique modifie la lecture du graphique.
+  note: Relevez le nombre de maisons après chaque filtre. La valeur au rôle est une évaluation administrative et ne renseigne pas sur le prix de vente.
+ggplot-builder-donnees-bleues:
+  summary: Construisez un graphique à partir des mesures de 200 arbres du Québec. À chaque changement de variable, de géométrie ou de couleur, reliez le résultat à la ligne de code ggplot2 correspondante.
+  note: Les quatre espèces comptent chacune 50 arbres par construction. Examinez les âges manquants avant de comparer les espèces.
+tutoriel-bixi:
+  summary: À partir d’un échantillon de trajets de 2018, reliez les déplacements BIXI aux stations et à la météo de Montréal. Utilisez R pour comparer les heures de départ et les profils d’abonnement, puis localiser les trajets.
+  note: Dans le tutoriel, une ligne représente un trajet. Dans le jeu associé, elle décrit l’état d’une station à un instant donné.
+creme-glacee:
+  summary: Une nouvelle affirme que manger de la crème glacée au déjeuner rendrait plus intelligent. La classe examine ce qui a été mesuré et imagine une expérience permettant de départager plusieurs explications.
+  note: Le résumé permet de lancer la discussion même lorsque l’accès à La Presse est limité. La publication scientifique originale n’a pas été retrouvée.
+marge-erreur:
+  summary: Un sondage publie plusieurs proportions et une seule marge d’erreur. En remontant au rapport de Nanos, la classe vérifie le calcul annoncé et examine ce qui change lorsqu’on se limite aux répondants du Québec.
+  note: Les calculs proposés supposent un échantillon aléatoire simple. Le sondage Nanos utilise un plan stratifié et pondéré.
+collecte-chant:
+  summary: Un article rapporte qu’environ 90 % des gens chantent juste. En reconstituant une collecte menée dans les parcs de Montréal, la classe examine qui a été rejoint, qui a accepté de chanter et comment la justesse a été évaluée.
+  note: Invitez le groupe à distinguer les détails absents du récit des lacunes démontrées dans le protocole de recherche.
+comprendre-p-valeur:
+  internal: true
+  summary: Deux proportions diffèrent dans les rapports d’accident de 2022. La lecture part de cet écart pour expliquer le rôle du modèle nul et montrer comment les permutations permettent de calculer une p-valeur.
+  note: Demandez ce qui change lorsqu’on augmente le nombre de permutations sans observer un seul accident de plus.
+comprendre-intervalle-confiance:
+  internal: true
+  summary: Les maisons ont des valeurs différentes et une moyenne varie d’un échantillon à l’autre. La lecture distingue ces deux sources de variation et explique comment construire et interpréter un intervalle bootstrap.
+  note: Faites préciser le paramètre visé avant d’interpréter les bornes de l’intervalle.
+modelisation-surmortalite-quebec:
+  summary: Comment prévoir les décès hebdomadaires en l’absence d’une perturbation ? À partir du document méthodologique de l’ISQ, la classe examine le rôle de la tendance, de la saisonnalité et de la population dans la mortalité attendue.
+  note: Comparez les estimations avant et après une révision du modèle. Les décès observés peuvent rester identiques alors que la surmortalité estimée change.
+tutoriel-maisons-quebec:
+  summary: Les 600 unités résidentielles du fichier permettent de comparer des maisons de types différents. La classe reproduit dans R les filtres et les graphiques de l’explorateur en ligne.
+  note: Comparez les mêmes observations sur les deux échelles pour isoler l’effet de la transformation.
+  question: Comment la relation entre l’aire brute et la valeur au rôle varie-t-elle selon le type de maison ?
+  objectives: [Définir une population de comparaison., Interpréter un nuage de points sur deux échelles., Reproduire un graphique avec ggplot2.]
+  steps:
+    - task: Filtrer les types de maison et les années de construction
+      result: Un sous-ensemble dont on connaît l’effectif.
+    - task: Tracer les valeurs brutes puis logarithmiques
+      result: Deux nuages de points sur les mêmes maisons.
+    - task: Comparer les types de maison
+      result: Des boîtes à moustaches par groupe.
+  kit: trousses/tutoriel-maisons-r.zip
+  details: Extraire le CSV et le script dans le même dossier avant de lancer le tutoriel.
+demonstration-ilots-chaleur:
+  summary: À partir de 9 806 pixels autour de Québec, la classe regroupe les écarts de température en classes. Elle examine ensuite la sensibilité de la carte au nombre de groupes et au territoire retenu.
+  note: La classification locale de cet exercice ne reproduit pas les classes officielles du produit cartographique.
+  question: Comment le nombre de groupes modifie-t-il la carte des îlots de chaleur ?
+  objectives: [Interpréter le centre d’une classe., Évaluer la sensibilité d’une classification.]
+  steps:
+    - task: Repérer les pixels et les écarts de température
+      result: Une distribution des écarts observés.
+    - task: Ajuster k-means et ordonner les centres
+      result: Une carte des classes obtenues.
+    - task: Faire varier le territoire et le nombre de groupes
+      result: Un bilan des changements de classe.
+  kit: demonstrations/donnees-bleues-trois-demonstrations.zip
+  details: Le dossier contient les trois démonstrations. Ouvrir 01-ilots-chaleur.qmd.
+demonstration-acp-quebec:
+  summary: Six indicateurs du recensement de 2021 décrivent 661 subdivisions québécoises d’au moins 1 000 habitants. La classe construit une analyse en composantes principales et interprète la position des territoires.
+  note: Les résultats portent sur les territoires. Ils ne permettent pas d’attribuer ces caractéristiques à chaque personne qui y habite.
+  question: Quelles dimensions communes résument les six indicateurs municipaux ?
+  objectives: [Justifier le choix des dénominateurs., Expliquer la standardisation et interpréter les axes d’une ACP.]
+  steps:
+    - task: Préparer les indicateurs du recensement
+      result: Une table de six indicateurs par territoire.
+    - task: Standardiser les variables et calculer l’ACP
+      result: La variance expliquée par chaque axe.
+    - task: Comparer les projections et les choix de traitement
+      result: Une interprétation des axes et de leur sensibilité.
+  kit: demonstrations/donnees-bleues-trois-demonstrations.zip
+  details: Le dossier contient les trois démonstrations. Ouvrir 02-acp-quebec.qmd.
+demonstration-crues-saint-charles:
+  summary: Les débits maximaux de la rivière Saint-Charles entre 1969 et 2010 servent à estimer des crues rares. La classe ajuste une loi lognormale et explore la sensibilité des estimations par bootstrap.
+  note: Les quantiles historiques servent à discuter de l’extrapolation. Ils ne constituent pas une évaluation du risque actuel.
+  question: Comment estimer une crue centennale à partir de 42 années de données ?
+  objectives: [Relier un quantile à une probabilité de dépassement., Mesurer l’incertitude d’une extrapolation.]
+  steps:
+    - task: Examiner les maxima et les codes de qualité
+      result: Une série de 42 maxima annuels.
+    - task: Ajuster la loi lognormale
+      result: Des quantiles associés à des périodes de retour.
+    - task: Rééchantillonner la série par bootstrap
+      result: Un bilan de la variabilité des estimations.
+  kit: demonstrations/donnees-bleues-trois-demonstrations.zip
+  details: Le dossier contient les trois démonstrations. Ouvrir 03-crues-saint-charles.qmd.

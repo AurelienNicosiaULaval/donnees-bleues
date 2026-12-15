@@ -8,50 +8,22 @@ execute:
 body-classes: hub-page resource-page application-resource
 ---
 
-::: {.tool-page}
-[Outils et tutoriels](../applications.qmd) / ggplot builder
-
-::: {.tool-hero}
-::: {.tool-hero-copy .resource-detail-header}
-::: {.resource-kind}
-QUÉBEC · FORÊT · GGPLOT2
-:::
-
 ```{r}
-#| label: resource-notice-identity
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("ggplot-builder-donnees-bleues")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("ggplot-builder-donnees-bleues")
 ```
 
-# Construire un graphique, couche après couche
+## Source
 
-Choisir une mesure, une forme et des couleurs; observer le graphique et le
-code qui le produit. L’atelier utilise les 200 arbres du Québec du jeu
-pédagogique figé v1.0.0.
+Les mesures proviennent de l’inventaire forestier du MRNF (PET5). Le [fichier pédagogique](https://github.com/AurelienNicosiaULaval/arbres_quebec/releases/tag/v1.0.0) regroupe 200 arbres, à raison de 50 par espèce.
 
-::: {.tool-actions}
-[Ouvrir le ggplot builder](https://donneesbleues.ca/outils/ggplot-builder/){.dataset-button}
-[Voir les données](../datasets/arbres-quebec/fiche.qmd){.dataset-button .secondary}
-:::
+## Guide pour l’enseignement {#guide-enseignement}
 
-::: {.tool-author}
-Créé par [Aurélien Nicosia](../about.qmd#aurélien-nicosia) · Université Laval
+Proposez de représenter le diamètre et la hauteur. Ajoutez ensuite une couleur par espèce. Faites identifier la ligne de code modifiée et demandez si la couleur change le nombre de points.
 
-Application Shiny · Exécution dans le navigateur.
-:::
-:::
-
-::: {.tool-visual}
-![Comparaison des hauteurs des arbres par espèce](../assets/cards/ggplot-builder-donnees-bleues.png){fig-alt="Quatre boîtes horizontales montrent les hauteurs des arbres par espèce. Chaque observation est représentée par un point et chaque moyenne par un losange."}
-
-Graphique produit avec le builder et les données MRNF / PET5.
-:::
-:::
-
-::: {.tool-content}
-## Dans l’atelier
+### Dans l’atelier
 
 - Cinq étapes pour relier les données, la géométrie, les couleurs, les couches et la finition au code ggplot2.
 - Des points, des boîtes, des violons, des densités et des histogrammes.
@@ -63,7 +35,7 @@ Les points de départ proposent un portrait des espèces, un nuage
 diamètre-hauteur et des distributions. Trois défis invitent à explorer
 les couches et les valeurs manquantes.
 
-## Commencer
+### Commencer
 
 Choisir « Partir de zéro », puis avancer de « 1 · Données » à « 5 · Finition ».
 Consulter le code pour repérer ce que chaque étape ajoute. Les réglages des
@@ -78,7 +50,7 @@ et exécuter `LANCER.R` dans son dossier. Un [exemple de graphique en R](../asse
 est également disponible. Le script R exporté par le builder importe le
 CSV versionné depuis Internet et reproduit les réglages choisis.
 
-## Interpréter les graphiques
+### Interpréter les graphiques
 
 Le jeu contient 50 arbres par espèce, provenant de 200 placettes distinctes.
 Cette sélection équilibrée facilite les comparaisons; elle ne permet pas
@@ -91,7 +63,7 @@ graphiques et les moyennes décrivent uniquement les arbres retenus.
 Les densités utilisent une largeur de bande automatique; la droite est
 descriptive et ne démontre pas une causalité.
 
-## Sources et réutilisation
+### Sources et réutilisation
 
 MRNF / PET5, sélection pédagogique d’Aurélien Nicosia (2026),
 [Arbres du Québec v1.0.0](https://github.com/AurelienNicosiaULaval/arbres_quebec/releases/tag/v1.0.0).
@@ -106,8 +78,6 @@ Le parcours reprend l’idée de construction progressive du
 [tutoriel Évolution d’un ggplot](https://aureliennicosia.shinyapps.io/TutorielGGplot/).
 Les graphiques et les exports ont été contrôlés techniquement. L’utilisation
 en classe n’est pas documentée.
-:::
-:::
 
 ```{r}
 #| label: dq-citations

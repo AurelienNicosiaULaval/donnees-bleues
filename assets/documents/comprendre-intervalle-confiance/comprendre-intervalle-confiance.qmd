@@ -1,0 +1,21 @@
+---
+title: "Que mesure un intervalle de confiance ?"
+lang: fr
+format: html
+---
+
+## La lecture à faire
+
+[Lire l’article](https://donneesbleues.ca/resources/comprendre-intervalle-confiance.html)
+
+## Les questions à se poser
+
+« Avec 5 000 tirages, l’intervalle contient 95 % des prix de vente à Québec. » Identifier trois problèmes dans cette affirmation.
+
+## Les pistes de réponse
+
+Les données sont des valeurs évaluées, pas des prix de vente. L’intervalle vise une moyenne ou une médiane de la population admissible, pas les valeurs individuelles. Enfin, 5 000 indique B; il ne prouve ni une couverture réelle de 95 % ni une meilleure information que les 600 observations de départ.
+
+[Expérimenter avec le bootstrap](https://donneesbleues.ca/resources/bootstrap-maisons-quebec.html) · [Faire l’activité](https://donneesbleues.ca/datasets/maisons-quebec/activite-bootstrap.html)
+
+Texte original : Aurélien Nicosia (2026), Université Laval, CC BY 4.0. [Données MAMH et attribution](https://donneesbleues.ca/datasets/maisons-quebec/DATA_LICENSES.md). Lecture accompagnée d’une activité dont les calculs sont exécutés; utilisation en classe non documentée. Les références sont proposées pour approfondir, sans reproduction de leurs exemples.

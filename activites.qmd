@@ -17,12 +17,13 @@ library(htmltools)
 source("R/utils_catalogue_ui.R")
 source("R/utils_resources.R")
 items <- pedagogical_activities(resource_catalogue())
-subjects <- lapply(items, function(x) catalogue_group(x$themes, "subjects"))
+subjects <- lapply(items, "[[", "subjects")
 concepts <- lapply(items, function(x) catalogue_group(x$concepts, "concepts"))
 filters <- c(list(
   list(name = "type", label = "Type d’activité", values = setNames(names(activity_paths), activity_paths)),
   list(name = "level", label = "Niveau d’enseignement", values = setNames(names(school_levels), school_levels))),
   catalogue_filter_definitions(unlist(subjects), unlist(concepts)))
+filters[[3]]$values <- sort(unique(unlist(subjects)))
 cat('<section class="activities-page catalogue-editorial" id="catalogue-activites" data-resource-catalogue="activite">',
     '<header><h1>Activités pédagogiques</h1></header><div class="activity-browser">')
 catalogue_controls("activite", length(items), filters)
@@ -31,25 +32,16 @@ for (i in seq_along(items)) {
   item <- items[[i]]
   path <- item$activity_path
   level <- unname(school_levels[item$school_levels])
-  status <- if (!is.null(item$pedagogical_status)) switch(item$pedagogical_status,
-    pret_a_enseigner = "Fichiers inclus", a_consolider = "Acquisition préalable", ebauche = "Ébauche")
   search <- resource_text(c(item$title, item$description, item$dataset_title, item$context,
-    item$themes, item$concepts, item$search_aliases, item$expected_output, item$prerequisites,
-    item$authors, item$courses, level))
+    item$themes, item$subjects, item$concepts, concepts[[i]], item$search_aliases, item$expected_output,
+    item$authors, item$activity_authors, item$courses, level, activity_paths[[path]]))
   attrs <- catalogue_attributes(c(type = path, title = item$title,
     theme = paste(subjects[[i]], collapse = "||"), concept = paste(concepts[[i]], collapse = "||"),
-    level = paste(item$school_levels, collapse = "||"), minutes = if (length(item$duration)) catalogue_duration_minutes(item$duration),
+    level = paste(item$school_levels, collapse = "||"),
     'date-added' = item$date_added, 'date-updated' = item$date_updated, search = search))
   cat('<article class="act-card" data-catalogue-card', attrs, '>',
-      resource_type_badge(path, activity_paths[[path]]),
       '<h2><a href="', catalogue_escape(item$url), '">', catalogue_escape(item$title), '</a></h2>',
-      '<p class="act-card-question">', catalogue_escape(item$description), '</p>', sep = '')
-  if (item$type != "activite") cat('<p class="act-card-prerequisites">', resource_escape(item$authors), '</p>', sep = '')
-  if (length(item$courses)) cat('<p class="act-card-prerequisites">Cours associé : ',
-      resource_escape(editorial_course_label(item$courses)), '</p>', sep = '')
-  labels <- c(level, item$duration, status)
-  if (length(labels)) cat('<div class="act-card-meta">', paste0('<span>', catalogue_escape(labels), '</span>', collapse = ''), '</div>', sep = '')
-  cat('</article>')
+      '<p class="act-author">', resource_escape(activity_author(item)), '</p></article>', sep = '')
 }
 cat('</div><p class="act-empty" data-empty-catalogue hidden>Aucune activité ne correspond aux filtres actuels.</p></div></div></section>')
 ```

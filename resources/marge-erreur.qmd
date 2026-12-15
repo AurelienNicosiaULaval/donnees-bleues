@@ -9,24 +9,14 @@ execute:
 body-classes: hub-page resource-page document-resource
 ---
 
-[Lectures et documents](../lectures.qmd) / Marge d’erreur
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("marge-erreur")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("marge-erreur")
 ```
 
-# Une seule marge d’erreur pour plusieurs proportions?
-
-Lire la méthodologie d’un sondage, retrouver une marge maximale et distinguer les résultats nationaux des résultats provinciaux.
-
-[Télécharger le document Quarto](../assets/documents/marge-erreur/marge-erreur.qmd){.dataset-button .secondary download="marge-erreur.qmd"}
-:::
-
-## Une lecture pour amorcer la discussion
+## La lecture à faire {#lecture}
 
 Dans un article publié à l’approche de l’élection fédérale de 2025, Dominique Scali rapporte les résultats d’un sondage Nanos commandé par CTV News. L’article indique que 86 % des Canadiens considèrent cette élection plus importante que les précédentes. Il présente aussi des résultats provinciaux, dont 79,2 % au Québec.
 
@@ -36,7 +26,7 @@ Cette lecture peut commencer par une discussion sur la méthode, puis se poursui
 
 À lire : Dominique Scali, [*La plupart des Canadiens considèrent que cette élection-ci est « plus importante » que les autres*](https://www.journaldemontreal.com/2025/04/06/la-plupart-des-canadiens-considerent-que-cette-election-ci-est-plus-importante-que-les-autres), *Le Journal de Montréal*, 6 avril 2025.
 
-## Questions à discuter en classe
+## Les questions à se poser
 
 ### Lire la méthodologie
 
@@ -71,7 +61,7 @@ Cette lecture peut commencer par une discussion sur la méthode, puis se poursui
 18. De quels éléments dépend la marge d’erreur d’une proportion dans la formule utilisée?
 19. Que devrait préciser un article qui annonce une seule marge d’erreur tout en présentant plusieurs proportions et des résultats par sous-groupes?
 
-## Pistes pour les personnes enseignantes
+## Les pistes de réponse
 
 ### 1 à 8. Population, collecte et niveau de confiance
 
@@ -157,13 +147,13 @@ Une note plus explicite pourrait dire : « La marge d’erreur annoncée est la 
 
 Une marge d’échantillonnage ne couvre pas les biais de couverture, de non-réponse ou de mesure.
 
-## Attribution et réutilisation
+### Attribution et réutilisation
 
 Anne-Sophie Charest, Université Laval.
 
 Ce document est proposé sous licence [Creative Commons Attribution, Pas d’utilisation commerciale 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr). Cette licence permet son partage et son adaptation à des fins non commerciales, avec attribution et indication des modifications. Elle ne s’applique pas à l’article du Journal de Montréal ni au rapport Nanos, qui restent hébergés à leur source.
 
-## Sources
+### Sources
 
 - Dominique Scali, *La plupart des Canadiens considèrent que cette élection-ci est « plus importante » que les autres*, *Le Journal de Montréal*, 6 avril 2025.
 - Nanos Research, [*Most Canadians think this upcoming election is more important than previous federal elections*](https://nanos.co/wp-content/uploads/2025/04/2025-2808-CTV-March-Populated-Report.pdf), avril 2025, particulièrement les pages 5, 9 et 10.

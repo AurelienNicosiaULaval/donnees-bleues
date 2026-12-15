@@ -18,6 +18,8 @@ courses: [] # Sigles, titres et établissement, uniquement si usage documenté
 related_datasets: [] # Identifiants de jeux existants, p. ex. bixi
 license: Conditions vérifiées ou mention explicite de leur absence
 note: Limites ou précautions utiles
+personal_note: # Note personnelle fournie par la personne qui signe l’activité
+# activity_authors: [Créateur de la discussion, si différent des auteurs de l’article]
 
 # Dates de la fiche dans le répertoire, distinctes de la période des données.
 # Renseigner la date réelle à l’ajout, puis conserver date_added.

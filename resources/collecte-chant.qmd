@@ -9,25 +9,14 @@ execute:
 body-classes: hub-page resource-page document-resource
 ---
 
-[Lectures et documents](../lectures.qmd) / Collecte de données
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("collecte-chant")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("collecte-chant")
 ```
 
-# Qui chante juste?
-
-Exploration des sources de biais dans une collecte de données, par Anne-Sophie Charest, Université Laval.
-
-[Lire l’article de La Presse+](https://plus.lapresse.ca/screens/ef813962-3b94-48b3-9890-03c8de359be6__7C___0.html){.dataset-button}
-[Télécharger le document Quarto](../assets/documents/collecte-chant/collecte-chant.qmd){.dataset-button .secondary download="collecte-chant.qmd"}
-:::
-
-## Une lecture pour amorcer la discussion
+## La lecture à faire {#lecture}
 
 Dans un article de La Presse+, Marie Tison rapporte les propos d’Isabelle Peretz, professeure à l’Université de Montréal et alors titulaire de la Chaire de recherche du Canada en neurocognition de la musique. Selon la chercheuse, environ 90 % des personnes chantent juste. Pour arriver à ce chiffre, son équipe a réalisé une collecte durant laquelle un étudiant parcourait les parcs de Montréal et demandait aux personnes rencontrées de chanter Gens du pays, sous prétexte de son anniversaire.
 
@@ -35,7 +24,7 @@ Dans un article de La Presse+, Marie Tison rapporte les propos d’Isabelle Pere
 
 Cette lecture permet de discuter de la population visée, du choix des participants, de la non-réponse et de la mesure. La personne enseignante peut sélectionner les questions qui correspondent aux notions abordées dans son cours, après une lecture préalable ou comme amorce en classe.
 
-## Questions à discuter en classe
+## Les questions à se poser
 
 1. À quelle population le chiffre de 90 % est-il censé s’appliquer? Les personnes rencontrées dans les parcs montréalais permettent-elles de la représenter?
 2. Quelle méthode d’échantillonnage semble avoir été utilisée? Le récit permet-il de parler d’un échantillon aléatoire?
@@ -44,7 +33,7 @@ Cette lecture permet de discuter de la population visée, du choix des participa
 5. Quelles autres caractéristiques de la collecte pourraient influencer les résultats, notamment le choix des parcs, le moment de la collecte, la chanson ou la présence d’autres personnes?
 6. Comment organiserait-on une collecte plus rigoureuse? Quelles informations voudrait-on connaître avant de généraliser le chiffre de 90 %?
 
-## Pistes pour les personnes enseignantes
+## Les pistes de réponse
 
 Les pistes suivantes proposent des mécanismes à discuter, plutôt qu’un barème unique. L’article ne décrit pas nécessairement tout le protocole scientifique : une information absente du récit n’était pas forcément absente de l’étude.
 
@@ -112,7 +101,7 @@ Autre lecture, plus courte, en anglais : [*Key surveys overestimate COVID-19 vac
 
 Piste de réponse : recueillir davantage de performances pourrait réduire la variabilité due à la taille de l’échantillon, sans corriger l’exclusion des personnes qui ne fréquentent pas ces parcs, les refus liés à la capacité à chanter ou une évaluation systématiquement trop indulgente. La qualité de la collecte compte donc autant que le nombre de participants.
 
-## Attribution et réutilisation
+### Attribution et réutilisation
 
 Lecture et questions proposées par Anne-Sophie Charest, Université Laval, à partir de son activité « Qui sait compter qui sait chanter? », utilisée dans STT-2902, Modélisation statistique.
 

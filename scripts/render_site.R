@@ -73,6 +73,7 @@ for (input in site_inputs()) {
   run_quarto(c("render", input, "--execute", "--no-cache", "--no-clean"))
 }
 
+source("scripts/build_activity_kits.R", local = TRUE)
 source("scripts/build_demonstrations.R", local = TRUE)
 source("scripts/build_news_feed.R", local = TRUE)
 prune_unpublished_site("docs", catalogue)

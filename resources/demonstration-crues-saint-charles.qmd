@@ -6,35 +6,14 @@ embed-resources: true
 body-classes: hub-page resource-page document-resource
 ---
 
-[Lectures et documents](../lectures.qmd) / Eau et hydrologie
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
-#| label: resource-notice-identity
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("demonstration-crues-saint-charles")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("demonstration-crues-saint-charles")
 ```
 
-# Crues de la Saint-Charles : comprendre une période de retour
-
-Comment estimer une crue centennale avec 42 années de données ? Cette démonstration reprend les maxima annuels 1969-2010 de la station 050904 sur la rivière Saint-Charles et examine l’ajustement d’une loi lognormale.
-
-[Lire la démonstration](../demonstrations/03-crues-saint-charles.html){.dataset-button}
-[Télécharger les fichiers Quarto et les données (ZIP)](../demonstrations/donnees-bleues-trois-demonstrations.zip){.dataset-button .secondary download="donnees-bleues-trois-demonstrations.zip"}
-:::
-
-## Le parcours pédagogique
-
-Parcours proposé : 90 à 120 minutes. Préalables : moyenne, écart-type, quantile et bases de R.
-
-- Lire les maxima annuels du débit journalier et les codes de qualité.
-- Ajuster une loi lognormale et comparer les conventions d’estimation.
-- Relier un quantile, une probabilité de dépassement et une période de retour.
-- Examiner l’incertitude par bootstrap et les limites de l’extrapolation.
-
-Le code R, les résultats, les graphiques et les exercices corrigés accompagnent chaque étape. Les 42 observations sont fournies avec leur provenance.
+[Lire la démonstration](../demonstrations/03-crues-saint-charles.html)
 
 ## Ce que l’analyse reproduit
 

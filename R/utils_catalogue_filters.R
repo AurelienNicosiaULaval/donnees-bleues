@@ -1,9 +1,9 @@
 # Les filtres regroupent les étiquettes détaillées sans réécrire les notices.
-catalogue_navigation <- function() yaml::read_yaml("data/metadata/navigation.yml")
+catalogue_navigation <- function(root = ".") yaml::read_yaml(file.path(root, "data/metadata/navigation.yml"))
 
-catalogue_group <- function(values, field) {
+catalogue_group <- function(values, field, navigation = catalogue_navigation()) {
   terms <- trimws(unlist(strsplit(paste(values, collapse = ";"), ";", fixed = TRUE)))
-  groups <- catalogue_navigation()[[field]]
+  groups <- navigation[[field]]
   names(groups)[vapply(groups, function(group) any(terms %in% unlist(group)), logical(1))]
 }
 

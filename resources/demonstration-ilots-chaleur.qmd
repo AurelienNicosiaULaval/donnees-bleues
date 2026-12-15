@@ -6,35 +6,14 @@ embed-resources: true
 body-classes: hub-page resource-page document-resource
 ---
 
-[Lectures et documents](../lectures.qmd) / Climat et territoire
-
-::: {.resource-hero .resource-detail-header}
 ```{r}
-#| label: resource-notice-identity
 #| echo: false
 #| results: asis
-source(if (file.exists("R/utils_resources.R")) "R/utils_resources.R" else "../R/utils_resources.R")
-render_resource_notice_identity("demonstration-ilots-chaleur")
+source(if (file.exists("R/utils_activity_sheet.R")) "R/utils_activity_sheet.R" else "../R/utils_activity_sheet.R")
+render_notice_activity("demonstration-ilots-chaleur")
 ```
 
-# Îlots de chaleur : comprendre k-means
-
-Comment des températures continues deviennent-elles des classes sur une carte ? Cette démonstration refait le classement sur 9 806 pixels du produit cartographique INSPQ / CERFO, autour de Québec.
-
-[Lire la démonstration](../demonstrations/01-ilots-chaleur.html){.dataset-button}
-[Télécharger les fichiers Quarto et les données (ZIP)](../demonstrations/donnees-bleues-trois-demonstrations.zip){.dataset-button .secondary download="donnees-bleues-trois-demonstrations.zip"}
-:::
-
-## Le parcours pédagogique
-
-Parcours proposé : 90 minutes. Préalables : moyenne, variance et bases de R.
-
-- Comprendre la variable étudiée et l’unité représentée par un pixel.
-- Ajuster k-means, ordonner les classes et interpréter leurs centres.
-- Comparer plusieurs nombres de groupes et changer le territoire retenu.
-- Vérifier la sensibilité du classement et répondre aux exercices corrigés.
-
-Le code R, les tableaux et les graphiques sont présentés avec leur interprétation. Le document est autonome ; les données nécessaires au calcul sont incluses dans le téléchargement.
+[Lire la démonstration](../demonstrations/01-ilots-chaleur.html)
 
 ## Ce que l’analyse reprend
 

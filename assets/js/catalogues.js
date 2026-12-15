@@ -80,16 +80,20 @@ function datasetRange(panel, update) {
   };
 }
 
-// Les mêmes filtres et tris servent aux catalogues et à la recherche commune.
+// Les mêmes filtres servent aux catalogues et à la recherche commune.
 document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
   const query = root.querySelector('[data-query]');
   const filters = [...root.querySelectorAll('[data-filter]')];
   const cards = [...root.querySelectorAll('[data-catalogue-card]')];
-  const grid = root.querySelector('[data-catalogue-results]');
+  const groups = [...root.querySelectorAll('[data-choices]')].map(panel => ({
+    key: panel.dataset.choices,
+    all: panel.dataset.match === 'all',
+    choices: [...panel.querySelectorAll('input[type="checkbox"]')]
+  }));
+  const choices = groups.flatMap(group => group.choices);
   const count = root.querySelector('[data-result-count]');
   const empty = root.querySelector('[data-empty-catalogue]');
   const active = root.querySelector('[data-active-filters]');
-  const sort = root.querySelector('[data-sort]');
   const normalize = value => (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   const tokens = value => (value || '').split(/\|\||;/).map(term => term.trim()).filter(Boolean);
   const labels = {
@@ -118,6 +122,10 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
       setFilter(field, value);
       if (filterValue(field) && field.closest('.dataset-filter')) field.closest('.dataset-filter').open = true;
     }
+    groups.forEach(({key, choices}) => {
+      const values = params.getAll(key);
+      choices.forEach(field => { field.checked = values.includes(field.value); });
+    });
     const selected = new Set(params.getAll('feature'));
     if (selected.has('Mixtes')) {
       selected.add('Numériques');
@@ -125,7 +133,6 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
     }
     typeChoices.forEach(field => { field.checked = selected.has(field.value); });
     ranges.forEach(range => range.restore(params));
-    sort.value = [...sort.options].some(option => option.value === params.get('sort')) ? params.get('sort') : 'added';
   }
   function remember(selectedTypes) {
     const params = new URLSearchParams(location.search);
@@ -146,7 +153,10 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
     }
     ranges.forEach(range => range.remember(params));
     params.delete('sort');
-    if (sort.value !== 'added') params.set('sort', sort.value);
+    groups.forEach(({key, choices}) => {
+      params.delete(key);
+      for (const field of choices) if (field.checked) params.append(key, field.value);
+    });
     for (const key of ['author', 'course']) {
       if (legacy[key]) params.set(key, legacy[key]);
       else if (root.dataset.resourceCatalogue === 'ressource') params.delete(key);
@@ -171,25 +181,25 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
   function update() {
     const words = normalize(query.value).split(/\s+/).filter(Boolean);
     const selectedTypes = typeChoices.filter(field => field.checked);
+    const applied = groups.map(({key, all, choices}) => ({
+      key, all, selected: choices.filter(field => field.checked)
+    })).filter(group => group.selected.length);
     let visible = 0;
     for (const card of cards) {
       const present = tokens(card.dataset.feature);
       const typeMatches = selectedTypes.every(field => present.includes(field.value));
       const matches = words.every(word => normalize(card.dataset.search).includes(word)) &&
-        typeMatches && filters.every(field => cardMatches(card, field)) && ranges.every(range => range.matches(card)) &&
+        applied.every(({key, all, selected}) => {
+          const terms = tokens(card.dataset[key]);
+          const has = field => terms.includes(field.value);
+          return all ? selected.every(has) : selected.some(has);
+        }) && typeMatches && filters.every(field => cardMatches(card, field)) && ranges.every(range => range.matches(card)) &&
         Object.entries(legacy).every(([key, value]) => tokens(card.dataset[key]).includes(value));
       card.hidden = !matches;
       visible += Number(matches);
     }
     count.textContent = `${visible} ${labels[root.dataset.resourceCatalogue][visible === 1 ? 0 : 1]} sur ${cards.length}`;
     empty.hidden = visible !== 0;
-    if (root.dataset.resourceCatalogue === 'activite' && !visible) {
-      const level = filters.find(field => field.dataset.filter === 'level');
-      const undocumented = level.value && !cards.some(card => tokens(card.dataset.level).includes(level.value));
-      empty.textContent = undocumented
-        ? 'Aucune activité n’a encore été associée à ce niveau d’enseignement.'
-        : 'Aucune activité ne correspond aux filtres actuels.';
-    }
     active.replaceChildren();
     filters.filter(field => filterValue(field)).forEach(field => {
       const group = field.closest('.dataset-filter');
@@ -199,7 +209,7 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
         setFilter(field, ''); update(); if (group) group.open = true; field.focus();
       });
     });
-    selectedTypes.forEach(field => addChip(field.labels[0].textContent.trim(), () => {
+    [...selectedTypes, ...choices.filter(field => field.checked)].forEach(field => addChip(field.labels[0].textContent.trim(), () => {
       field.checked = false;
       update();
       field.closest('details').open = true;
@@ -209,33 +219,17 @@ document.querySelectorAll('[data-resource-catalogue]').forEach(root => {
     Object.entries(legacy).forEach(([key, value]) => {
       addChip(value, () => { delete legacy[key]; update(); query.focus(); });
     });
-    const byTitle = (a, b) => a.dataset.title.localeCompare(b.dataset.title, 'fr', { numeric: true });
-    function compare(a, b) {
-      if (sort.value === 'title-desc') return byTitle(b, a);
-      if (sort.value === 'title') return byTitle(a, b);
-      const key = sort.value === 'updated' ? 'dateUpdated' : sort.value.startsWith('duration') ? 'minutes' : 'dateAdded';
-      const first = key === 'minutes' ? Number(a.dataset[key]) : Date.parse(a.dataset[key]);
-      const second = key === 'minutes' ? Number(b.dataset[key]) : Date.parse(b.dataset[key]);
-      // Une valeur manquante reste en fin de liste quel que soit le sens du tri.
-      if (!Number.isFinite(first)) return Number.isFinite(second) ? 1 : byTitle(a, b);
-      if (!Number.isFinite(second)) return -1;
-      const delta = sort.value === 'duration' ? first - second : second - first;
-      return delta || byTitle(a, b);
-    }
-    cards.slice().sort(compare).forEach(card => grid.append(card));
     remember(selectedTypes);
   }
   query.addEventListener('input', update);
   filters.forEach(field => field.addEventListener(['search', 'number'].includes(field.type) ? 'input' : 'change', update));
-  typeChoices.forEach(field => field.addEventListener('change', update));
-  sort.addEventListener('change', update);
+  [...typeChoices, ...choices].forEach(field => field.addEventListener('change', update));
   root.querySelector('[data-reset]').addEventListener('click', () => {
     query.value = '';
     filters.forEach(field => setFilter(field, ''));
-    typeChoices.forEach(field => { field.checked = false; });
+    [...typeChoices, ...choices].forEach(field => { field.checked = false; });
     ranges.forEach(range => range.reset());
     Object.keys(legacy).forEach(key => { delete legacy[key]; });
-    sort.value = 'added';
     update();
     query.focus();
   });

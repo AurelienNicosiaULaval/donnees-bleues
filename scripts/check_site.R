@@ -185,9 +185,22 @@ activities <- pedagogical_activities(resources)
 activity_hub <- documents[[file.path(root, 'activites.html')]]
 cards <- xml2::xml_find_all(activity_hub, '//article[@data-catalogue-card]')
 targets <- xml2::xml_attr(xml2::xml_find_first(cards, './/h2/a'), 'href')
-levels <- xml2::xml_attr(xml2::xml_find_all(activity_hub, '//select[@data-filter="level"]/option'), 'value')
+levels <- xml2::xml_attr(xml2::xml_find_all(activity_hub, '//fieldset[@data-choices="level"]//input'), 'value')
 stopifnot(!anyDuplicated(targets), setequal(targets, vapply(activities, '[[', '', 'url')),
           identical(levels[nzchar(levels)], names(school_levels)))
+for (doc in documents) stopifnot(!length(xml2::xml_find_all(doc, '//*[@data-sort]')))
+for (field in c("level", "theme", "concept")) {
+  group <- xml2::xml_find_first(activity_hub, sprintf('//fieldset[@data-choices="%s"]', field))
+  stopifnot(identical(xml2::xml_attr(group, 'data-match'), if (field == 'concept') 'all' else 'any'),
+            length(xml2::xml_find_all(group, './/input[@type="checkbox"]')) > 1L)
+}
+source('R/utils_contribution_models.R')
+models <- documents[[file.path(root, 'contribuer.html')]]
+examples <- xml2::xml_attr(xml2::xml_find_all(models, '//div[@class="model-list"]//a'), 'href')
+for (model in contribution_models) {
+  stopifnot(paste0(model$url, '#modele') %in% examples,
+    paste0('templates/modele-', model$file, '.md') %in% sub('^[.]/', '', examples))
+}
 site_url <- 'https://donneesbleues.ca/'
 page_links <- function(path, xpath) {
   hrefs <- xml2::xml_attr(xml2::xml_find_all(documents[[file.path(root, path)]], xpath), 'href')
@@ -195,6 +208,28 @@ page_links <- function(path, xpath) {
 }
 for (item in activities) {
   card <- cards[match(item$url, targets)]
+  doc <- documents[[file.path(root, item$url)]]
+  heading <- xml2::xml_find_first(doc, '//header[@data-activity-path]')
+  label <- function(node, query) trimws(xml2::xml_text(xml2::xml_find_all(node, query)))
+  actions <- label(doc, '//div[@class="lesson-actions"]/a')
+  headings <- label(doc, '//main//h2')
+  title <- label(heading, './/h1')
+  if (!identical(label(card, './h2/a'), title) ||
+      !identical(label(card, './p[@class="act-author"]'), label(heading, './/div[@class="lesson-creator"]/strong')) ||
+      !identical(label(heading, './/span[contains(@class,"resource-badge")]'), activity_paths[[item$activity_path]]) ||
+      !identical(xml2::xml_attr(heading, 'data-activity-path'), item$activity_path) ||
+      !identical(xml2::xml_attr(card, 'data-theme'), paste(item$subjects, collapse = '||')) ||
+      !identical('Niveaux suggérés' %in% label(heading, './/dt'), item$suggested) ||
+      !length(label(heading, './/div[@class="lesson-creator"]/p')) ||
+      !switch(item$activity_path,
+        application = identical(actions, c('Ouvrir', 'Guide pour l’enseignement')) && 'Source' %in% headings,
+        document = identical(actions, c('Lire l’article', 'Télécharger la discussion')) &&
+          all(c('La lecture à faire', 'Les questions à se poser', 'Les pistes de réponse') %in% headings),
+        activite = 'Télécharger pour R' %in% actions &&
+          all(c('Question scientifique', 'Objectifs de l’activité', 'Étapes proposées') %in% headings) &&
+          length(label(doc, '//div[@class="analysis-plan"]//ol/li/ul/li')) > 0L)) {
+    errors <- c(errors, paste(item$url, 'fiche, actions ou carte incohérentes.'))
+  }
   stopifnot(identical(xml2::xml_attr(card, 'data-type'), item$activity_path),
     identical(xml2::xml_attr(card, 'data-level'), paste(item$school_levels, collapse = '||')))
   for (id in item$related_datasets) {

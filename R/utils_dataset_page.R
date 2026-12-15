@@ -189,7 +189,7 @@ dataset_activity_cards <- function(metadata, ctx) {
   cards <- vapply(activities, function(item) {
     href <- dataset_activity_href(item)
     status <- dataset_activity_status_label(item)
-    meta <- c(item$duration, status[nzchar(status)])
+    meta <- status[nzchar(status)]
     paste0('<article class="dataset-activity-card"><h3><a href="', dataset_html_escape(href), '">',
       dataset_html_escape(item$title), '</a></h3><p>', dataset_html_escape(paste(meta, collapse = " · ")),
       '</p></article>')

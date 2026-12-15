@@ -75,12 +75,20 @@ dataset_catalogue_filter <- function(filter) {
   cat('</div></details>')
 }
 
-catalogue_sort_control <- function(kind) {
-  cat('<label class="catalogue-sort" for="', kind, '-sort">Trier par<select id="', kind,
-      '-sort" data-sort><option value="added">Ajouts récents</option><option value="updated">Mises à jour récentes</option>',
-      '<option value="title">Titre A à Z</option><option value="title-desc">Titre Z à A</option>',
-      if (kind == "activite") '<option value="duration">Durée croissante</option><option value="duration-desc">Durée décroissante</option>' else '',
-      '</select></label>', sep = '')
+activity_choices <- function(filter) {
+  key <- filter$name
+  all <- identical(key, "concept")
+  options <- filter$values
+  if (is.null(names(options))) names(options) <- options
+  cat('<fieldset class="activity-choices" data-choices="', key, '" data-match="', if (all) 'all' else 'any',
+      '"><legend>', catalogue_escape(filter$label), '</legend>', sep = '')
+  if (all) cat('<p>Toutes les notions cochées doivent être présentes.</p>')
+  if (key == "level") cat('<p>Les niveaux suggérés servent à orienter la recherche.</p>')
+  for (name in names(options)) {
+    cat('<label><input type="checkbox" name="', key, '" value="',
+        catalogue_escape(options[[name]]), '">', catalogue_escape(name), '</label>', sep = '')
+  }
+  cat('</fieldset>')
 }
 
 catalogue_controls <- function(kind, count, filters) {
@@ -97,12 +105,12 @@ catalogue_controls <- function(kind, count, filters) {
       'Rechercher<input id="', id, '" data-query type="search" placeholder="',
       if (sidebar) 'Titre ou mot-clé' else 'Titre, notion, lieu, auteur ou cours', '" autocomplete="off"></label>',
       sep = '')
-  if (!sidebar) catalogue_sort_control(kind)
   cat('<details class="catalogue-filter-panel" id="', panels[[kind]], '" open>',
       '<summary>', if (kind == "activite") "Filtres" else "Affiner les résultats",
       '</summary><div class="catalogue-filter-fields">', sep = '')
   for (filter in filters) {
     if (kind == "donnees") dataset_catalogue_filter(filter)
+    else if (kind == "activite" && filter$name != "type") activity_choices(filter)
     else if (kind == "activite") catalogue_select(filter$name, filter$label, filter$values, kind = kind)
     else catalogue_select(filter$name, filter$label, filter$values, filter$help, kind)
   }
@@ -110,7 +118,7 @@ catalogue_controls <- function(kind, count, filters) {
   cat('</div></details>', if (sidebar) paste0(reset, '</div><div class="', if (kind == 'donnees') 'dataset-matches' else 'activity-matches', '">') else '</div>',
       '<div class="catalogue-results-bar"><p data-result-count role="status" aria-live="polite">',
       count, if (sidebar) paste0(' ', section, '</p>') else ' ressources</p>', sep = '')
-  if (sidebar) catalogue_sort_control(kind) else cat(reset)
+  if (!sidebar) cat(reset)
   cat('</div>',
       '<div class="catalogue-active-filters" data-active-filters aria-label="Filtres appliqués"></div>', sep = '')
 }
