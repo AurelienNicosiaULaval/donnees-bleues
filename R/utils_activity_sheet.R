@@ -29,8 +29,11 @@ activity_heading <- function(x, root) {
     if (length(values)) h$div(h$dt(label), h$dd(paste(values, collapse = ", ")))
   }
   datasets <- lapply(x$datasets, function(m) {
-    h$a(href = file.path(root, "datasets", m$id, "fiche.html"),
-      h$i(class = "bi bi-table", `aria-hidden` = "true"), " ", m$title)
+    illustration <- file.path(root, "assets", "illustrations", "datasets", paste0(m$id, ".webp"))
+    h$a(class = "sheet-activities lesson-dataset", href = file.path(root, "datasets", m$id, "fiche.html"),
+      `aria-label` = paste("Ouvrir le jeu de données", m$title),
+      h$img(src = illustration, alt = "", width = 960, height = 540),
+      h$span(m$title))
   })
   # Les dates et les références restent disponibles sans ajouter de rubriques.
   citations <- dq_sources(if (x$type == "activite") x$dataset_id else x$id)
@@ -43,9 +46,8 @@ activity_heading <- function(x, root) {
       `data-date-added` = x$date_added, `data-date-updated` = x$date_updated,
       lapply(citations, function(entry) h$meta(itemprop = "citation", content = entry$citation)),
       h$div(class = "lesson-title",
-        h$h1(x$title),
+        h$div(class = "lesson-copy", h$h1(x$title), h$p(class = "lesson-intro", x$summary)),
         h$div(class = "lesson-links", htmltools::HTML(resource_type_badge(path, activity_paths[[path]])), datasets)),
-      h$p(class = "lesson-intro", x$summary),
       h$dl(class = "lesson-facts",
         info(if (x$suggested) "Niveaux suggérés" else "Niveau d’enseignement", school_levels[x$school_levels]),
         info(if (length(x$subjects) > 1L) "Sujets" else "Sujet", x$subjects),

@@ -39,8 +39,17 @@ for (i in seq_along(items)) {
     level = paste(item$school_levels, collapse = "||"),
     'date-added' = item$date_added, 'date-updated' = item$date_updated, search = search))
   cat('<article class="act-card" data-catalogue-card', attrs, '>',
+      resource_type_badge(path, activity_paths[[path]]),
       '<h2><a href="', catalogue_escape(item$url), '">', catalogue_escape(item$title), '</a></h2>',
-      '<p class="act-author">', resource_escape(activity_author(item)), '</p></article>', sep = '')
+      '<p class="act-card-question">', catalogue_escape(item$description), '</p>', sep = '')
+  if (length(item$courses)) cat('<p class="act-card-prerequisites">Cours associé · ',
+      resource_escape(editorial_course_label(item$courses)), '</p>', sep = '')
+  levels <- if (length(level)) paste0(if (item$suggested) "Niveaux suggérés · " else "", paste(level, collapse = ", "))
+  access <- if (length(item$access_mode)) switch(item$access_mode,
+    frozen = "Fichiers inclus", source_required = "Acquisition préalable", documentation = "Documentation")
+  labels <- c(levels, access)
+  if (length(labels)) cat('<div class="act-card-meta">', paste0('<span>', catalogue_escape(labels), '</span>', collapse = ''), '</div>', sep = '')
+  cat('</article>')
 }
 cat('</div><p class="act-empty" data-empty-catalogue hidden>Aucune activité ne correspond aux filtres actuels.</p></div></div></section>')
 ```

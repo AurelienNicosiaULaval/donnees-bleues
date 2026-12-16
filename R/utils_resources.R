@@ -59,7 +59,7 @@ resource_catalogue <- function(root = ".") {
       dataset_title = a$dataset_title[i], related_datasets = a$dataset_id[i],
       context = a$context[i],
       expected_output = activity_metadata$expected_output,
-      pedagogical_status = a$pedagogical_status[i],
+      pedagogical_status = a$pedagogical_status[i], access_mode = a$access_mode[i],
       url = sub("[.]qmd$", ".html", a$activity_url[i]))
   }))
   c(result, lapply(resource_extra(root), function(x) {

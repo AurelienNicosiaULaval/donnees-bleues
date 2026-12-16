@@ -230,7 +230,11 @@ for (item in activities) {
   headings <- label(doc, '//main//h2')
   title <- label(heading, './/h1')
   if (!identical(label(card, './h2/a'), title) ||
-      !identical(label(card, './p[@class="act-author"]'), label(heading, './/div[@class="lesson-creator"]/strong')) ||
+      length(label(card, './p[@class="act-author"]')) ||
+      !identical(label(card, './span[contains(@class,"resource-badge")]/span'), activity_paths[[item$activity_path]]) ||
+      !identical(label(card, './p[@class="act-card-question"]'), item$description) ||
+      !identical(any(startsWith(label(card, './div[@class="act-card-meta"]/span'), 'Niveaux suggérés')), item$suggested) ||
+      !identical(label(heading, './/div[@class="lesson-creator"]/strong'), activity_author(item)) ||
       !identical(label(heading, './/span[contains(@class,"resource-badge")]'), activity_paths[[item$activity_path]]) ||
       !identical(xml2::xml_attr(heading, 'data-activity-path'), item$activity_path) ||
       !identical(xml2::xml_attr(card, 'data-theme'), paste(item$subjects, collapse = '||')) ||
@@ -252,8 +256,17 @@ for (item in activities) {
   }
   stopifnot(identical(xml2::xml_attr(card, 'data-type'), item$activity_path),
     identical(xml2::xml_attr(card, 'data-level'), paste(item$school_levels, collapse = '||')))
+  linked <- xml2::xml_find_all(heading, './/a[contains(@class,"lesson-dataset")]')
+  stopifnot(length(linked) == length(item$related_datasets))
   for (id in item$related_datasets) {
     sheet <- file.path('datasets', id, 'fiche.html')
+    target <- xml2::url_absolute(xml2::xml_attr(linked, 'href'), paste0(site_url, item$url))
+    link <- linked[target == paste0(site_url, sheet)]
+    image <- xml2::xml_attr(xml2::xml_find_all(link, './img'), 'src')
+    original <- file.path('assets', 'illustrations', 'datasets', paste0(id, '.webp'))
+    stopifnot(length(link) == 1L, length(image) == 1L, startsWith(image, "data:image/webp;base64,"),
+      identical(jsonlite::base64_dec(sub('^[^,]+,', '', image)), readBin(original, "raw", n = file.size(original))),
+      identical(label(link, './span'), read_yaml(file.path('datasets', id, 'metadata.yml'))$title))
     if (!paste0(site_url, sheet) %in% page_links(item$url, '//main//a[@href]') ||
         !paste0(site_url, item$url) %in% page_links(sheet, '//*[@id="activites-pedagogiques"]//a[@href]'))
       errors <- c(errors, paste('Lien manquant entre', item$url, 'et', sheet))
