@@ -89,3 +89,122 @@ demonstration-crues-saint-charles:
       result: Un bilan de la variabilité des estimations.
   kit: demonstrations/donnees-bleues-trois-demonstrations.zip
   details: Le dossier contient les trois démonstrations. Ouvrir 03-crues-saint-charles.qmd.
+
+actes-criminels-ethique-court:
+  summary: À partir des données du SPVM, la classe compare les catégories d’actes enregistrés à Montréal. Elle examine ensuite ce que ces nombres permettent de dire sur la sécurité publique.
+actes-criminels-rapport-long:
+  summary: La classe compare les actes enregistrés à Montréal selon l’année et le moment de la journée. Elle repère les périodes incomplètes avant de commenter les écarts.
+arbres-publics-essences-court:
+  summary: La classe choisit un arrondissement de Montréal et repère les essences les plus fréquentes dans l’inventaire des arbres publics.
+arbres-publics-carte-long:
+  summary: La classe compare le nombre d’arbres, la diversité des essences et le diamètre médian d’un arrondissement à l’autre. Elle vérifie combien de mesures sont disponibles.
+arbres-quebec-premiers-pas:
+  summary: La classe compare les diamètres et les hauteurs de 200 arbres répartis entre quatre espèces. Un nuage de points permet d’examiner la relation entre ces deux mesures.
+bibliotheques-visites-ratios-court:
+  summary: La classe calcule les visites par habitant pour comparer des bibliothèques qui desservent des populations de tailles différentes.
+bibliotheques-portrait-regional-long:
+  summary: La classe compare la fréquentation des bibliothèques selon la population desservie. Elle examine les ratios par catégorie et repère les données manquantes.
+bixi-disponibilite-stations-court:
+  summary: À partir d’un relevé du réseau BIXI, la classe calcule la part des places occupées par des vélos disponibles et repère les stations peu occupées.
+bixi-rapport-stations-long:
+  summary: La classe regroupe les stations BIXI selon leur capacité et compare la disponibilité des vélos. Elle vérifie aussi à quelle heure les stations ont transmis leur état.
+profil-financier-classes-court:
+  summary: La classe repère la part résidentielle dans les profils financiers municipaux et compare sa distribution selon la taille des municipalités.
+profil-financier-portrait-long:
+  summary: La classe examine cinq indicateurs fonciers et leurs unités. Elle compare ensuite les municipalités en tenant compte de leur population.
+camps-de-jour-quebec-comparer-couts:
+  summary: La classe calcule le coût de quatre semaines de camp de jour avec service de garde. Elle vérifie quels tarifs sont comparables pour une même famille.
+caribous-riviere-aux-feuilles-intervalles:
+  summary: Les positions des caribous sont enregistrées à des intervalles irréguliers. La classe compare deux façons de calculer la vitesse et interprète leurs différences.
+diplomation-comparaison-imse-court:
+  summary: La classe compare les taux de diplomation des deux déciles extrêmes de l’indice de milieu socioéconomique et mesure leur écart en points de pourcentage.
+diplomation-tendances-cohortes-long:
+  summary: La classe suit les taux de diplomation d’une cohorte à l’autre. Elle examine si l’écart entre les groupes se creuse, se réduit ou reste stable.
+condamnations-alimentaires-quebec-court:
+  summary: La classe regroupe les condamnations alimentaires par type d’établissement et décrit la répartition des amendes observées.
+condamnations-alimentaires-quebec-long:
+  summary: La classe rapproche les dates d’infraction et de jugement pour mesurer les délais. Elle examine les amendes et les types d’établissements concernés.
+construction-quartiers-quebec-densite-court:
+  summary: La classe compare les quartiers de Québec en rapportant le nombre de permis à leur superficie. Elle examine comment ce calcul change le classement.
+construction-quartiers-quebec-forme-batie-long:
+  summary: La classe calcule les densités de bâtiments et de permis pour chaque quartier de Québec. Un nuage de points permet de comparer les deux mesures.
+defavorisation-ecoles-primaires-court:
+  summary: La classe compare deux indices de défavorisation des écoles primaires. Elle examine leur lien sur un graphique et vérifie quelles écoles ont pu être retenues.
+defavorisation-ecoles-primaires-long:
+  summary: La classe étudie la relation entre l’indice de milieu socioéconomique, le seuil de faible revenu et l’effectif scolaire. Elle examine ensuite les résidus du modèle.
+ecoles-quebec-court:
+  summary: Une école peut occuper plusieurs immeubles. La classe compare les décomptes obtenus selon que l’on compte les liens, les organismes ou les bâtiments.
+ecoles-quebec-long:
+  summary: La classe compare les implantations scolaires entre les régions du Québec en distinguant les immeubles des organismes qui les occupent.
+emploi-regional-quebec-court:
+  summary: La classe compare les taux de chômage du Québec, de Montréal et de la Capitale-Nationale. Elle vérifie les indicateurs de qualité avant de commenter les variations.
+emploi-regional-quebec-long:
+  summary: La classe suit l’évolution des taux d’emploi et de chômage. Elle aligne les périodes et les unités pour comparer les territoires.
+empress-of-ireland-exploration:
+  summary: La classe reconstitue les effectifs à partir d’un tableau historique du naufrage de l’Empress of Ireland. Elle compare ensuite les proportions de survie selon les groupes.
+etablissements-carte-court:
+  summary: La classe choisit une ressource du répertoire scolaire et vérifie ce que représente chaque ligne avant de placer les établissements sur une carte.
+etablissements-acces-long:
+  summary: La classe compare plusieurs fichiers du réseau scolaire en précisant les unités observées, les régions manquantes et les possibilités de localisation.
+grhq-carte-court:
+  summary: La classe parcourt l’index des unités de téléchargement de la Géobase du réseau hydrographique du Québec et repère le bloc 08.
+grhq-jointure-long:
+  summary: La classe prépare une analyse spatiale à partir de la documentation du bloc 08. Elle repère les fichiers, les formats et les opérations nécessaires avant l’acquisition.
+interventions-pompiers-montreal-portrait-court:
+  summary: La classe regroupe les interventions des pompiers de Montréal par catégorie. Elle précise la période couverte pour interpréter les effectifs.
+interventions-pompiers-montreal-saisonnalite-long:
+  summary: La classe suit les interventions des pompiers de Montréal au fil des mois et compare leur répartition entre les arrondissements.
+maisons-quebec-bootstrap:
+  summary: La classe tire de nouveaux échantillons avec remise parmi 600 maisons de Québec. Elle construit des intervalles pour la moyenne et la médiane des valeurs au rôle.
+maisons-quebec-exploration:
+  summary: La classe examine la relation entre l’aire d’étages et la valeur au rôle des maisons de Québec. Elle compare les types de maisons et change l’échelle des axes.
+maisons-quebec-regression:
+  summary: La classe ajuste plusieurs modèles de valeur foncière et compare leurs erreurs de prédiction dans des voisinages réservés au test.
+meteo-quebec-court:
+  summary: La classe compare les températures quotidiennes de Québec d’une saison à l’autre. Elle examine la dispersion des mesures et les journées sans observation.
+meteo-quebec-long:
+  summary: La classe suit les températures quotidiennes à Québec depuis 2020 et compare les précipitations selon la saison. Elle tient compte des relevés manquants.
+niveaux-eau-carte-court:
+  summary: La classe distingue les types de relevés de niveaux d’eau. Elle cartographie les marqueurs dont les coordonnées permettent une localisation.
+niveaux-eau-rapport-long:
+  summary: La classe compare les marqueurs de niveaux d’eau d’une année à l’autre et vérifie les dates, les altitudes et les types de relevés.
+prelevements-eau-provenance-court:
+  summary: La classe regroupe les sites de prélèvement selon la provenance de l’eau et compare les plafonds inscrits dans les autorisations.
+prelevements-eau-territoires-long:
+  summary: La classe relie les sites de prélèvement aux documents d’autorisation, examine les plafonds les plus élevés et localise les sites selon la provenance de l’eau.
+pyramides-ages-quebec-court:
+  summary: La classe construit la pyramide des âges du Québec en 2025. Elle vérifie l’ordre des groupes d’âge et calcule leur part dans la population.
+pyramides-ages-comparaison-long:
+  summary: La classe trace les pyramides des âges du Québec et du Canada à la même échelle. Elle suit ensuite la part des personnes de 65 ans et plus.
+rsqaq-stations-types-court:
+  summary: La classe dresse le portrait des stations de mesure de la qualité de l’air selon le milieu et la présence d’une date de fermeture.
+rsqaq-couverture-stations-long:
+  summary: La classe compare les régions et les décennies d’ouverture des stations de mesure de la qualité de l’air. Elle cartographie leur répartition.
+qualite-air-pm25-court:
+  summary: La classe calcule les concentrations quotidiennes de particules fines à partir de relevés horaires et repère les valeurs élevées parmi les journées suffisamment documentées.
+qualite-air-dashboard-long:
+  summary: La classe compare le nombre de mesures et de stations pour chaque contaminant avant d’examiner les journées de forte concentration de particules fines.
+rapports-accident-gravite-court:
+  summary: La classe regroupe les rapports d’accident selon la gravité et compare les effectifs avec les proportions correspondantes.
+rapports-accident-modele-long:
+  summary: La classe compare la gravité des accidents entre les régions. Pour tenir compte du nombre de rapports, elle calcule les proportions à l’intérieur de chaque région.
+rapports-accident-permutation:
+  summary: À partir des rapports de la SAAQ de 2022, la classe compare la proportion d’accidents avec victimes en semaine et la fin de semaine. Elle simule des permutations et compare la p-valeur obtenue à une référence exacte.
+requetes-311-categories-court:
+  summary: La classe croise la nature et l’activité des demandes adressées au 311. Elle repère les activités les plus fréquentes dans l’échantillon.
+requetes-311-saisonnalite-long:
+  summary: La classe suit les demandes au 311 par mois et par nature, puis compare les délais de changement de statut entre arrondissements.
+qualite-eau-phosphore-court:
+  summary: La classe choisit une station disposant d’au moins vingt années de suivi et examine l’évolution des concentrations médianes annuelles de phosphore.
+qualite-eau-bassins-long:
+  summary: La classe compare les mesures de plusieurs stations du bassin du Richelieu en tenant compte de leur emplacement et de la part du territoire agricole.
+tarifs-douaniers-quebec-lire-tarifs:
+  summary: La classe rapproche trois séries sur les tarifs douaniers. Elle vérifie les dates, les unités et les clés de chaque table avant d’interpréter les changements.
+transport-collectif-gtfs-court:
+  summary: La classe examine les codes d’accessibilité des arrêts du RTC. Elle distingue les renseignements manquants des catégories documentées dans le fichier GTFS.
+transport-collectif-gtfs-long:
+  summary: La classe compare les proportions des catégories d’accessibilité et cartographie les arrêts du RTC dont les coordonnées sont valides.
+vehicules-canada-2025-exploration:
+  summary: La classe compare la consommation de carburant de 64 véhicules au Canada selon leur classe et la cylindrée. Elle vérifie ce que représente une ligne du fichier.
+yul-trajectoires-exploration:
+  summary: La classe distingue les trajectoires observées des événements à Montréal-Trudeau. Elle compare les mois et les liaisons en tenant compte des limites de l’archive.

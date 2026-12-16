@@ -15,7 +15,7 @@ render_notice_activity("identifiant-unique")
 
 ## La lecture à faire {#lecture}
 
-Référencer le texte, son auteur, sa date et les passages à lire. Signaler toute restriction d’accès.
+Référencer le texte, son auteur, sa date et les passages à lire. Signaler toute restriction d’accès et préciser les droits de la discussion.
 
 ## Les questions à se poser
 
@@ -26,7 +26,3 @@ Référencer le texte, son auteur, sa date et les passages à lire. Signaler tou
 
 1. Indiquer le passage ou le calcul qui permet de répondre à la première question.
 2. Expliquer les éléments à considérer pour la seconde.
-
-### Attribution et réutilisation
-
-Distinguer les droits de l’article de ceux du document de discussion.

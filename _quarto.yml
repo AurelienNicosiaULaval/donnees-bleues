@@ -55,6 +55,7 @@ project:
     - "activites.qmd"
     - "about.qmd"
     - "contribuer.qmd"
+    - "modeles/*.qmd"
     - "retours-classe.qmd"
     - "sequences.qmd"
     - "references.qmd"

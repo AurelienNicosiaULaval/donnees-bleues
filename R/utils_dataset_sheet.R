@@ -242,9 +242,7 @@ render_dataset_sheet <- function(related_resource = NULL) {
     if (length(m$courses)) h$div(h$dt("Utilisation en cours"), h$dd(editorial_course_label(m$courses))))
   sources <- h$section(class = "sheet-sources", id = "sources-et-contributions", h$h2("Sources et licences"),
     h$dl(class = "sheet-credits", official, credits), if (length(m$reference_note)) h$p(m$reference_note), raw(resource_dates_html(m, compact = TRUE)))
-  source(file.path(ctx$root, "R/utils_contribution_models.R"))
   content <- htmltools::renderTags(h$section(class = "dataset-editorial dataset-sheet",
-    model_banner("donnees", m$id, ctx$relative_root),
     hero, access, overview, notes, imports, sources))
   knitr::asis_output(paste0("\n```{=html}\n", content$html, "\n```\n\n"), meta = content$dependencies)
 }

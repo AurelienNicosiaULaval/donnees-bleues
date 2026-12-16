@@ -59,6 +59,13 @@ dq_sources_html <- function(dataset_id, relative_root = '../..', registry = dq_r
     '<p><a href="', relative_root, '/guide.html#acquerir-par-api">Acquérir les données par API et conserver un instantané</a></p></section>')
 }
 
+# Les guides et articles autonomes partagent les sources de leur activité.
+dq_notice_id <- function(path) {
+  id <- tools::file_path_sans_ext(basename(path))
+  parent <- sub("^(guide|article)-", "", id)
+  if (!identical(parent, id) && file.exists(file.path("resources", paste0(parent, ".qmd")))) parent else id
+}
+
 # L'inventaire inclut les sources d'origine des jeux dérivés et les sources multiples.
 dq_inventory <- function(datasets_dir = 'datasets') {
   directories <- sort(list.dirs(datasets_dir, recursive = FALSE, full.names = TRUE))
@@ -79,7 +86,7 @@ dq_inventory <- function(datasets_dir = 'datasets') {
                             'publication/amq-donnees-bleues'), function(directory)
     list.files(directory, pattern = '[.](qmd|R|md)$', recursive = TRUE, full.names = TRUE)))
   for (file in extras) {
-    id <- if (startsWith(file, 'resources/')) tools::file_path_sans_ext(basename(file)) else
+    id <- if (startsWith(file, 'resources/')) dq_notice_id(file) else
       if (startsWith(file, 'applications/')) strsplit(file, '/', fixed = TRUE)[[1]][[2]] else
         if (startsWith(file, 'publication/demonstrations/')) 'demonstration-ilots-chaleur' else 'article-amq-donnees-bleues'
     text <- paste(readLines(file, warn = FALSE, encoding = 'UTF-8'), collapse = '\n')

@@ -10,7 +10,7 @@ embed-resources: true
 
 ## Modèles de fiches {#modeles}
 
-Chaque modèle montre une fiche publiée et propose un gabarit à remplir. Pour une activité, indiquez le titre, la personne qui l’a créée, sa note personnelle, un résumé, les niveaux, les notions et le jeu de données associé, s’il y a lieu.
+Choisissez le type de ressource que vous souhaitez proposer. La fiche modèle indique quoi fournir à chaque endroit. Vous pouvez télécharger le gabarit, le remplir et partager son lien dans le formulaire.
 
 ```{r}
 #| echo: false
@@ -22,7 +22,7 @@ models <- h$div(class = "model-list", lapply(names(contribution_models), functio
   m <- contribution_models[[type]]
   h$article(h$h3(h$i(class = paste0("bi bi-", icons[[type]]), `aria-hidden` = "true"), m$label),
     h$p(m$fields),
-    h$div(h$a(href = paste0(m$url, "#modele"), "Voir la fiche modèle",
+    h$div(h$a(href = m$url, "Voir le modèle",
       h$span(class = "visually-hidden", paste("pour", m$label))), model_download(m)))
 }))
 cat("\n```{=html}\n", as.character(models), "\n```\n\n", sep = "")

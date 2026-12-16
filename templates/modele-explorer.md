@@ -1,18 +1,67 @@
 # Explorer en ligne
 
-## Fiche de l’activité
-- Titre de l’activité
-- Créateur ou créatrice et note personnelle à publier
-- Résumé en deux ou trois phrases
-- Jeu de données associé et lien, s’il y a lieu
-- Niveaux d’enseignement, sujets et notions abordées
-- Sources, licence et attribution
+## Titre de l’activité
+
+Donnez un titre court qui décrit ce que la classe fera.
+
+[À compléter]
+
+## Jeu de données associé
+
+Indiquez le nom et le lien de chaque jeu utilisé, s’il y a lieu.
+
+[À compléter]
+
+## Résumé
+
+En deux ou trois phrases, présentez la situation, la tâche et ce que la classe découvrira.
+
+[À compléter]
+
+## Niveaux d’enseignement
+
+Indiquez tous les niveaux visés parmi le secondaire, le cégep et l’université.
+
+[À compléter]
+
+## Sujets
+
+Reprenez les sujets du jeu de données associé. Sans jeu associé, précisez les thèmes de l’activité.
+
+[À compléter]
+
+## Notions
+
+Nommez les notions de statistique ou de science des données travaillées.
+
+[À compléter]
+
+## Créateur ou créatrice
+
+Inscrivez le nom de chaque personne à créditer pour l’activité.
+
+[À compléter]
+
+## Note personnelle
+
+En une ou deux phrases, dites pourquoi vous proposez cette activité ou comment vous l’utilisez en classe.
+
+[À compléter]
 
 ## Ouvrir
-Lien vers l’application et conditions d’accès.
+
+Fournissez le lien direct vers l’outil en ligne. Signalez toute condition d’accès.
+
+[À compléter]
 
 ## Guide pour l’enseignement
-Lien vers le guide ou texte à afficher. Indiquez une première manipulation, une question à poser en classe et un point à surveiller dans l’interprétation.
+
+Donnez le lien du guide ou rédigez-le ici. Décrivez une première manipulation, une question à poser au groupe et un point à surveiller.
+
+[À compléter]
 
 ## Source
-Producteur, lien, date ou version des données, transformations et conditions de réutilisation.
+
+D’où viennent les données? Précisez le producteur, le lien d’origine, la date ou la version, les transformations et les conditions de réutilisation.
+
+[À compléter]

@@ -12,7 +12,7 @@ Données bleues rassemble des sources québécoises et canadiennes pour enseigne
 
 Les fichiers inclus permettent de travailler hors ligne après installation des packages. Deux sources ISQ demandent une acquisition préalable avec le script fourni; leurs données ne sont pas redistribuées. Les trousses GRHQ, STM et ULaval portent sur la documentation et les protocoles : elles ne fournissent respectivement ni géodatabase, ni retards observés, ni données institutionnelles privées.
 
-Chaque archive contient les versions de packages testées, la source, les dates de préparation et d’acquisition, les colonnes retenues et les empreintes SHA-256. Les consignes détaillées, objectifs et critères de réussite restent sur la page de l’activité.
+Chaque archive contient les versions de packages testées, la source, les dates de préparation et d’acquisition, les colonnes retenues et les empreintes SHA-256. La fiche d’analyse présente la question, les objectifs, les étapes et les résultats attendus, puis les téléchargements. Les consignes détaillées et les corrigés existants sont conservés dans les sources Quarto du projet.
 
 ## Réutilisation et citation
 
@@ -89,14 +89,14 @@ La disponibilité technique d’une trousse n’établit pas son efficacité pé
 
 ### Fiches modèles et activités
 
-La page Contribuer ouvre quatre exemples avec le fragment `#modele`. Le bandeau et les liens vers les gabarits sont définis dans `R/utils_contribution_models.R`. Les modèles téléchargeables sont les quatre fichiers Markdown dont le nom commence par « modele- » dans le dossier templates.
+La page Contribuer ouvre quatre fiches vierges dans `modeles/`. Chacune reprend les consignes de son gabarit Markdown téléchargeable dans `templates/`. Pour modifier une consigne, éditer le fichier qui commence par « modele- ». Chaque champ comporte un titre de niveau 2, une consigne et la ligne « [À compléter] ». Le composant `R/utils_contribution_models.R` organise ces champs dans la page descriptive.
 
 Dans `data/metadata/navigation.yml`, réserver `activities` aux parcours et niveaux renseignés et `suggested_levels` aux suggestions éditoriales. Les niveaux renseignés ont priorité. Les sujets d’une activité proviennent des jeux associés. Sans jeu, les thèmes de la notice servent de référence. Utiliser `personal_note` uniquement pour un texte fourni par son auteur. Le champ `activity_authors` distingue au besoin les créateurs d’une discussion des auteurs du texte.
 
 - Pour une analyse R, inscrire sous son identifiant dans `data/metadata/etapes.yml` une liste de tâches (`task`) et de résultats attendus (`result`). Le script `scripts/build_activity_kits.R` régénère les dossiers de démarrage Python et Excel dans le site à partir des seules tables distribuées en mode `frozen`. Les scripts d’analyse complets restent dans la trousse R.
-- Pour une exploration en ligne, indiquer le lien de l’outil dans `url` et conserver l’ancre `guide-enseignement` du modèle.
-- Pour une lecture, fournir le document de discussion dans assets/documents/identifiant/identifiant.qmd. Utiliser `article_url` si le lien de l’article diffère de la source de la notice. Pour une lecture intégrée à la fiche, utiliser `internal: true` dans `data/metadata/fiches-activites.yml`.
-- Le fichier `data/metadata/fiches-activites.yml` complète les notices des explorations, des lectures et des analyses hors catalogue R. Il contient notamment les résumés, les notes pédagogiques et les liens vers les dossiers des démonstrations.
+- Pour une exploration en ligne, indiquer le lien de l’outil dans `url` et rédiger le guide sur une page séparée dans resources/guide-identifiant.qmd à partir de `templates/guide-enseignement-template.qmd`. La fiche se termine par la source des données.
+- Pour une lecture, fournir le document de discussion dans assets/documents/identifiant/identifiant.qmd. Utiliser `article_url` si le lien de l’article diffère de la source de la notice. Pour un article hébergé sur le site, utiliser `internal: true` dans `data/metadata/fiches-activites.yml` et placer le texte dans resources/article-identifiant.qmd. La fiche présente la lecture à faire, les questions et les pistes de réponse.
+- Le fichier `data/metadata/fiches-activites.yml` fournit les résumés absents des métadonnées et les liens vers les dossiers des démonstrations. Les anciennes notes pédagogiques restent dans les sources de travail.
 
 ## Billets et actualités
 
@@ -159,7 +159,7 @@ Les filtres des catalogues utilisent les regroupements explicites de `data/metad
 
 ## Citations et acquisitions Données Québec
 
-`data/metadata/donnees_quebec.json` conserve les citations officielles, leurs dates de vérification, les ressources et les liens avec les jeux locaux, y compris les sources multiples et dérivées. Les composants partagés les affichent dans les fiches et activités sans appel réseau. Les trousses contiennent `CITATIONS.md` et `acquerir-donnees-quebec.R`; les dates des données préparées sont conservées.
+`data/metadata/donnees_quebec.json` conserve les citations officielles, leurs dates de vérification, les ressources et les liens avec les jeux locaux, y compris les sources multiples et dérivées. Les composants partagés les affichent dans les fiches de données et les conservent dans les métadonnées des activités sans appel réseau. Les trousses contiennent `CITATIONS.md` et `acquerir-donnees-quebec.R`; les dates des données préparées sont conservées.
 
 ```sh
 Rscript --vanilla scripts/collect_donnees_quebec.R

@@ -48,11 +48,12 @@ citation_pages <- 0L
 for (page in pages) {
   relative <- substring(page, nchar(root) + 2L)
   id <- if (startsWith(relative, 'datasets/')) strsplit(relative, '/', fixed = TRUE)[[1]][[2]] else
-    if (startsWith(relative, 'resources/')) sub('[.]html$', '', basename(relative)) else
+    if (startsWith(relative, 'resources/')) dq_notice_id(relative) else
       if (identical(relative, 'demonstrations/01-ilots-chaleur.html')) 'demonstration-ilots-chaleur' else ''
   entries <- dq_sources(id, registry)
   if (!length(entries)) next
-  text <- normalize_citation(xml2::xml_text(documents[[page]]))
+  refs <- xml2::xml_attr(xml2::xml_find_all(documents[[page]], '//header[@data-activity-path]/meta[@itemprop="citation"]'), 'content')
+  text <- normalize_citation(paste(c(xml2::xml_text(documents[[page]]), refs), collapse = ' '))
   for (entry in entries) if (!grepl(normalize_citation(entry$citation), text, fixed = TRUE))
     errors <- c(errors, paste(page, 'citation Données Québec absente :', entry$page_url))
   citation_pages <- citation_pages + 1L
@@ -201,10 +202,19 @@ for (field in c("level", "theme", "concept")) {
 }
 source('R/utils_contribution_models.R')
 models <- documents[[file.path(root, 'contribuer.html')]]
-examples <- xml2::xml_attr(xml2::xml_find_all(models, '//div[@class="model-list"]//a'), 'href')
+model_links <- sub('^[.]/', '', xml2::xml_attr(xml2::xml_find_all(models, '//div[@class="model-list"]//a'), 'href'))
+stopifnot(length(model_links) == 8L, length(contribution_models) == 4L)
 for (model in contribution_models) {
-  stopifnot(paste0(model$url, '#modele') %in% examples,
-    paste0('templates/modele-', model$file, '.md') %in% sub('^[.]/', '', examples))
+  template <- paste0('templates/modele-', model$file, '.md')
+  stopifnot(model$url %in% model_links, startsWith(model$url, 'modeles/'), template %in% model_links)
+  guide <- documents[[file.path(root, model$url)]]
+  fields <- model_fields(model)
+  labels <- trimws(xml2::xml_text(xml2::xml_find_all(guide, '//article[@class="model-guide"]//h2')))
+  tips <- trimws(xml2::xml_text(xml2::xml_find_all(guide, '//article[@class="model-guide"]//section/p')))
+  stopifnot(setequal(labels, names(fields)), identical(tips, unname(fields[labels])),
+    !length(xml2::xml_find_all(guide, '//*[@data-resource-id]')),
+    identical(xml2::xml_attr(xml2::xml_find_all(guide, '//main//a[@download]'), 'href'), paste0('../', template)),
+    identical(unname(tools::md5sum(template)), unname(tools::md5sum(file.path(root, template)))))
 }
 site_url <- 'https://donneesbleues.ca/'
 page_links <- function(path, xpath) {
@@ -225,13 +235,18 @@ for (item in activities) {
       !identical(xml2::xml_attr(heading, 'data-activity-path'), item$activity_path) ||
       !identical(xml2::xml_attr(card, 'data-theme'), paste(item$subjects, collapse = '||')) ||
       !identical('Niveaux suggérés' %in% label(heading, './/dt'), item$suggested) ||
-      !length(label(heading, './/div[@class="lesson-creator"]/p')) ||
+      !nzchar(label(heading, './/p[@class="lesson-intro"]')) ||
+      length(xml2::xml_find_all(doc, '//main//details | //main//pre | //main//h3 | //main//*[@id="modele"]')) ||
       !switch(item$activity_path,
-        application = identical(actions, c('Ouvrir', 'Guide pour l’enseignement')) && 'Source' %in% headings,
+        application = identical(actions, c('Ouvrir', 'Guide pour l’enseignement')) && identical(headings, 'Source') &&
+          identical(xml2::xml_attr(xml2::xml_find_all(doc, '//div[@class="lesson-actions"]/a[2]'), 'href'),
+                    paste0('guide-', item$id, '.html')),
         document = identical(actions, c('Lire l’article', 'Télécharger la discussion')) &&
-          all(c('La lecture à faire', 'Les questions à se poser', 'Les pistes de réponse') %in% headings),
-        activite = 'Télécharger pour R' %in% actions &&
-          all(c('Question scientifique', 'Objectifs de l’activité', 'Étapes proposées') %in% headings) &&
+          identical(headings, c('La lecture à faire', 'Les questions à se poser', 'Les pistes de réponse')),
+        activite = length(actions) > 0L && startsWith(actions[1], 'Télécharger pour R') &&
+          all(startsWith(actions, 'Télécharger pour ')) &&
+          identical(headings, c('Question scientifique', 'Objectifs de l’activité', 'Étapes proposées')) &&
+          !length(xml2::xml_find_all(doc, '//main//div[@class="analysis-plan"]/following-sibling::*[not(self::script)]')) &&
           length(label(doc, '//div[@class="analysis-plan"]//ol/li/ul/li')) > 0L)) {
     errors <- c(errors, paste(item$url, 'fiche, actions ou carte incohérentes.'))
   }
@@ -256,6 +271,10 @@ for (item in resources) {
     metadata <- yaml::yaml.load(paste(lines[2:(borders[2] - 1L)], collapse = '\n'))
     article_dates <- xml2::xml_attr(xml2::xml_find_all(doc, '//main//*[contains(concat(" ", normalize-space(@class), " "), " news-byline ")]//time'), 'datetime')
     dates_valid <- length(dates) == 0L && identical(article_dates, metadata$date)
+  } else if (length(xml2::xml_find_all(doc, '//header[@data-activity-path]'))) {
+    heading <- xml2::xml_find_first(doc, '//header[@data-activity-path]')
+    dates_valid <- !length(dates) && identical(xml2::xml_attr(heading, 'data-date-added'), item$date_added) &&
+      identical(xml2::xml_attr(heading, 'data-date-updated'), item$date_updated)
   } else {
     dates_valid <- identical(dates, c(item$date_added, item$date_updated))
   }

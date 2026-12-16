@@ -69,12 +69,12 @@ render_activity_header <- function() {
   if (identical(x$access_mode, "frozen")) {
     for (tool in c("Python", "Excel")) kits[tool] <- file.path(resource_root, "trousses", paste0(x$dataset_id, "-", tolower(tool), ".zip"))
   }
-  details <- switch(x$access_mode,
-    frozen = paste0("R inclut le script ", basename(x$script_file), ". Les dossiers de démarrage Python et Excel contiennent les données, les consignes et une aide à l’importation."),
-    documentation = "La trousse R contient la documentation et l’index des ressources géographiques.",
-    source_required = "Les données doivent être obtenues auprès du producteur. La trousse contient les scripts d’acquisition.")
+  qualifier <- switch(x$access_mode,
+    frozen = "", documentation = " (documentation)", source_required = " (données à obtenir)")
   render_lesson(activity_heading(x, resource_root),
-    analysis_plan(x$question, x$learning_objectives, x$steps, kits, details))
+    analysis_plan(x$question, x$learning_objectives, x$steps, kits, qualifier = qualifier))
+  # Le site s’arrête ici. Garder les exercices et corrigés dans les sources de travail.
+  if (knitr::is_html_output()) knitr::knit_exit()
 }
 
 render_activity_contract <- function() {

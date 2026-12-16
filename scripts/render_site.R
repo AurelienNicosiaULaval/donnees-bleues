@@ -46,6 +46,7 @@ site_inputs <- function() {
   )
 
   nested_pages <- c(
+    list.files("modeles", pattern = "[.]qmd$", full.names = TRUE),
     list.files("resources", pattern = "[.]qmd$", recursive = TRUE, full.names = TRUE),
     list.files("activities", pattern = "[.]qmd$", recursive = TRUE, full.names = TRUE),
     list.files("datasets", pattern = "[.]qmd$", recursive = TRUE, full.names = TRUE)

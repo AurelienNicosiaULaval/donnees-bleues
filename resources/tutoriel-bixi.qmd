@@ -16,19 +16,3 @@ render_notice_activity("tutoriel-bixi")
 ## Source
 
 Les exercices réunissent des [trajets BIXI de 2018](https://bixi.com/fr/donnees-ouvertes/) et des observations météorologiques de Montréal. Le [code du tutoriel](https://github.com/AurelienNicosiaULaval/Modele_etude_de_cas/blob/main/Exemples/Bixi/bixi.Rmd) documente leur préparation.
-
-## Guide pour l’enseignement {#guide-enseignement}
-
-Faites compter les trajets avant et après la jointure avec la météo. Si le nombre change, examinez les clés et les correspondances manquantes. Discutez ensuite de la comparaison entre personnes abonnées et non abonnées.
-
-### Exercices proposés
-
-Importer les fichiers, relier les trajets aux stations et à la météo, comparer leur nombre selon l’heure et le statut d’abonnement, puis construire des graphiques et une carte.
-
-### Données et réutilisation
-
-Les exercices utilisent un échantillon préparé des trajets de 2018 et des observations météorologiques à Montréal. Une ligne décrit un trajet. Les comparaisons portent sur cet échantillon; une association avec la météo ne démontre pas un effet causal.
-
-La [fiche BIXI](../datasets/bixi/fiche.qmd) porte sur un autre fichier : un instantané de l’état des stations. Elle précise sa propre date de collecte et propose deux activités associées.
-
-Le code du tutoriel documente les traitements et les exercices. [Consulter le dépôt source](https://github.com/AurelienNicosiaULaval/Modele_etude_de_cas/blob/main/Exemples/Bixi/bixi.Rmd) et les [conditions des données BIXI](https://bixi.com/fr/donnees-ouvertes/) avant de redistribuer le matériel.

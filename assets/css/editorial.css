@@ -428,7 +428,7 @@ body.resource-page main.content .dataset-sheet .sheet-header {
 .activity-browser .act-card .act-author {font-size:.92rem; font-weight:400; color:#4b6370; margin:0; line-height:1.35;}
 body.hub-page:has(.lesson-heading) main.content,body.hub-page:has(.model-list) main.content {max-width:1160px; margin-inline:auto;}
 .activity-back {margin:0 0 1rem; font-size:.93rem;}
-.activity-back a,.lesson-links a,.model-list a,.model-example a {color:#15516e; text-underline-offset:.18em;}
+.activity-back a,.lesson-links a,.model-list a {color:#15516e; text-underline-offset:.18em;}
 .lesson-heading {padding:clamp(1.25rem,3vw,2rem); border:1px solid #c2d8e1; background:#f3f8fa; border-radius:14px; margin-bottom:1.3rem;}
 .lesson-title {display:grid; grid-template-columns:minmax(0,1fr) minmax(14rem,28%); align-items:start; gap:1.5rem;}
 body.resource-page .lesson-title h1 {margin:0; font-family:var(--db-serif); font-size:clamp(1.8rem,3.3vw,2.85rem); line-height:1.13; font-weight:700; color:#14384e; text-wrap:balance;}
@@ -462,10 +462,6 @@ body.resource-page .analysis-plan p + h2 {margin-top:1.4rem;}
 body.resource-page:has(.lesson-heading) main.content > section.level2 {padding:1.5rem 0 0; border:0; border-top:1px solid #cadce5; border-radius:0; margin:1.5rem 0; scroll-margin-top:6rem;}
 body.resource-page:has(.lesson-heading) main.content > section.level2 :is(p,ul,ol) {max-width:84ch;}
 body.resource-page:has(.lesson-heading) main.content h3 {font-size:1.18rem;}
-body .model-example {display:none;}
-body .model-example:target {display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:1rem; background:#e5f4ef; padding:1rem 1.25rem; margin-bottom:1.25rem; border-left:4px solid #237660; scroll-margin-top:7rem;}
-.model-example p {margin:.25rem 0 0; font-size:.92rem;}
-.model-example div:last-child {display:flex; gap:1rem; flex-wrap:wrap; font-size:.92rem;}
 .model-list {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-bottom:1.75rem;}
 .model-list article {display:flex; flex-direction:column; gap:.65rem; border:1px solid #cadce5; border-radius:10px; padding:1.25rem;}
 .model-list h3 {display:flex; gap:.6rem; align-items:center; margin:0; font:700 1.28rem/1.3 var(--db-serif); color:#14384e;}
@@ -480,4 +476,30 @@ body .model-example:target {display:flex; justify-content:space-between; flex-wr
   .lesson-actions a {flex:1 1 100%;}
   .lesson-heading {overflow-wrap:anywhere;}
   .activity-choices label {min-height:36px;}
+}
+
+/* Fiches vierges pour les personnes qui proposent une ressource. */
+body.contribution-model main.content {max-width:1060px; margin-inline:auto;}
+.model-guide {color:#243f50; overflow-wrap:anywhere; padding-bottom:1.5rem;}
+.model-guide nav {display:flex; justify-content:space-between; gap:.65rem 1.5rem; flex-wrap:wrap; margin-bottom:1.3rem;}
+.model-guide a {font-size:.96rem; color:#15516e; text-underline-offset:.2em;}
+.model-guide nav a[download] {font-weight:650;}
+body .model-guide h1 {margin:0 0 1.25rem; font:700 clamp(1.6rem,3vw,2.3rem)/1.18 var(--db-serif); color:#14384e;}
+body .model-guide h2 {padding:0; margin:0 0 .3rem; font:650 1rem/1.3 var(--db-sans, system-ui); color:#14384e; border:0;}
+body .model-guide p {font-size:.97rem; color:#395461; line-height:1.5; margin:0;}
+.model-guide i {margin-right:.5rem;}
+.model-header {display:grid; grid-template-columns:minmax(0,1.9fr) minmax(15rem,1fr); gap:1.25rem 2rem; padding:clamp(1.1rem,3vw,2rem); border:1px solid #c2d8e1; background:#f3f8fa; border-radius:14px;}
+body .model-guide .model-title h2 {font:700 1.6rem/1.2 var(--db-serif);}
+.model-title,.model-related strong {display:block; margin-bottom:1rem;}
+.model-related strong {color:#15516e; font-size:.94rem;}
+.model-image {padding:1rem; border:1px dashed #80a9b8; border-radius:8px; background:#fff; align-self:stretch; display:grid; align-content:center; text-align:center;}
+.model-image i {display:block; font-size:1.6rem; color:#36758b; margin:0 auto .3rem;}
+.model-facts,.model-author {grid-column:1/-1; display:grid; gap:1.1rem 1.5rem; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid #cddfe6; padding-top:1rem;}
+.model-author {grid-template-columns:1fr 2fr;}
+.model-parts {margin:.6rem 0 1.5rem;}
+.model-parts section {display:grid; grid-template-columns:minmax(12rem,29%) 1fr; gap:1.5rem; padding:1rem .25rem; border-bottom:1px solid #d8e4eb;}
+body .model-parts h2 {font:700 1.2rem/1.25 var(--db-serif);}
+@media(max-width:760px) {
+  .model-header,.model-facts,.model-author,.model-parts section {grid-template-columns:minmax(0,1fr); gap:1rem;}
+  .model-parts section {gap:.15rem;}
 }

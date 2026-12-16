@@ -47,16 +47,6 @@ required_activity_contract_fields <- function() {
   )
 }
 
-required_activity_sections <- function() {
-  list(
-    contexte = "^##\\s+Contexte\\b",
-    preparation = "^##\\s+Préparation enseignante\\b",
-    consignes = "^##\\s+Consignes\\b",
-    resultat = "^##\\s+(Résultat attendu|Résultats attendus|Attendu)\\b",
-    limites = "^##\\s+Limites à faire nommer\\b"
-  )
-}
-
 read_activity_metadata <- function(path) {
   if (!requireNamespace("yaml", quietly = TRUE)) {
     stop("Le package yaml est requis.", call. = FALSE)
@@ -234,7 +224,6 @@ validate_activity_catalogue <- function(catalogue) {
 }
 
 validate_activity_pages <- function(catalogue) {
-  required_sections <- required_activity_sections()
   errors <- character()
 
   for (i in seq_len(nrow(catalogue))) {
@@ -245,27 +234,13 @@ validate_activity_pages <- function(catalogue) {
     }
 
     content <- paste(readLines(activity_path, warn = FALSE), collapse = "\n")
-    section_present <- vapply(required_sections, function(pattern) {
-      grepl(paste0("(?m)", pattern), content, perl = TRUE)
-    }, logical(1))
-    # The compact header renders the expected output from the activity YAML.
-    # Accept it only when both that renderer and a nonempty output are present.
-    if (!section_present[['resultat']] && grepl('render_activity_header()', content, fixed = TRUE)) {
-      metadata <- read_activity_metadata(sub('[.]qmd$', '.yml', activity_path))
-      output <- collapse_activity_field(metadata$expected_output)
-      section_present[['resultat']] <- nzchar(trimws(output))
-    }
-    missing_sections <- names(required_sections)[!section_present]
-
-    if (length(missing_sections) > 0L) {
-      errors <- c(
-        errors,
-        paste(
-          activity_path,
-          "sections manquantes :",
-          paste(missing_sections, collapse = ", ")
-        )
-      )
+    # La fiche est construite à partir des métadonnées et du plan de travail.
+    # Les anciennes sections de travail n’ont plus à figurer dans la page.
+    metadata <- read_activity_metadata(sub('[.]qmd$', '.yml', activity_path))
+    for (field in c("question", "learning_objectives")) {
+      if (!nzchar(trimws(collapse_activity_field(metadata[[field]])))) {
+        errors <- c(errors, paste(activity_path, "champ absent :", field))
+      }
     }
 
     materials <- collapse_activity_field(strsplit(catalogue$materials[[i]], ";\\s*")[[1]])
@@ -304,14 +279,14 @@ validate_activity_contract_renderers <- function(catalogue, root = ".") {
   paths <- file.path(root, catalogue$activity_url)
   missing_renderer <- vapply(paths, function(path) {
     !file.exists(path) || !any(grepl(
-      "render_activity_contract\\(\\)",
+      "render_activity_header\\(\\)",
       readLines(path, warn = FALSE, encoding = "UTF-8")
     ))
   }, logical(1))
 
   if (any(missing_renderer)) {
     stop(
-      "Chaque activité doit rendre son contrat pédagogique. Pages incomplètes : ",
+      "Chaque activité doit afficher la fiche commune. Pages incomplètes : ",
       paste(catalogue$activity_url[missing_renderer], collapse = ", "),
       call. = FALSE
     )

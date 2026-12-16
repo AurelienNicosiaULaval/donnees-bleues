@@ -1,0 +1,15 @@
+---
+title: "Modèle de fiche · Jeu de données"
+description: "Informations à fournir pour proposer une ressource de type « Jeu de données » à Données bleues."
+page-layout: full
+body-classes: hub-page contribution-model
+toc: false
+embed-resources: true
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source("../R/utils_contribution_models.R")
+render_contribution_model("donnees")
+```

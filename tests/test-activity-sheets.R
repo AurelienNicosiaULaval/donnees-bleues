@@ -1,6 +1,7 @@
 # Les filtres et les fiches utilisent les mêmes sujets et la même classification.
 local({
   source("R/utils_activity_sheet.R")
+  source("R/utils_contribution_models.R")
   source("R/utils_activities.R")
   source("R/utils_catalogue_ui.R")
   nav <- catalogue_navigation()
@@ -22,7 +23,7 @@ local({
       stopifnot(identical(expected, item$subjects))
     }
     if (item$type == "activite") {
-      stopifnot(length(x$steps) > 0L, all(vapply(x$steps, function(step) {
+      stopifnot(length(x$summary) == 1L, nzchar(trimws(x$summary)), length(x$steps) > 0L, all(vapply(x$steps, function(step) {
         is.character(step$task) && nzchar(step$task) && is.character(step$result) && nzchar(step$result)
       }, logical(1))))
     }
@@ -32,8 +33,16 @@ local({
   a <- pedagogical_activities(list(model), list(), suggested)[[1L]]
   b <- pedagogical_activities(list(model), list(multi = list(school_levels = "universite")), suggested)[[1L]]
   stopifnot(a$suggested, identical(a$school_levels, suggested$multi), !b$suggested, identical(b$school_levels, "universite"))
-  for (model in contribution_models) stopifnot(file.exists(sub("[.]html$", ".qmd", model$url)),
-    file.exists(file.path("templates", paste0("modele-", model$file, ".md"))))
+  for (model in contribution_models) {
+    stopifnot(startsWith(model$url, "modeles/"), file.exists(sub("[.]html$", ".qmd", model$url)))
+    fields <- model_fields(model)
+    stopifnot(!anyDuplicated(names(fields)))
+    if (model$file == "donnees") {
+      stopifnot(all(c("Titre du jeu de données", "Image", "Résumé") %in% names(fields)))
+    } else {
+      stopifnot(all(c("Titre de l’activité", "Note personnelle", "Niveaux d’enseignement", "Notions") %in% names(fields)))
+    }
+  }
   # Les nouveaux gabarits se passent des deux anciennes rubriques.
   m <- yaml::read_yaml("datasets/bixi/activite-courte.yml")
   m$duration <- m$prerequisites <- NULL
