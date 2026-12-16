@@ -14,9 +14,9 @@ dir.create("assets/tools", recursive = TRUE, showWarnings = FALSE)
 knitr::purl("resources/tutoriel-maisons-quebec.qmd",
             output = "assets/tools/tutoriel-maisons-quebec.R",
             documentation = 0, quiet = TRUE)
-# La notice Quarto est le seul bloc spécifique au site.
+# Exclure le rendu de la fiche et des citations du script autonome.
 script <- readLines("assets/tools/tutoriel-maisons-quebec.R", warn = FALSE)
-script <- script[!grepl("utils_resources.R|render_resource_notice_identity|utils_donnees_quebec.R|dq_sources_html", script)]
+script <- script[!grepl("utils_activity_sheet[.]R|render_notice_activity|utils_donnees_quebec[.]R|dq_sources_html", script)]
 writeLines(c("# Données bleues : tutoriel Maisons à Québec",
   "# Aurélien Nicosia (2026). Code MIT; données MAMH et contenus CC BY 4.0.",
   "# Valeurs au rôle 2025, référence au marché 2023-07-01, extraction 2026.",
